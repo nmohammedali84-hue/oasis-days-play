@@ -1,0 +1,1263 @@
+==============================================================
+   OASIS DAYS  (version 4.5)  -  HOW TO PLAY
+==============================================================
+
+The falaj - the old water channel of the oasis - dried up years
+ago and the families left. Only Uncle Saeed and his young
+daughter Hessa stayed. The oasis folk have chosen YOU to bring
+the water back. Grow crops, care for your camel, help your
+neighbours, and clear the falaj!
+
+The game is a JOURNEY through five lands. Finish the missions
+of one land to open the next:
+  1. The Little Farm      (playable)
+  2. The Falaj            (playable - a rocky valley up north)
+  3. The Palm Grove       (playable - north of the Falaj)
+  4. The Mountain Terraces (playable - north of the Palm Grove)
+  5. The Coast            (playable - south of the Oasis Path)
+
+Open index.html in your web browser to play.
+Sound and music start after your first key press or tap.
+The clock stops while any menu, story page or conversation is open.
+Every window has a red X in its top-right corner. ESC or a click /
+tap outside the window closes it too, and you are back in the game
+exactly where you were.
+Your game SAVES BY ITSELF - you can close the page any time
+(see SAVING, SLOTS AND BACKUPS below).
+
+New in 2.2: on a phone held sideways the top bar is bigger and easy
+to read. Tips step aside after a few seconds or when you start
+moving. From 16:30 to 18:30 it is the GOLDEN HOUR: warm light, long
+shadows and a setting sun in the top bar.
+Phones: best on phones of about 6 inches and up, held sideways.
+New in 2.3: the game fills the whole screen (no side bars); a wider
+screen simply shows more of the oasis. Long talks show "more".
+
+New in 4.5: THE LIVING OASIS (part 1). Water splashes and leaves ripples, the hoe lifts dust,
+a harvest sparkles and the crop flies into your bag, coins fly to your purse when you sell,
+and the wind carries sand over the dunes on dry days. Nothing to learn: just look.
+The grass has blades now. Animals and neighbours start and stop softly, and at night the herd
+lies down one after another. Every place has its own sound: waves at the coast,
+more birds in the palm grove in the morning, more wind on the dunes and terraces.
+
+New in 5.0.2: IN YOUR POCKET. Nicer hands on a phone.
+- The four ARROWS are bigger.
+- THUMB STICK: Menu > Settings > Play > "Thumb stick". A round pad takes the place of the arrows. Put your thumb on
+  it and slide: the farmer walks that way. Lift your thumb and he stops. Untick it to get the arrows back.
+- LIGHT BUZZ: the phone gives a very short buzz when you harvest, water, dig, plant or sell (only phones that can
+  buzz; an iPhone cannot). Settings > Play > "Light buzz" turns it off.
+- FULL SCREEN: Settings > Play > "Full screen" hides the browser's bars (where the browser can do it).
+- HOME SCREEN: when the game is opened from a web address that starts with https, "Add to Home screen" in the
+  browser's menu makes it an app: full screen, and it also opens with no internet. Your farm stays on the phone.
+
+New in 5.0: THE VILLAGE GROWS. The Souq Village changes because of you.
+- Three BUILDING SITES stand in the village: a NEW WELL (east of the fair board), a SCHOOL and a CLINIC (by the north
+  wall). The neighbours build them one after another, in that order.
+- Every step needs things: stones, palm wood, coins, and food for the builders (dates, tomatoes, mint, watermelons).
+  Stand next to a site, use it, and press GIVE WHAT I HAVE. A part is fine: what you gave stays there.
+  Crops are taken from your bag, then from the camel if she is in the village with you.
+- When a step has everything, the neighbours build it that night. Once you have given something, they also bring
+  a little themselves every morning (never coins), so a crop that is out of season does not stop the work.
+- A finished building thanks you with XP and friendship with every neighbour, and it stays useful:
+  the NEW WELL gives a cool drink once a day (+25 energy), the SCHOOL gives 10% more XP,
+  the CLINIC lifts your highest energy by 10. There is no hurry: nothing spoils and nothing is lost.
+
+Also new in 5.0: SOFTER PEOPLE. You and all the neighbours are drawn with twice the detail: rounder, with
+bigger heads, bigger eyes and a small smile.
+
+New in 4.8: THE SEASON FAIR. A goal for every season.
+- On day 13 of every season the Souq Village holds a fair. Go to the FAIR BOARD in the middle of the village.
+- THE SHOW CROP. Winter: the longest carrot. Spring: the heaviest watermelon. Summer: the biggest date bunch.
+  Autumn: the heaviest pumpkin. Every one you pick is measured by itself; your best of the season is kept.
+  Rich soil grows bigger carrots, watermelons and pumpkins.
+- THE CAMEL BEAUTY SHOW. A happy camel wins: feed her and pet her every day (on the fair day it gives extra
+  points), keep your hearts with her, and the Golden Sadu saddle helps.
+- On the day press SHOW THEM TO THE JUDGES. Three neighbours enter too. First, second and third place win a
+  gold, silver or bronze ribbon; fourth place wins a green one. Every ribbon brings coins and XP,
+  and a gold ribbon for a crop brings 3 of its seeds. In Little Farmers mode the neighbours bring smaller ones.
+- You cannot lose anything. If you cannot come, Uncle Saeed shows your things and brings the ribbons next morning.
+- Your ribbons hang on the fair board for good.
+
+New in 4.7: THE WORKSHOP. Crops become goods that are worth more.
+- BUILD it at the post near the east gate, left of your farm stand
+  (250 coins, 10 palm wood).
+- MAKE a batch: choose a recipe. Its crops are taken from your bag, then
+  from the storehouse (and from your camel when she stands on the farm).
+  One batch makes one good. Three shelves, so three
+  batches at a time.
+- WAIT: a batch is ready the next morning (dried limes take two days).
+  Nothing spoils and nothing can go wrong. Ready goods wait for you.
+- COLLECT your goods. They stay in the workshop and do not fill your bag.
+- SELL them at the souq (Sell tab), or put them on your farm stand, where
+  every neighbour pays a little more than the souq.
+- RECIPES: pickled cucumbers (3 cucumbers) and tomato paste (4 tomatoes)
+  from the start. Dried mint tea (4 mint) after 3 goods, dried limes
+  (4 limes) after 8, date paste (2 dates) after 15.
+
+New in 4.6.1: BIG HANDS ON A PHONE. On a phone held sideways every window
+is drawn bigger and its buttons are tall enough for a thumb. A long window
+scrolls with one finger. Tap beside a window, or its red X, to close it.
+
+New in 4.6: THE FARM STAND. Your own stand by the east gate of the farm.
+- BUILD it at the post beside the gate (200 coins, 8 palm wood).
+- STOCK it: six crates, one crop in each, up to 12 in a crate.
+  Take things back whenever you like. Nothing spoils on the stand.
+- NEIGHBOURS come between 9:00 and 17:00, one at a time. Each buys 1 to 3
+  of a crop they like and pays more than the souq. You do not have to
+  wait there: sales also happen while you farm, travel or sleep.
+- TODAY (in the stand window): two crops are WANTED and pay more, one is
+  PLENTY and pays a little less (still more than the souq).
+- REGULARS: after 5 purchases a neighbour comes more often, pays more and
+  leaves a small gift now and then.
+- STARS: the more you sell, the more neighbours come each day (4 to 9).
+- BRAND: choose your stamp and the colour of your crates and roof.
+The souq is unchanged: it buys everything at once, for less.
+
+New in 4.4: THE SHADE HOUSE. Summer is no longer a quiet season.
+At the post beside the lower field (right side, by the animal pens)
+press Use and build it step by step:
+- 1. THE SHADE HOUSE (150 coins, 6 palm wood): a roof of palm fronds
+  over the two beds beside the post. Under it, in summer, spring and
+  autumn crops grow too, and on a hot day ONE watering is enough.
+- 2. THE BARJEEL, a wind catcher (250 coins, 6 palm wood, 8 stones):
+  it brings the cool breeze in, so winter crops grow there in summer
+  too.
+- 3. THE MISTING JAR (180 coins, 4 stones): every morning it waters
+  every plant under the roof by itself.
+In summer the souq also sells the seeds your shade house can grow.
+They cost a little more, and out-of-season crops sell for more too.
+In the other seasons the two beds work like all the others.
+
+New in 4.3: THE MOUNTAIN TERRACES. When the Palm Grove is finished,
+a path opens at its north side and climbs into the mountains.
+- FOUR TERRACES, one above the other, held by dry-stone walls that
+  the floods broke. Stand in front of a wall and press Use to mend it
+  (4, 6, 8 and 10 stones, the lowest first is the cheapest). Stones:
+  two small piles there every morning, rocks on your farm, the
+  boulders in the wadi, or 6 coins each from UMM SUHAIL.
+- FIGS AND POMEGRANATES: press Use on a stone pit above a mended wall
+  and choose a tree. It is grown after 5 watered days, then gives 2
+  fruits after every 3 watered days, in every season. A dry tree only
+  waits. It never dies. Umm Suhail sells the saplings.
+- THE RAIN TANK at the top fills a little every morning, more with
+  mist and light rain, and to the top in a thunderstorm. Open its
+  GATE and the water runs down and waters your trees, the highest
+  terrace first. Your watering can can also be filled there.
+- THE WADI is dry until a thunderstorm. Then a flash flood comes and
+  can loosen one wall (2 stones mend it). Break the 3 boulders in the
+  wadi and the floods pass without harm.
+- MOUNTAIN HONEY: with 4 grown trees the bees come back to the log
+  hives, a jar every 3 days from each. Umm Suhail pays 40 coins a jar.
+- Look out for the FALCON from the stone pile with the flag, on dry
+  mornings (6:00 to 11:00), and pat the mountain goats.
+
+Also in 4.3: a sign stood in the way out of the Palm Grove. It has
+moved, and the path south is free.
+
+New in 4.2: GOOD SOIL. Every bed of your farm now has soil that can
+be TIRED, NORMAL, GOOD or RICH. You see it by its colour (pale to
+dark brown) and by the green dots on the bed's sign.
+- CHANGE THE KIND OF CROP: in a new season, fill at least half of a
+  bed with a different KIND of crop (5 plants in a bed of 9), and its
+  soil gets one step richer. This counts once a season for each bed.
+  The same crop two seasons in a row makes it one step poorer. A
+  season of rest does no harm.
+  The kinds: leafy (mint, lettuce, cabbage, spinach...), fruit
+  (tomato, cucumber, watermelon, pepper...), root (carrot, onion,
+  potato...), bean (alfalfa, peas, beans) and grain (corn, sorghum,
+  sunflower). Fruit trees do not count.
+- The hint by the action button tells you before you plant:
+  "Plant (richer soil)" or "Plant (tires the soil)". The hoe on an
+  empty dug tile reads the soil and the last crop.
+- RICH soil: +1 crop every time you pick the whole bed. GOOD soil:
+  +1 every 2nd time. NORMAL: as before. TIRED: new crops need 1 more
+  day. Camel manure still makes a crop 1 day faster.
+- THE COMPOST PIT stands beside the camel shelter. Put in 2 camel
+  manure and 3 greens (weeds you pull or clear, or a spare crop).
+  After 3 days take 1 COMPOST, choose it in the item bar and use it
+  on a bed: its soil gets one step richer at once (once a season
+  for each bed).
+- A new star mission: rotate 3 beds and make your first compost.
+- Farms from older versions start with Normal soil. Nothing is lost.
+  The Falaj plots have no soil levels.
+
+New in 4.1: GARDEN BEDS. Your fields are now divided into small
+beds of about 3 x 3 tiles, with a low palm-frond edging and a narrow
+path between them. Each bed has a little wooden sign.
+- The FIRST SEED you plant in a bed chooses its crop, and the sign
+  shows it. You can still plant something else there - the bed is
+  then "mixed" (a small mark on the sign).
+- A TIDY BED grows only its own crop. In a tidy bed:
+  * the watering can on one plant waters every thirsty plant of the
+    bed in one swing (1 water and the normal energy for each plant;
+    it stops when the can is empty or you are too tired);
+  * picking one ripe plant picks every ripe plant of the bed.
+- A FULL, TIDY BED (every tile planted with its crop, all picked at
+  once): every 3rd time you pick it, you get 1 extra crop.
+- The hoe on an empty bed (no plants left) wipes its sign clean.
+- On a hot day the second watering (after noon) also covers the
+  whole bed. Plants under drifted sand or with weeds are skipped:
+  clear them one by one first. Rain and the falaj water turns work
+  as before.
+- A bed that is empty again (picked empty, or its plants died) takes
+  the next crop you plant there.
+- Farms from older versions: every bed that already holds only one
+  crop gets that crop's sign when you load the game.
+- NEW LOOK FOR CUCUMBERS: they climb a wooden trellis. Cucumbers now
+  grow in Winter, Spring and Autumn (not in the summer heat) and sell
+  for 15. A new farm starts with 3 cucumber seeds.
+
+New in 4.0: THE COAST. When The Little Farm is finished, the old
+coast road opens: walk SOUTH from the Oasis Path, over the little
+footbridge, to the sea.
+- THE PEARL DHOW lies at the end of the jetty. Press USE in front of
+  it and set sail: 15 energy and 2 hours, one trip a day, from 06:30
+  to 16:00 and not in heavy rain or a sandstorm. A trip has 3 dives.
+- THE DIVE: press any key to sink with the stone. Swim with the
+  ARROWS (or hold a finger on the sea). Stay beside an oyster to take
+  it. HOLD SPACE (or the rope button) and the crew pulls you up.
+  Left is shallow, right is deep: deep oysters are better, but your
+  breath runs out faster there. Go up before the blue bar reaches the
+  white line! Out of breath, you lose half of the basket (nothing in
+  Little Farmers mode). Jellyfish cost breath. Sea friends (a turtle,
+  an eagle ray, a seahorse, a dugong) give breath: swim to them.
+- ON DECK open the oysters one by one. Six kinds of pearl... and the
+  rarest of all, the DANA.
+- BU SAIF under the red awning buys pearls. CAPTAIN BU KHALID sells a
+  better nose clip (more breath), basket and stone. The PEARL BOOK
+  shows what you have found.
+
+New in 2.4: THE PALM GROVE (Land 3), north of the Falaj valley.
+Ten old date palms are grey and thirsty. Water each one with your
+can on 3 different days (once a day) and it turns green again.
+The next day it flowers: press USE to hand-pollinate it. Two days
+later the dates are gold: press USE to climb up and cut the bunch
+(4 dates). It flowers again 3 days later. At the old date press by
+the well, 4 dates make a jar of date syrup that Rashid's caravan
+buys for 70 coins.
+
+New in 2.5: on the Map screen press "3D view" to see the whole oasis
+as a little 3D model. Drag to turn it, use the wheel or pinch (or
+the + and - buttons) to zoom. Esc or the red X goes back.
+
+New in 2.6: FESTIVALS. Day 10 of every season is a festival in the
+Souq Village: Night of Lanterns (winter), Blossom Fair (spring),
+Date Harvest Feast (summer) and Falaj Water Day (autumn). Uncle
+Saeed tells you 5 days before, with the basket list (it is also in
+the mission panel). The village gets flags, lanterns and a festival
+table; a flag waves over Hessa's tea stand. Bring the 3 crops she
+asks for (from your bag, your camel or your storehouse) and win coins, XP and seeds - once a festival.
+
+New in 2.7: NEW FRIENDS.
+- HENS: the hen coop on the farm (top right). Uncle Saeed gives you
+  3 hens. Feed them once a day (1 alfalfa feed for the whole coop)
+  and every hen lays an egg the next morning. At the coop you can
+  sell eggs (6 coins each) or buy more hens (40 coins, up to 8).
+- BEES: two old hives in the Palm Grove wake up when 3 palms are
+  green again. Every 3 days each hive gives a jar of honey.
+- GAZELLES: wild sand gazelles visit the Palm Grove and the Oasis
+  Path at dawn and dusk. Walk slowly... they leap away if you get
+  close!
+
+New in 2.8: the people feel more alive. Neighbours wave when they
+greet you and turn to look at you when you stand near them, people
+at the majlis sip their tea, the children wave as you pass, and
+your farmer looks around when you stand still for a while.
+
+New in 2.9: every place has its own music by day - Souq Morning in
+the village, Shade of Palms in the Palm Grove, Falaj Breeze in the
+valley - and Desert Stars everywhere at night. On festival days the
+village plays Festival Daf. (Settings > Music still lets you pick
+one tune; "auto" follows the places.)
+
+New in 3.0: a calmer start. A new farm begins with a small dug plot
+by the bridge, so the first thing you do is plant. The first morning
+is quiet: one tip and the yellow arrow, and Uncle Saeed says a short
+word after your first planting. Only one message shows at a time.
+The mission panel opens by itself when your first mission moves.
+
+EASY HANDS (on by default): SPACE picks the right tool by itself.
+Face a weed or rock: it is cleared and the soil dug in one press.
+Face bare field: it is dug and your chosen seed planted. Face a dry
+crop: it is watered. The number keys still work, and Settings >
+Easy hands turns it off. The item bar shows only things you have.
+
+WHAT NEXT? (the green leaf button at the top, or the H key): shows
+the ONE next thing to do and points the yellow arrow at it, on any
+day. New pastimes open after your first sale, one per day.
+
+
+--------------------------------------------------------------
+ A DAY OF A FARMER
+--------------------------------------------------------------
+
+ 06:00  Wake up. Uncle Saeed tells you today's weather and
+        tomorrow's forecast (icons in the top bar too).
+ 06:30  Camel care: feed her alfalfa, fill her water trough with
+        the watering can, pet her, collect her manure.
+ 07:00  Farm work: clear new land, dig, add manure, plant,
+        water, pull weeds, harvest.
+ 11:00  Put the harvest in the storehouse and load your camel.
+ 12:00  Ride along the Oasis Path. Rest under the ghaf tree.
+ 13:00  Souq Village: sell, fill orders, buy seeds, visit
+        Hessa's stand and Uncle Saeed's house.
+ 16:00  Ride home. On hot days, water every crop a second time.
+ 19:00  Bring your camel back to her shelter.
+ 21:00  Sleep in the tent: a new day starts (the game is saved).
+
+
+--------------------------------------------------------------
+ YOUR FIRST DAY, STEP BY STEP
+--------------------------------------------------------------
+
+ 1. Click "New game". The short intro story plays (click Next),
+    then you are on your farm at once - Winter, day 1. Your
+    farmer is "Farmer" and your camel "Mezyona"; rename both any
+    time in Settings. (The story is also in Menu > Story; the
+    guide is in How to play on the title screen and in the Menu.)
+ 2. Press 4 for the seed bag. Press 4 again to change the kind of
+    seed (the bar shows which one and how many you have).
+ 3. You start in front of your tent (top left of the farm).
+ 4. Walk DOWN over the little bridge to the brown field.
+    The tiles nearest the bridge are already clear.
+ 5. Press 1 for the HOE. Face a field tile and press SPACE to
+    dig it. (The tile in front of you has white corners.)
+ 6. Press 4 for MINT SEEDS, face the dug soil, press SPACE.
+ 7. Press 2 for the WATERING CAN, face the seeds, press SPACE.
+ 8. Visit your camel by her shelter (top right). Press SPACE
+    next to her: Feed alfalfa, Pet her. Face her water trough
+    with the can and press SPACE to fill it.
+ 9. When it gets dark, face the tent and press SPACE -> Sleep.
+
+
+--------------------------------------------------------------
+ CONTROLS
+--------------------------------------------------------------
+
+ What                   Keyboard                 Phone / tablet
+ ---------------------  -----------------------  ----------------------
+ Walk / ride            Arrow keys or W A S D    the arrow pad
+ Use / talk / ride /    SPACE (or ENTER or J)    the big USE button
+   harvest / eat
+ Choose item            1 to 0, or Q / E,        ITEM button, or tap
+                        or click the item bar    the item bar
+ Seed pouch             TAB, or press 4 again    tap the seed pouch again
+ Map                    M                        MAP button
+ Menu / pause           ESC or P                 MENU button
+
+ In menus: arrow keys move between buttons, SPACE or ENTER
+ presses a button, ESC (or the X, or a click outside the window,
+ or the MENU button on a phone) closes the window and returns to
+ the game. "Back" buttons go one step back. You can also click or
+ tap. Only the "Start a new game?" question ignores ESC and
+ outside clicks - answer it with its buttons (its X means Cancel).
+
+ Item bar:  1 Hoe   2 Watering can   3 Camel manure
+            4 SEED POUCH - all your seeds in one slot. Press 4
+              again (or TAB) to open it: your seeds grouped by
+              season, the ones that grow now first. The seed you
+              choose stays chosen.
+            then food (Dates, Mint tea) and the scarecrow -
+            reach it with Q / E or a click
+
+
+--------------------------------------------------------------
+ THE PLACES
+--------------------------------------------------------------
+
+ THE FARM: your field, tent, storehouse, camel shelter with the
+   feed trough and water trough, the daily TASK BOARD (a list of
+   today's jobs) and the TOOL BOX (what each tool does).
+ THE OASIS PATH: the falaj channel, the MOTHER SPRING (refill
+   your can, and its post shows the falaj water level), the GHAF
+   TREE (rest in its shade: +20 energy once a day, takes an
+   hour), and sometimes fallen dates or wild seeds to pick up.
+   The road NORTH (to the Falaj valley) is blocked by fallen
+   rocks until you finish The Little Farm.
+ THE SOUQ VILLAGE: the SOUQ STALL (orders, selling, seeds, alfalfa
+   feed, palm wood), UNCLE SAEED'S HOUSE (advice, stories and the
+   FALAJ tab for goal 1), HESSA'S MINT TEA & FOOD STAND, RASHID'S
+   CARAVAN SPOT (rare goods on the days he visits), OBAID THE
+   BLACKSMITH'S FORGE (tool upgrades, right side) and a well.
+ THE FALAJ (Land 2): a rocky valley with four plots (A-D), the
+   broken falaj channel, Khalfan the keeper and his mud-brick
+   water house, the TURN BOARD, a well and a ghaf tree.
+
+ To travel, walk off the edge of a place next to a signpost.
+ The screen fades and the place's name appears. Each trip costs
+ game TIME, not energy:   on foot 30 minutes,   riding 15 minutes
+ (plus the time it takes to walk across a place).
+ A trip from the farm to the souq takes about 1 hour 20 minutes
+ on foot, or about 40 minutes riding.
+ Press M for the map: it shows where you and your camel are.
+
+
+--------------------------------------------------------------
+ YOUR CAMEL (default name "Mezyona")
+--------------------------------------------------------------
+
+ - Press SPACE next to her: Ride, Feed alfalfa, Pet her, Rename.
+   While riding, press SPACE on open ground to climb down.
+ - She needs ALFALFA once a day (grow it, or buy feed at the
+   souq) and WATER in her trough (fill it with the can; she
+   drinks 4 each night). Pet her once a day for affection hearts.
+ - Her panel shows Hunger, Hydration, Happiness, Affection and
+   her saddlebags. Her condition changes her speed and how much
+   she carries - gradually, she never refuses:
+
+     Very happy   2.2x speed   carries 60
+     Happy        2.0x         60
+     Normal       1.7x         50
+     Hungry       1.2x         30
+     Very tired   1.0x         15
+
+ - Every morning she leaves MANURE by her shelter (2, or 1 when
+   hungry). Collect it and put it on your soil.
+ - Left her somewhere? Use "Whistle" on the map or in the menu:
+   she walks over to you.
+ - In a sandstorm, keep her in her shelter or she gets unhappy.
+ - At night she always walks home to her shelter.
+
+
+--------------------------------------------------------------
+ EVERY FARMING STEP
+--------------------------------------------------------------
+
+ Clear the land -> dig -> manure (optional) -> plant -> water ->
+ pull weeds -> harvest -> storehouse -> load the camel ->
+ go to the souq -> sell or fill orders
+
+ - New land is covered with weeds and rocks. Clear them with
+   the hoe. Rocks are gone forever once cleared.
+ - Manure on dug soil or a young crop takes 1 day off its first
+   growing period (once per planting).
+ - Weeds sometimes appear on crops; they halve the growth until
+   you pull them.
+ - Harvests go into your BAG (15 items; a bigger bag from Obaid
+   holds 25 or 40). When the bag is full,
+   the harvest goes straight to the storehouse. Nothing is lost.
+ - STOREHOUSE quick buttons: Put bag in store, Load all onto the
+   camel, Unload the camel, and an Amount selector (x1, x5, All).
+ - At the souq you can sell from your bag AND your camel's
+   saddlebags. "Sell all" keeps her alfalfa feed.
+
+
+--------------------------------------------------------------
+ CROPS (growth counts WATERED days)
+--------------------------------------------------------------
+
+ Each crop grows only in its SEASON (see THE FOUR SEASONS below).
+ Out of season it rests in the ground and waits - it does not
+ grow, and it does not dry out either. When its season comes,
+ water it again and it carries on growing.
+
+ Crop               Seasons          Seed   Days to  Sells  After harvest
+                                    price  grow
+ -----------------  ---------------  -----  -------  -----  --------------
+ WINTER (starts in Winter)
+ Mint               Winter, Spring   5      3        15     again every 2
+ Tomato             Winter           20     5        20     again every 2
+ Alfalfa (jet)      Autumn, Winter,  5      3        8      again every 2  (camel food)
+                    Spring
+ Cucumber           Winter, Spring,  12     4        15     again every 2  (on a trellis)
+                    Autumn
+ Carrot             Winter           10     5        40     one harvest
+ Onion              Winter           8      4        30     one harvest
+ Lettuce            Winter           6      3        20     one harvest
+ Strawberry         Winter           25     5        22     again every 2
+ Cabbage            Winter           12     6        48     one harvest
+ Cauliflower        Winter           15     7        55     one harvest
+ Broccoli           Winter           14     5        26     again every 2
+ Radish             Winter           5      3        18     one harvest
+ Beetroot           Winter           8      4        30     one harvest
+ Spinach            Winter           5      3        12     again every 2
+ Coriander          Winter           4      3        10     again every 2
+ Parsley            Winter           4      3        10     again every 2
+ Garlic             Winter           10     6        42     one harvest
+ Peas               Winter           10     4        15     again every 2
+ SPRING (starts in Spring)
+ Watermelon         Spring           40     7        85     one harvest
+ Melon              Spring           30     6        62     one harvest
+ Zucchini           Spring           14     4        18     again every 2
+ Cantaloupe         Spring           28     6        58     one harvest
+ Bell pepper        Spring           14     5        19     again every 2
+ Chili              Spring           10     4        14     again every 2
+ Sweet corn         Spring           12     5        40     one harvest
+ Sunflower          Spring           10     5        36     one harvest  (you sell the seeds)
+ Broad beans (ful)  Spring           9      4        14     again every 2
+ SUMMER (starts in Summer)
+ Okra               Summer           10     4        20     again every 2
+ Eggplant           Summer, Autumn   15     5        21     again every 2
+ Bottle gourd       Summer           15     5        24     again every 2
+ Luffa              Summer           12     5        20     again every 2
+ Sorghum            Summer           6      4        10     again every 2  (feeds sheep and cows)
+ AUTUMN (starts in Autumn)
+ Pumpkin            Autumn           25     6        72     one harvest
+ Sweet potato       Autumn           12     5        45     one harvest
+ Pepper             Autumn           12     4        17     again every 2
+ Potato             Autumn           10     5        38     one harvest
+ Chard              Autumn           5      3        13     again every 2
+ Squash             Autumn           18     6        50     one harvest
+ Green beans        Autumn           9      4        15     again every 2
+
+ TREES live all year and give fruit only in their season:
+ Tree               Fruits in        Sapling Days to  Sells  After harvest
+                                    price   grow
+ -----------------  ---------------  ------- -------  -----  --------------
+ Date palm          Summer           100     12       65     again every 4
+   (fresh rutab dates; pollinate it in Spring for a DOUBLE harvest)
+ Mango              Summer           120     12       32     again every 3
+ Fig                Summer           90      10       24     again every 3
+ Pomegranate        Autumn           100     10       28     again every 3
+ Lemon              Winter           90      10       20     again every 3
+ Lime (loomi)       all year         80      9        9      again every 2  (small harvests)
+ Guava              Autumn           100     10       26     again every 3
+ Banana             Summer           110     10       30     again every 3
+ Papaya             Summer           95      9        28     again every 3
+ Saplings are 20% cheaper in Autumn - the best time to plant trees.
+ Trees need water all year, but they are tough: they last twice
+ as long without water as other crops.
+
+ THE SEED SHOP sells the seeds of THIS season and the NEXT one
+ (saplings any time). Rashid's caravan brings 2 kinds of rare
+ seeds of other seasons each visit (4 seeds, a little dearer).
+
+ PRICES CHANGE WITH THE SEASON: a crop sold out of its season
+ fetches 25% more; seeds bought out of season cost 30% more (and
+ the shop asks first, because they would only wait in the ground).
+
+ Start: 60 coins, 6 mint seeds, 3 tomato seeds, 6 alfalfa seeds,
+ 5 alfalfa feed in the storehouse, the hoe, the can and your camel.
+
+ CROP CARE: a crop grows one day each night it was watered.
+ If it stays dry it becomes: thirsty (1 day) -> stops growing
+ (2 days) -> wilted (3 days) -> dead only after 4 dry days in a
+ row. Date palms take twice as long. Watering brings it back
+ (a wilted crop first recovers, then grows again).
+
+
+--------------------------------------------------------------
+ THE FOUR SEASONS (version 1.5)
+--------------------------------------------------------------
+
+ A year has 4 seasons of 14 days (56 days). A new farm starts on
+ Winter, day 1; the top bar shows "Winter, day 3" and so on. On the
+ first morning of a season a banner shows and Uncle Saeed tells
+ you what the new season brings. People talk about the season too.
+
+ Days     Season            What it is like
+ -------  ----------------  ------------------------------------
+ 1-14     Winter            Mild - the main growing season. Most
+                            rain and morning fog. Greener fields.
+                            Grows: tomato, cucumber, carrot, onion,
+                            lettuce, mint, strawberry, alfalfa.
+ 15-28    Spring            Warm days, windy afternoons, flowers
+                            everywhere. Date palms flower - face a
+                            grown palm and press Use to POLLINATE
+                            it (double harvest in Summer).
+                            Grows: watermelon, melon, zucchini,
+                            cucumber, mint, alfalfa.
+ 29-42    Summer (Qaiz)     Very hot and humid; little farming.
+                            Ripe date bunches hang in the palms:
+                            the rutab harvest. Mango and fig trees
+                            fruit. Grows: okra.
+ 43-56    Autumn (Safari)   Cooling down, a few fallen leaves. The
+                            planting season starts: pumpkin, sweet
+                            potato, eggplant, pepper, cucumber,
+                            alfalfa.
+                            Pomegranates fruit. Best time to plant
+                            trees (saplings 20% cheaper).
+ Then Winter comes again.
+
+ The souq sells seasonal goods at seasonal prices (for example
+ honey is cheaper in Winter, fish in Summer).
+
+ THE LIGHT FOLLOWS THE CLOCK:
+   05:30 - 07:00  dawn, then sunrise (brighter step by step)
+   07:00 - 17:00  full daylight
+   17:00 - 19:00  golden sunset
+   19:00 - 05:30  night: dark blue, moon and stars, lanterns and
+                  windows glow
+ The top bar shows the sun by day and the moon at night (a cloud
+ when the sun hides behind rain clouds). Clouds and rain only make
+ the day a little greyer - a rainy noon never looks like night.
+ Settings > "Match my real time (UAE)" (off at first) makes the
+ game clock follow the real time in the UAE. The new day still
+ starts when you sleep.
+ THE TRUE SCALE (since 1.9.5): one tile is 16 x 16 pixels; the
+ farmer and every grown-up are 1 tile wide and 1.5 tiles tall
+ (16 x 24 pixels since 1.9.6; children a little smaller), the
+ camel 2 x 2 tiles, a sheep 1 tile, a cow 2 x 1.5 tiles, small birds
+ half a tile. You see about 20 x 15 tiles; on a wide screen the game
+ shows MORE tiles across (up to 26) instead of stretching the picture.
+ Settings > "Closer camera" (off at first) shows the farm 1.5x
+ bigger with fewer tiles. Games from older versions switch it off
+ once; turn it on again if you like it.
+ Settings > "Rich light and shadows" (on at first): real shadows that
+ follow the sun and reflections in the water. Turn it off if the game
+ feels slow.
+
+
+--------------------------------------------------------------
+ DESERT WEATHER
+--------------------------------------------------------------
+
+ The first 3 days of a new farm are always clear, and there are
+ never two hazardous days (Hot & humid, Thunderstorm, Sandstorm)
+ in a row. Uncle Saeed tells you today's and tomorrow's weather
+ each morning; the two icons in the top bar show the same.
+ Rain only falls from a cloudy sky. Clouds drift with the wind and
+ their shadows move over the ground. The wind (calm, breeze or
+ strong) sways the palm fronds, ghaf leaves, grass and awnings.
+
+ Chance of each weather in each season (per day):
+ Weather        Winter Spring Summer Autumn  What it does
+ -------------  ------ ------ ------ ------  ---------------------
+ Clear           30%    35%    30%    52%    A normal day.
+ Partly cloudy   20%    19%    10%    20%    Clouds drift by, sun
+                                             between them.
+ Overcast        12%     5%     3%     6%    Grey, no rain.
+ Light rain      15%     3%     1%     5%    Waters all crops for
+                                             free.
+ Thunderstorm     6%     1%     1%     2%    Dark clouds, flashes,
+                                             heavy rain. Waters all
+                                             crops, but crops in the
+                                             2 rows next to the
+                                             falaj lose 1 day of
+                                             growth tonight unless a
+                                             DRAINAGE DITCH is near
+                                             (dig one with the hoe
+                                             on the sand beside the
+                                             field).
+ Windy            4%    16%    10%     5%    Dust blows. A normal
+                                             day.
+ Morning fog     12%     3%     2%     5%    Fog until about 10:00.
+ Sandstorm        1%     9%     8%     2%    Hard to see. Tonight
+                                             sand covers a few field
+                                             tiles (clear with the
+                                             hoe). Keep your camel
+                                             in her shelter.
+ Hot & humid      0%     8%    36%     3%    Heat haze. Water every
+                                             crop twice: once, then
+                                             again after 12:00.
+ (The real shares are a little lower for the hazardous kinds,
+ because two of them never follow each other.)
+
+
+--------------------------------------------------------------
+ ENERGY
+--------------------------------------------------------------
+
+ Clear weeds 2, clear rocks 5, dig 4, manure 1, plant 1,
+ water 2, pull weeds 2, harvest 1, drainage ditch 5,
+ clear sand 2.  (With the iron hoe, hoe work costs a quarter
+ less - dig 3, rocks 4; with the fine iron hoe, half.)
+ Maximum energy is 100, +10 at farmer levels 2, 6 and 10.
+ FREE: walking, riding, feeding the camel, collecting manure,
+ loading the saddlebags.
+ Get energy back: sleep (full), ghaf tree +20 (once a day),
+ mint tea +15 (12 coins), dates +10 (8 coins) - at most 3 snacks
+ a day. Still outside at 02:00? You wake with only 50 energy.
+
+
+--------------------------------------------------------------
+ ORDERS, PEOPLE AND THE OASIS RESTORATION
+--------------------------------------------------------------
+
+ UNCLE SAEED - kind old date farmer: tomato and date orders.
+ HESSA       - his daughter, loves mint tea: small mint orders.
+ RASHID      - caravan trader, comes on some days: big orders,
+               rare goods (okra seeds, a golden Sadu saddle).
+
+ Take an order at the stall, grow the crops, deliver them from
+ your bag or the saddlebags: orders pay more than selling.
+
+ Menu > Oasis Restoration shows 5 goals:
+ 1. Clear the falaj channel   <- playable now
+ 2. Bring the caravans back (Rashid returns to stay and brings
+    rare goods every week)
+ 3. Revive the palm grove
+ 4. Build the animal pen (a pen for goats and sheep, and a perch
+    for a falcon)
+ 5. The Water Festival         (goals 2-5: coming soon)
+
+ GOAL 1, CLEAR THE FALAJ: bring 150 coins, 5 tomatoes and 6 mint
+ to UNCLE SAEED AT HIS HOUSE IN THE SOUQ VILLAGE - press SPACE at
+ his door and open the FALAJ tab. This is the only place to hand
+ them over. You can bring the coins, tomatoes and mint separately,
+ a little at a time: the progress bar, the percentage and the
+ "Still needed" line update after every part. Crops are taken
+ from your bag and, if your camel is with you, her saddlebags.
+ When everything is given, the oasis celebrates and the water
+ flows down the whole channel on your farm (+2 palm offshoots).
+
+
+--------------------------------------------------------------
+ THE JOURNEY AND MISSIONS
+--------------------------------------------------------------
+
+ Menu > Journey shows the five lands as cards. Locked lands are
+ dark with a lock ("Finish The Little Farm to unlock"); lands 3-5
+ say "Coming soon". Each card lists its missions and its optional
+ STAR missions (one star each).
+
+ The MISSION TRACKER on the right of the screen always shows your
+ next 3 missions, like "Clear 10 tiles of weeds and rocks 4/10".
+ Fold it away with the small arrow, open it again with "Show".
+ When a mission is done you hear a chime, see a banner and get
+ XP. When all main missions of a land are done, a short story
+ scene plays, you get the land's reward and the next land opens.
+
+ LAND 1 - THE LITTLE FARM
+   1. Clear 10 tiles of weeds and rocks
+   2. Plant and harvest your first crop
+   3. Feed and water your camel 3 days in a row
+   4. Store your harvest and sell it at the souq from your
+      camel's saddlebags
+   5. Complete 3 souq orders
+   6. Earn 300 coins in total
+   7. Clear the falaj channel (Uncle Saeed's house, Falaj tab)
+   Stars: pet your camel on 5 days; harvest 20 mint; let no
+   crop wilt for 5 days in a row.
+   Reward: a farmer level up, the IRON HOE, 50 coins, and the
+   road to the Falaj opens.
+
+ LAND 2 - THE FALAJ
+   1. Repair 3 broken falaj sections
+   2. Harvest crops in 3 valley plots watered by their turn
+   3. Deliver 2 big orders to Rashid
+   4. Reach farmer level 3
+   Stars: repair all 4 sections; harvest 10 crops from water-turn
+   plots; rest under the valley ghaf on 3 days.
+   Reward: the FALAJ BUCKET (holds 50 water) and 100 coins.
+   The road to the Palm Grove opens.
+
+
+--------------------------------------------------------------
+ FARMER LEVEL AND XP
+--------------------------------------------------------------
+
+ Your level and XP bar are in the top bar. You earn XP for:
+ clearing a tile 2, harvesting 2, an order 15, a big Rashid
+ order 30, repairing a falaj section 30, a mission 25, a star
+ mission 15, finishing the falaj goal 50.
+
+ Level  XP needed  Bonus
+ -----  ---------  ------------------------------------------
+   1         0     -
+   2       400     +10 max energy
+   3       900     riding 0.1x faster
+   4      1500     bag +5
+   5      2200     seeds 5% cheaper
+   6      3000     +10 max energy
+   7      3900     riding 0.1x faster
+   8      4900     bag +5
+   9      6000     seeds 5% cheaper (10% in all)
+  10      7200     +10 max energy - Master of the Oasis
+
+
+--------------------------------------------------------------
+ TOOLS (Obaid's forge in the Souq Village)
+--------------------------------------------------------------
+
+ Walk to the forge (right side of the village) or talk to Obaid.
+ Each tool goes up one step at a time.
+
+ Tool   Start                 Step 2                     Step 3
+ -----  --------------------  -------------------------  ---------------------------
+ Hoe    Palm-wood hoe         Iron hoe, 220 coins        Fine iron hoe, 650 coins
+                              (hoe work -25% energy;     (hoe work -50% energy)
+                              reward of Land 1)
+ Can    Small can (10 water)  Large can (30), 250 coins  Falaj bucket (50), 700 coins
+                                                         (reward of Land 2)
+ Bag    Cloth bag (15)        Sadu bag (25), 180 coins   Large Sadu bag (40), 500 coins
+
+
+--------------------------------------------------------------
+ LAND 2: THE FALAJ VALLEY
+--------------------------------------------------------------
+
+ Go north from the Oasis Path (the signpost by the top edge).
+ On your first visit Khalfan, the keeper of the falaj, explains.
+
+ WATER TURNS: the water is shared. Each plot gets the falaj for
+ three hours a day:
+
+   Plot A   06:00 - 09:00   (needs: Central channel)
+   Plot B   09:00 - 12:00   (needs: Central + West channel)
+   Plot C   12:00 - 15:00   (needs: Central + East channel)
+   Plot D   15:00 - 18:00   (needs: Central + South channel)
+
+ During its turn every dug tile in that plot is watered for the
+ day (on a hot day both waterings) - no can needed - as long as
+ the channel to it is repaired. Outside its turn, carry water
+ yourself (refill at the valley well). Face the turn board or
+ Khalfan for the table.
+
+ REPAIRS: the channel is broken in 4 places. Face a broken
+ section and press SPACE:
+   Central channel   4 stones, 2 palm wood,  40 coins (first)
+   West channel      5 stones, 3 palm wood,  60 coins
+   East channel      6 stones, 3 palm wood,  80 coins
+   South channel     8 stones, 4 palm wood, 120 coins
+ Each repair makes the water reach one more plot - you can see
+ it flow. Stones: piles in the valley (+2), clearing rocks (+1),
+ or Khalfan (6 coins). Palm wood: fallen wood in the valley
+ (+1), or 14 coins at the souq (Goods tab) or from Khalfan.
+
+ Once the Falaj is open, droughts come a little more often and
+ Rashid the caravan trader visits more (big orders!).
+
+
+--------------------------------------------------------------
+ MENU
+--------------------------------------------------------------
+
+ Resume, Save (shows "Saved ✓"), Journey, Pastimes, Map, Whistle (when
+ your camel is elsewhere), Oasis Restoration, Story (replay the
+ intro - your progress stays), Settings (Music: Auto / Morning
+ Palms / Falaj Breeze / Desert Stars / Off, Music and Effects
+ volume, Mute, Match my real time (UAE), farmer and camel names,
+ Export save, Import save), How to play, New game (saves this
+ farm, then starts a new one at once), Main menu (saves first).
+ The menu says: "Your game is saved automatically. You can close
+ the page any time."  The menu also has ACTIVITIES (see below).
+
+
+--------------------------------------------------------------
+ A LIVING OASIS (version 1.4)
+--------------------------------------------------------------
+
+ Your farm is still the heart of the game. Everything in this
+ part is OPTIONAL: nothing is forced, nothing is lost if you skip
+ it, and every activity can be closed at any time with its X.
+
+ PEOPLE AND THEIR DAYS
+   Everyone wakes up, walks to work, eats, sits in the MAJLIS (the
+   rug with cushions in the village) in the evening and goes home.
+   They greet you when you pass. In a sandstorm everyone stays
+   inside.
+   New villagers: JUMA and MOZA (farmers with small fields on the
+   Oasis Path), UMM KHALID (sells dried fish at the souq) and her
+   son KHALID (a boy who loves falcons).
+   The souq is busy: sellers call out, children play, chickens and
+   cats wander, the stall's goods change with the day of the week,
+   and BADER the travelling merchant comes on some days.
+
+ FRIENDSHIP (5 hearts per person)
+   Face someone and press SPACE: you chat (once a day: +1 step)
+   and can GIVE A GIFT (one a day). After the first try you can
+   see whether they love it, like it, or not. A gift never lowers
+   friendship. Every heart gives a small reward: coins, seeds, a
+   recipe (harees from Uncle Saeed), a story page, or a discount
+   (Uncle Saeed: seeds 10% cheaper at 3 hearts).
+
+ ACTIVITIES (Menu > Activities shows where and when, plus three
+ small ideas for today)
+   Falconry, the camel race, haggling and the majlis riddles are
+   PASTIMES since version 1.9 - see "OASIS PASTIMES" below.
+   Cooking      In your tent: luqaimat (flour + 2 dates), harees
+                 (2 wheat + ghee, recipe from Uncle Saeed), mint tea
+                 (2 of your mint), milky mint tea (1 mint + 1 milk
+                 from your cows). Stir in time for a perfect dish
+                 (x2) - or use Quick cook. Cooked food gives more
+                 energy (+25 / +40 / +25) or sells for 45 / 70 / 35.
+   Sadu weaving  In your tent: match the pattern (2 wool thread).
+                 "Spin wool" turns 1 wool from your sheep into 2
+                 thread. Sell the piece (60) or hang it in your tent.
+                 Quick version: a plain strip.
+   Stories       On a storyteller day, Grandmother Shamsa tells an
+                 old story in the village majlis (+15 coins).
+   Treasures     While hoeing you sometimes find old coins,
+                 pottery, shells and relics. Fill the album
+                 (Journey > Collection); each full set pays coins.
+   Stargazing    From your tent after 19:30: join the stars in
+                 order and learn the old travellers' stars.
+
+ SURPRISES every 2-3 days, announced by Uncle Saeed in the
+ morning: a rare caravan, a village wedding (lanterns, music and
+ a feast at the majlis), a lost goat to find, or a visiting
+ storyteller.
+
+ JOURNEY screen tabs: Lands, Pastimes (the Journal page, 1.9),
+ Friends, Collection, Records.
+
+
+--------------------------------------------------------------
+ THE BIGGER FARM, ANIMALS AND THE CAMPFIRE (version 1.7)
+--------------------------------------------------------------
+
+ The farm is now 32 x 24 tiles; the view follows you smoothly.
+ Your old fields, tent, storehouse and camel shelter are where they
+ were. Walk RIGHT past the camel shelter to the animal area, and
+ DOWN through the gap in the south fence to the new fields (they
+ start wild: clear the weeds and rocks first). The road to the
+ Oasis Path is now at the far right of the farm.
+
+ SHEEP PEN (2 sheep to start: Ghaima and Qutna)
+  - Every day: alfalfa feed or hay into the FEED TROUGH (1 per
+    animal) and water from your can into the WATER TROUGH (1 per
+    animal).
+  - THE FENCE IS CLOSED (since 1.9.6): the gates of the sheep pen
+    and the barn yard stay locked - Use on a gate only says "The
+    gate is closed." Only the flock goes out: the gate opens by
+    itself for them (see THE FLOCK). The feed trough, the
+    water trough and the WOOL BASKET (in the barn yard: the MILK
+    PAIL) sit ON the fence: stand outside and press SPACE on them.
+    Face the fence to pet an animal standing right behind it, or to
+    reach the barn.
+  - Fed and watered sheep give WOOL every 3 days (every 2 days when
+    very happy). Take it from the wool basket on the fence (or in
+    the pen window: Use on a trough).
+  - Sell wool at the souq, or spin it: 1 wool = 2 wool thread for
+    Sadu weaving.
+
+ THE BARN (hadheera) - a short mission
+  - In the barn yard is a building site. Bring 250 coins and 8 palm
+    wood (from the Falaj valley, or the souq), a little at a time.
+  - When it is built, 2 cows (Zubda, Asal) and a bull (Sakhr) move in.
+  - Cows give MILK every day they were fed and watered. In the barn:
+    LABAN (1 milk, +12 energy if you drink it) and CHEESE (2 milk).
+  - The BULL PULLS A PLOUGH: in the barn press "Plough with Sakhr".
+    Then 3 times that day, one hoe stroke tills a 3 x 3 square of
+    field at once for only 4 energy. Sakhr walks beside you.
+
+ EVERY ANIMAL has a name, hearts (5) and a daily "petted" check:
+ face it and press SPACE to pet it (once a day). Happy animals
+ (80 or more) give twice as much. Animals walk around their pen,
+ eat at the trough, sleep at night, and come when you press
+ "Call them". They NEVER DIE: neglected animals are only sad and
+ give nothing until you care for them again.
+
+ THE SOUQ: the stall's Goods tab sells hay (4), sheep (120), cows
+ (300) and a bull (350, cows and bulls need the barn). Sell wool
+ (25), milk (15), laban (28) and cheese (50) in the Sell tab.
+
+ THE CAMPFIRE (the stone fire pit next to your tent)
+  - Pick up DRY PALM FRONDS under the farm's palms: 1 firewood each
+    (2-3 lie there every morning). You start with 3.
+  - After 19:00, face the fire pit and press SPACE: the fire burns
+    with 2 firewood. It glows on everything nearby, sparks rise and
+    it crackles. It burns down to embers at 23:30.
+  - On some nights Uncle Saeed, Hessa and another neighbour walk
+    over and sit around it.
+  - Press SPACE at the fire to sit: +15 energy (once a night), a
+    story or a riddle (right answer: +5 coins), and sometimes a
+    small gift.
+
+ SOUND: music and effects are on from the start. Browsers only
+ allow sound after your first key press or tap - until then a small
+ "Sound on" button shows at the top right. Every action has its own
+ sound (digging, seeds, the watering can, harvesting, the bag,
+ coins, footsteps on sand, wood and stone, doors, the animals, the
+ fire, crickets, wind and rain). Settings > Music / Effects / Mute.
+
+
+
+--------------------------------------------------------------
+ LIFE AROUND THE FARM  (new in 1.8.1)
+--------------------------------------------------------------
+
+ The farm is alive now. None of this costs energy, and none of it
+ ever harms a crop, an animal or you - it is just there to enjoy.
+
+ THE FLOCK
+   Your sheep lead a small flock together with some of Uncle
+   Saeed's sheep and their lambs (6-8 sheep in all).
+   - 09:00   the pen gate swings open for them (never for you)
+             and they walk out to graze by the camel shelter in a
+             loose group behind the leader, heads down. The gate
+             closes behind them. Lambs hop after their mothers.
+             Now and then one bleats.
+   - They step gently away when you walk up, then stand still
+     for a moment - so you can still pet your own sheep.
+   - 17:45 (sunset) they walk home through the gate.
+   - At night they sleep in a cluster in the pen.
+   - Rain or sandstorm: they stay in the pen and huddle.
+   Feeding, water, wool and petting work exactly as before.
+   "Call them" in the pen window still brings your sheep to you,
+   as far as the pen fence or the edge of the grazing ground.
+
+ MEZYONA ON HER OWN
+   When you are not riding her, Mezyona lives her own day by her
+   shelter. Most of the time she sits and chews. Every so often
+   she stands up, walks to the feeder and eats, drinks at her
+   water trough, looks around, then sits down again.
+   - Sunny and hot days, 11:30-15:30: she rests in the shade of
+     the palm by the grazing ground (not when she is hungry).
+   - Heavy rain or a sandstorm: she stays by her shelter. The cows
+     and the bull stand close under the barn wall (also in the
+     midday heat), and the hens stay in the coop.
+   - Hungry or thirsty: she gets up much more often and grunts.
+   - She never leaves the farm. Whistle and she comes to you.
+   - After a ride she waits with you a while, then walks home.
+   (Only looks: the alfalfa and the trough water count only when
+   you feed her and fill the trough, as before.)
+
+ BIRDS
+   - Sparrows and doves hop and peck in little flocks. Come close
+     and the whole flock flies up with a flutter of wings and flies
+     off together in a loose V. Birds flying low throw a shadow on
+     the ground. They land again somewhere else a little later.
+   - A tall white-grey HERON stands by the falaj and the pool in
+     the daytime, strikes at the water and takes slow steps. Come
+     close and it flies off; it comes back later further along.
+   - Birds of prey circle slowly high over the oasis in the
+     daytime. Watch their shadows pass over the ground.
+   - Lots of chirping in the morning. At night only a few doves
+     stay, and sometimes an owl calls.
+   - In rain and sandstorms the birds hide.
+
+ CROWS AND THE SCARECROW
+   2-4 crows circle over the fields and try to come down. A
+   SCARECROW keeps them out of 5 tiles around it: when a crow
+   flies into that area it caws, turns away and lands outside -
+   on a fence post, a palm top or a rock. With no scarecrow near
+   a field, the crows land on the field edge and walk about.
+   CROWS NEVER EAT OR DAMAGE YOUR CROPS. They are only part of
+   the life of the farm.
+
+   Your farm starts with one scarecrow between the old fields and
+   the south fence: a plain farm scarecrow on a palm-wood cross,
+   with a burlap sack head and a stitched face, an old wide straw
+   hat and a patched work shirt, straw poking out of the sleeves,
+   its cloth moving in the wind.
+   - Use a scarecrow to open its window.
+   - MAKE ONE MORE: 2 palm wood + 1 old cloth. Uncle Saeed sells
+     old cloth at his stall (Goods tab) for 6 coins.
+   - PLACE IT: choose the scarecrow in the item bar (slot 7)
+     and use it on open ground. It never goes into a narrow
+     path, so it cannot block your way.
+   - PICK IT UP: with the scarecrow chosen, use it on a scarecrow.
+   - Up to 8 scarecrows can stand on the farm.
+
+
+--------------------------------------------------------------
+ OASIS PASTIMES  (new in 1.9)
+--------------------------------------------------------------
+
+ The farm is still the heart of the game. Around it, six short
+ Emirati pastimes break the routine. Every pastime is OPTIONAL,
+ takes under two minutes, and can be stopped any time with ESC or
+ its X without losing anything. Each pays its reward ONCE A DAY
+ (play again the same day just for fun). They open one by one, and
+ a villager tells you when a new one opens. Menu > PASTIMES (the
+ Journal page) lists all six: where, when, the reward, your best
+ score, and "Coming soon" with a small hint for the locked ones.
+ Every pastime has big on-screen buttons; you can also hold or tap
+ the picture with a mouse or a finger.
+
+ SOUQ HAGGLING (from day 3)
+   At the souq stall, Sell tab, carry a full basket (6 of one crop)
+   and press "Haggle". Pick a trader - Uncle Saeed likes polite
+   words, Hessa a good laugh, Umm Khalid straight talk, Rashid (on
+   caravan days) good manners. The trader offers the normal price;
+   answer Polite, Firm or with A joke (up to 3 replies) and watch
+   the patience face. A good haggle pays up to 20% more; if their
+   patience runs out they pay the normal price - never less. Traders
+   remember how you treated them. The extra is paid for one basket
+   a day.
+
+ FALCONRY (from day 4)
+   Uncle Saeed lends you his falcon, SAHM. Her perch is at the
+   desert edge, top right of the Oasis Path (06:00-18:30, not in a
+   sandstorm). HOLD Space (or the big button, or the picture) to
+   swing the lure until the swing bar is green, then LET GO when Sahm
+   flies into the glowing ring. 3 rounds; catches in a row make a
+   combo (x1, x2, x3). Coins once a day. Every session trains her:
+   her card shows level 1-5 (a higher level circles slower with a
+   wider ring). Level 5: Uncle Saeed builds a falcon perch by your
+   tent, and the falconry badge on your shelf is full.
+
+ MAJLIS RIDDLES (from day 5)
+   Grandmother Shamsa now sits in the village majlis every evening
+   (18:30-21:30) with dates and gahwa. Face the red rug (or talk to
+   her) for tonight's riddle: 3 answers and "A gentle hint". A wrong
+   answer gets a kind hint and a second try. A right answer raises
+   friendship with everyone sitting there and pays a few coins. One
+   riddle a night. Your 1st, 3rd, 5th and 7th right answers each
+   bring an OLD MAP PIECE.
+
+ CAMEL RACE (from day 7, Fridays 15:00-19:00)
+   Use the race board in the Souq Village to ride your camel on the
+   sand track outside the oasis against Barq, Ghazala and Sahab.
+   Tap LEFT and RIGHT in turn, in time with the drum, to build her
+   PACE (the same side twice makes her stumble). Every tap costs a
+   little STAMINA; tapping in rhythm never tires her, mashing does.
+   DASH (Space) on the green straight parts. A happy camel, fed today,
+   with hearts runs up to 6% faster. Prizes 150 / 90 / 50 coins
+   and a gold, silver or bronze cup for your shelf (4th: 10 coins).
+
+ OLD TREASURES (after the first old map piece)
+   Uncle Saeed gives you a SHOVEL (slot 8 of the item bar). Menu >
+   Pastimes > Map shows your map pieces: each is a small picture of
+   one place with a red X. Stand next to the X, face it, choose the
+   shovel and press Use. Digging costs no energy; in the wrong spot
+   you are told which way the X is. The four finds - a pottery jar,
+   old coins, a pearl and a brass coffee pot - pay 40 coins each
+   (100 more for all four) and go on the OASIS MUSEUM shelf in your
+   tent, each with its one-line story.
+
+ LUQAIMAT & GAHWA (from day 10, Thursdays 09:00-17:00)
+   Help Hessa at the frying stand next to her tea stand. Three
+   visitors each want a plate: press SCOOP when the dumpling in the
+   oil is GOLDEN (not pale, not burnt), 4 per plate, then HOLD to
+   pour the gahwa and let go between the two green marks (do not
+   spill). A plate sells for 5 coins plus its points (up to 20).
+
+ YOUR SHELF: in the tent, "Shelf & museum" shows the Oasis Museum,
+ your race trophies and the falconry badge.
+
+ SOUNDS: each pastime has its own short start, win and finish
+ sounds, a falcon's cry, a cheering crowd at the race, sizzling oil
+ and coffee being poured. The music stays calm.
+
+--------------------------------------------------------------
+ WATCH & LEARN  (new in 1.9.2, lessons in 1.9.3)
+--------------------------------------------------------------
+
+ See how to farm, sell and grow - then take over. The farm plays by
+ itself so you can learn. The demo plays with exactly your rules: it
+ walks around solid things, chooses items in the item bar, presses Use
+ and clicks the same buttons as you - same energy, clock, prices and
+ limits.
+
+ START: title screen > WATCH & LEARN (a copy of your latest farm, saved
+ as the "Demo farm"), or Menu > WATCH & LEARN > Demo farm. "Play my
+ farm" lets the demo play your farm itself - it asks first. Your own
+ save is never touched on the demo farm. The very first time, a short
+ card says: "This farm plays by itself so you can learn. Press any key
+ or tap to take over."
+
+ 6 LESSONS, shown as a row of numbers on the panel (a tick once seen):
+   1 Plant & water        4 Sell at the souq
+   2 Harvest              5 Orders pay more
+   3 Care for the camel   6 Bring the water back
+ Tap a number to jump to that lesson. When it cannot be shown right
+ now (nothing is ripe yet, the souq is closed) the panel says why and
+ the demo goes on with its day.
+
+ THE DEMO'S DAY: water every crop first; feed, water and pet the camel;
+ pull weeds; harvest; plant only seeds that grow in this season
+ (regrowing crops while money is low, then the crops that earn the most
+ coins per day, always 4-6 alfalfa for the camel); dig or clear land
+ when it has more seeds than plots; once a day the souq: read the
+ orders, deliver orders, take an order it can fill, sell, buy seeds
+ (and camel feed); a visit to Uncle Saeed to see what the falaj needs;
+ rest under the ghaf when tired; sleep before midnight.
+
+ THE PANEL "Now:": the action in bold and a one-line reason (for
+ example "Water first: crops only grow on watered days."), the lesson
+ row, today's plan as a checklist (a tick for what is done), coins
+ earned today. Buttons: x1 / x2 / x4 speed, Pause, Step (one action),
+ Take over, Back to my farm. ANY KEY OR TAP asks "Take over?" - say yes
+ and you play on from where the demo stopped.
+
+ EVERY MORNING the card "Today's lesson" shows what was harvested, sold
+ and bought, the coins before and after, the lessons seen, and one tip.
+
+ DEMO STYLE (Settings > Demo style): Careful (default, keeps some
+ savings), Fast money (spends on the best crops), Restoration first
+ (brings coins, tomatoes and mint to Uncle Saeed for the falaj).
+
+--------------------------------------------------------------
+ SAVING, SLOTS AND BACKUPS
+--------------------------------------------------------------
+
+ AUTOSAVE: the game saves by itself
+   - every 60 seconds of play,
+   - every time you travel to another place,
+   - after every sale, order, purchase, repair or mission,
+   - when you hide or close the page,
+   - and when you sleep.
+ It never saves in the middle of a story scene - it waits until
+ the scene is over. A small green "Saved ✓" appears for a moment.
+ The save keeps everything: day, clock time, place, where you
+ stand, energy, water, bag, storehouse, your camel and where she
+ is, crops, today's weather and tomorrow's forecast, orders,
+ missions and your sound settings.
+
+ Your farm is saved on this device. Use Settings > Export save to
+ move it to another device. (No account and no password.)
+
+ TITLE SCREEN
+   Continue   - "Continue as Farmer · Day 4 · The Souq Village":
+                always opens the farm you played last, exactly
+                where you were.
+   New game   - starts a fresh farm AT ONCE, with no questions: the
+                short intro story, then you play. The new farm is
+                saved by itself as a NEW farm; your older farms are
+                never deleted and stay in Load. Only when you
+                already keep 20 farms does it ask once which old
+                farm to remove.
+                Your farmer is called "Farmer" and your camel
+                "Mezyona". Rename both in Settings (and the camel
+                at her shelter too).
+   Load       - your farms (up to 20), the most recently played
+                first: the farmer's name, day, place, coins and
+                when you last played. Load one, or Delete one (it
+                asks first).
+   Settings   - sound, "Match my real time (UAE)", names, your
+                farmer's look, and Export / Import save.
+   Farmer look - optional: choose how your farmer looks for new
+                farms (New game never asks). Skin tone (6), hair
+                style (4) and colour (5), shirt colour (6), straw hat
+                on or off. Change it any time in Settings > "Change
+                your farmer's look"; it is saved with each farm.
+   How to play
+
+ MOVE YOUR GAME TO ANOTHER COMPUTER (or keep a backup)
+   1. Settings > "Export save". A small file is downloaded,
+      named like oasis-days-save-2026-11-27.json.
+   2. Copy that file to the other computer (USB stick, e-mail...).
+   3. On the other computer open Oasis Days, go to Settings >
+      "Import save" and pick the file. It becomes a new farm in
+      your list.
+   The game checks the file first. If it is not a good Oasis
+   Days save, it just says so - nothing is changed.
+
+ If your browser does not let the game save (some private
+ windows block it, or the storage is full), a red warning
+ appears with an "Export save" button: use it to keep a copy.
+
+
+--------------------------------------------------------------
+ LITTLE FARMERS AND SAFETY (v2.0)
+--------------------------------------------------------------
+
+ - Settings > Little Farmers mode: crops never wilt, every action
+   costs half the energy, nobody passes out (bedtime at 02:00),
+   the yellow arrow shows the next job every day, bigger buttons,
+   and a break reminder every 40 minutes.
+ - Turning it off, Export, Import and deleting a farm ask a
+   grown-up a small sum first.
+ - The game collects nothing and never goes online (see PRIVACY.txt).
+   Names with rude words, numbers or e-mails are not accepted.
+
+--------------------------------------------------------------
+ TIPS
+--------------------------------------------------------------
+
+ - On your first day a yellow arrow shows where to go next: it
+   bounces over the spot, or points from the edge of the screen
+   when the spot is further away. Close the tips (x) to hide it.
+ - On a phone held sideways the arrow pad sits on the left and
+   USE / Item on the right, beside the game, never on top of it.
+
+ - Feed and water your camel every morning: she gets faster.
+ - Plant a few alfalfa so you never run out of camel food.
+ - Check the forecast: before heavy rain, dig ditches; before
+   a sandstorm, leave your camel in her shelter.
+ - Don't plant more than you can water twice on a hot day.
+ - Go to the souq once a day with a full camel.
+ - Take Hessa's mint order early - mint grows in 3 days.
+ - In the valley, plant where the water will come: plot A drinks
+   at dawn, so it is the easiest plot to start with.
+ - Pick up stones and palm wood in the valley every morning.
+
+ Old saves from version 1.0 up to 1.4 still work: a copy is kept
+ first, then the save is upgraded (you keep your coins, crops,
+ camel and tools; missions you already did count at once). A farm
+ from before version 1.5 starts again on Winter, day 1 of the
+ calendar (your day counter and everything else stay). Crops that
+ do not grow in Winter simply wait for their season.

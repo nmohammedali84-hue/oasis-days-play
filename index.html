@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <!-- v2.0 "Kids Safe": the page may only load its own files: nothing from other sites, no outside connections -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Oasis Days — a cozy farming game in a desert oasis.">
+  <title>Oasis Days</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- v5.0.2: the game can be put on the home screen (js/touch.js, sw.js) -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#3b2418">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="icon" type="image/png" href="assets/icon-192.png">
+</head>
+<body>
+  <div id="wrap">
+    <div id="stage">
+      <header id="hud-top">
+        <div class="hud-box" id="hud-time">
+          <span id="hud-sun" class="sun">☀</span>
+          <div>
+            <div id="hud-day" class="hud-label"></div>
+            <div id="hud-name" class="hud-name"></div>
+            <div id="hud-clock">06:00</div>
+          </div>
+          <div class="weather-icons"><span id="hud-weather" class="w-today"></span><span class="w-arrow">›</span><span id="hud-forecast" class="w-tomorrow"></span></div>
+        </div>
+        <div class="hud-btns">
+          <button type="button" id="btn-menu" class="hud-btn"><span class="burger">☰</span> <span data-t="menu"></span></button>
+          <button type="button" id="btn-map" class="hud-btn"><span data-t="map"></span></button>
+        </div>
+        <div class="hud-box" id="hud-stats">
+          <div class="coins-col">
+            <div class="coins"><span id="hud-coin-icon"></span><b id="hud-coins">0</b><span id="hud-level" class="lv-badge"></span></div>
+            <div class="xp-row"><div class="xp-bar"><div id="xp-fill"></div></div><span id="hud-xp"></span></div>
+            <div id="hud-bag"></div>
+          </div>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label" data-t="energy"></span><div class="bar energy"><div id="energy-fill" class="fill"></div><span id="energy-num" class="bar-num"></span></div></div>
+            <div class="bar-row"><span class="bar-label" data-t="water"></span><div class="bar water"><div id="water-fill" class="fill"></div><span id="water-num" class="bar-num"></span></div></div>
+          </div>
+        </div>
+      </header>
+
+      <div id="world">
+        <canvas id="view" width="320" height="240" aria-label="Oasis Days"></canvas>
+        <div id="banner"></div>
+        <div id="mission-banner"></div>
+        <div id="tracker"></div>
+        <div id="tip"><span id="tip-text"></span><button type="button" id="tip-close" title="Hide tips" aria-label="Hide tips">×</button></div>
+        <div id="speech"><span id="speech-face"></span><div class="speech-body"><b id="speech-name"></b><span id="speech-text"></span></div><button type="button" id="speech-close" title="Close" aria-label="Close">×</button></div>
+        <div id="bubbles"></div>
+        <div id="toasts" aria-live="polite"></div>
+        <div id="autosave" aria-live="polite"></div>
+        <button type="button" id="sound-hint" title="Turn the sound on">♪ Sound on</button>
+        <div id="hint"></div>
+        <div id="item-label"></div>
+        <div id="hotbar"></div>
+      </div>
+
+      <div id="modal"><div id="modal-box" class="panel" role="dialog"></div></div>
+      <div id="fade"><span>Zzz…</span></div>
+      <div id="save-warn" role="alert"><b>⚠</b><span id="save-warn-text"></span><button type="button" id="save-warn-export" class="btn primary">Export save</button><button type="button" id="save-warn-close" class="x-close static" aria-label="Close">×</button></div>
+      <input type="file" id="import-file" accept=".json,application/json" hidden>
+    </div>
+  </div>
+
+  <!-- on-screen buttons for phones and tablets -->
+  <div id="turn-note" aria-hidden="true">&#8635; Turn your phone sideways for a bigger picture</div>
+  <div id="touch">
+    <div class="dpad">
+      <button type="button" class="pad up" data-dir="up" aria-label="up">▲</button>
+      <button type="button" class="pad left" data-dir="left" aria-label="left">◀</button>
+      <button type="button" class="pad right" data-dir="right" aria-label="right">▶</button>
+      <button type="button" class="pad down" data-dir="down" aria-label="down">▼</button>
+    </div>
+    <div class="acts">
+      <div class="smalls">
+        <button type="button" class="act-btn small" data-act="menu"><span data-t="menu"></span></button>
+        <button type="button" class="act-btn small" data-act="map"><span data-t="map"></span></button>
+        <button type="button" class="act-btn small" data-act="next"><span data-t="tool"></span></button>
+      </div>
+      <button type="button" class="act-btn big" data-act="action"><span data-t="use"></span></button>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/data-seasons.js"></script>
+  <script src="js/data-crops.js"></script>
+  <script src="js/data-chapters.js"></script>
+  <script src="js/data-world.js"></script>
+  <script src="js/data-coast.js"></script>
+  <script src="js/data-terraces.js"></script>
+  <script src="js/data-shade.js"></script>
+  <script src="js/data-stand.js"></script>
+  <script src="js/data-workshop.js"></script>
+  <script src="js/data-fair.js"></script>
+  <script src="js/data-grow.js"></script>
+  <script src="js/data-ranch.js"></script>
+  <script src="js/data-fauna.js"></script>
+  <script src="js/data-pastimes.js"></script>
+  <script src="js/data-bot.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/art-world.js"></script>
+  <script src="js/art-lands.js"></script>
+  <script src="js/art-living.js"></script>
+  <script src="js/art-people.js"></script>
+  <script src="js/art-village.js"></script>
+  <script src="js/art-pastimes.js"></script>
+  <script src="js/sprite-data.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/art-oasis.js"></script>
+  <script src="js/art-ground.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/path.js"></script>
+  <script src="js/entities.js"></script>
+  <script src="js/inventory.js"></script>
+  <script src="js/camel.js"></script>
+  <script src="js/weather.js"></script>
+  <script src="js/life.js"></script>
+  <script src="js/life-birds.js"></script>
+  <script src="js/sky.js"></script>
+  <script src="js/chapters.js"></script>
+  <script src="js/falaj.js"></script>
+  <script src="js/oasis.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/seasons.js"></script>
+  <script src="js/ranch.js"></script>
+  <script src="js/grove.js"></script>
+  <script src="js/art-coast.js"></script>
+  <script src="js/art-terraces.js"></script>
+  <script src="js/coast.js"></script>
+  <script src="js/fauna.js"></script>
+  <script src="js/pen.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/beds.js"></script>
+  <script src="js/save.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/ui-places.js"></script>
+  <script src="js/ui-journey.js"></script>
+  <script src="js/ui-save.js"></script>
+  <script src="js/activities.js"></script>
+  <script src="js/ui-seasons.js"></script>
+  <script src="js/ui-look.js"></script>
+  <script src="js/ui-ranch.js"></script>
+  <script src="js/ui-fauna.js"></script>
+  <script src="js/seeds.js"></script>
+  <script src="js/pastimes.js"></script>
+  <script src="js/pt-falcon.js"></script>
+  <script src="js/pt-race.js"></script>
+  <script src="js/pt-haggle.js"></script>
+  <script src="js/pt-riddles.js"></script>
+  <script src="js/pt-treasure.js"></script>
+  <script src="js/pt-luqaimat.js"></script>
+  <script src="js/coast-dive.js"></script>
+  <script src="js/soil.js"></script>
+  <script src="js/terraces.js"></script>
+  <script src="js/shade.js"></script>
+  <script src="js/stand.js"></script>
+  <script src="js/art-stand.js"></script>
+  <script src="js/ui-stand.js"></script>
+  <script src="js/workshop.js"></script>
+  <script src="js/art-workshop.js"></script>
+  <script src="js/ui-workshop.js"></script>
+  <script src="js/fair.js"></script>
+  <script src="js/art-fair.js"></script>
+  <script src="js/ui-fair.js"></script>
+  <script src="js/grow.js"></script>
+  <script src="js/art-grow.js"></script>
+  <script src="js/ui-grow.js"></script>
+  <script src="js/bot.js"></script>
+  <script src="js/ui-bot.js"></script>
+  <script src="js/tutorial.js"></script>
+  <script src="js/calm.js"></script>
+  <script src="js/easy.js"></script>
+  <script src="js/next.js"></script>
+  <script src="js/art-polish.js"></script>
+  <script src="js/kids.js"></script>
+  <script src="js/golden.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/map3d.js"></script>
+  <script src="js/festivals.js"></script>
+  <script src="js/critters.js"></script>
+  <script src="js/lively.js"></script>
+  <script src="js/reallife.js"></script>
+  <script src="js/placemusic.js"></script>
+  <script src="js/ambience.js"></script>
+  <script src="js/depth.js"></script>
+  <script src="js/ground.js"></script>
+  <script src="js/safe.js"></script>
+  <script src="js/touch.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
