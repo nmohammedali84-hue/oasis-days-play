@@ -190,8 +190,7 @@
       rd.readAsText(file);
     });
     $('save-warn-export').addEventListener('click', function () {
-      var ok = Save.download();
-      UI.toast(ok ? 'exported' : 'nothingToExport', null, ok ? 'good' : 'warn');
+      OD.Kids.gate('Save a copy of the farm as a file?', function () { var ok = Save.download(); UI.toast(ok ? 'exported' : 'nothingToExport', null, ok ? 'good' : 'warn'); });
     });
     $('save-warn-close').addEventListener('click', UI.hideSaveWarning);
     if (!Save.storageOk()) Save.warn();
@@ -210,14 +209,14 @@
         var names = readNames(), free = Save.firstEmpty();
         if (free) startFarm(free, names, true); else UI.openReplace(names);
         return true;
-      case 'replacepick': Save.deleteSlot(n); startFarm(n, UI.newNames || { farmer: OD.CONFIG.farmerName, camel: OD.CONFIG.camelName }, true); return true;   // the one question when all farms are full
+      case 'replacepick': OD.Kids.gate('Replace farm ' + n + '?', function () { Save.deleteSlot(n); startFarm(n, UI.newNames || { farmer: OD.CONFIG.farmerName, camel: OD.CONFIG.camelName }, true); }); return true;   // the one question when all farms are full
       case 'load': UI.openSlots('load'); return true;
       case 'slotload': loadSlot(n); return true;
       case 'slotdel': OD.Kids.gate('Delete farm ' + n + '?', function () { UI.openSlotConfirm('delete', n); }); return true;
       case 'slotpick': if (Save.info(n)) UI.openSlotConfirm('replace', n); else useSlot(n); return true;
       case 'confirmyes':
         if (UI.confirmKind === 'delete') { Save.deleteSlot(n); UI.toast('slotDeleted', { n: n }, 'good'); UI.openSlots('load'); }
-        else if (UI.confirmKind === 'replacefarm') { UI.confirmBack = null; Save.deleteSlot(n); startFarm(n, UI.newNames || { farmer: OD.CONFIG.farmerName, camel: OD.CONFIG.camelName }); }
+        else if (UI.confirmKind === 'replacefarm') OD.Kids.gate('Replace farm ' + n + '?', function () { UI.confirmBack = null; Save.deleteSlot(n); startFarm(n, UI.newNames || { farmer: OD.CONFIG.farmerName, camel: OD.CONFIG.camelName }); });
         else useSlot(n);
         return true;
       case 'savenow':

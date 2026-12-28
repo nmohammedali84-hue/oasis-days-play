@@ -6,7 +6,7 @@ window.OD = window.OD || {};
 (function (OD) {
   'use strict';
 
-  OD.VERSION = '5.0.2 "The Village Grows"';
+  OD.VERSION = '5.0.3 "The Village Grows"';
   OD.SAVE_VERSION = 7;     // v1.7: the ranch (animals, barn, campfire) and the bigger farm     // saves from 1.0 (v1) up to 1.4 (v5) are backed up and upgraded when loaded
                            // v6 adds the season calendar (older saves start on Winter, day 1) and the single seed slot
                            // v5 keeps the clock time, the place and where you and the camel stand
@@ -318,7 +318,7 @@ window.OD = window.OD || {};
     newGameTitle: 'A new farm',
     farmerNameQ: 'Your farmer\'s name',
     camelNameQ: 'Your camel\'s name',
-    farmerNamePh: 'Your name',
+    farmerNamePh: 'Your name (A to Z)',
     startFarm: 'Start farming!',
     replaceTitle: 'You already keep 20 farms. Which old farm should make room for the new one?',
     replaceInfo: '{name} · Day {day} · {coins} coins',

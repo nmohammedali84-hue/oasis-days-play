@@ -45,9 +45,11 @@
         return true;
       case 'renames':
         var f = document.getElementById('set-farmer'), c = document.getElementById('set-camel');
-        if (s && f) s.farmerName = OD.Kids.cleanName(f.value, OD.CONFIG.farmerName);        // v2.0: kind names only
-        if (s && c) s.camel.name = OD.Kids.cleanName(c.value, OD.CONFIG.camelName);
-        UI.toast('renameSaved', null, 'good'); if (OD.Save) OD.Save.request('rename');
+        if (OD.Safe) OD.Safe.refused = false;          // v5.0.3 review 3: a refused name keeps the old name
+        if (s && f) s.farmerName = f.value.trim() ? OD.Kids.cleanName(f.value, s.farmerName || OD.CONFIG.farmerName) : OD.CONFIG.farmerName;        // v2.0: kind names only
+        if (s && c) s.camel.name = c.value.trim() ? OD.Kids.cleanName(c.value, s.camel.name || OD.CONFIG.camelName) : OD.CONFIG.camelName;
+        var refused = !!(OD.Safe && OD.Safe.refused);
+        if (!refused) UI.toast('renameSaved', null, 'good'); if (OD.Save) OD.Save.request('rename');      // v5.0.3: no "saved" right after "pick a kind name"
         UI.openSound(); return true;
     }
     return false;

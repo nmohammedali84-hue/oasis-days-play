@@ -32,7 +32,7 @@
     var looksPrivate = /\d{3,}/.test(v.replace(/\s/g, '')) || /@|www|http|\.com|\.net|\.ae/i.test(low);   // phone numbers, e-mails, links
     var rude = STRONG.some(function (w) { return flat.indexOf(w) >= 0; }) ||
       WORDS.some(function (w) { return new RegExp('(^|[^a-z])' + w + '([^a-z]|$)').test(low.replace(/0/g, 'o')); });
-    if (looksPrivate || rude) { if (OD.UI && OD.UI.toast) OD.UI.toast('plain', { t: 'Please pick a kind name (no numbers, e-mails or rude words).' }, 'warn'); return fallback; }
+    if (looksPrivate || rude) { if (OD.UI && OD.UI.toast) OD.UI.toast('plain', { t: 'Please pick a kind name in English letters (A to Z).' }, 'warn'); return fallback; }
     return v;
   };
 

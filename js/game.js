@@ -966,7 +966,7 @@
       .map(function (p) { p.area = p.area || 'path'; return p; });
     if (OD.CROPS[d.special]) s.special = d.special;
     if (d.settings) { s.settings = d.settings; OD.Audio.setAll(d.settings); }
-    if (typeof d.farmerName === 'string' && d.farmerName.trim()) s.farmerName = OD.Kids ? OD.Kids.cleanName(d.farmerName, C.farmerName) : d.farmerName.trim().slice(0, 16);
+    if (typeof d.farmerName === 'string' && d.farmerName.trim()) s.farmerName = OD.Safe ? OD.Safe.kindName(d.farmerName, C.farmerName, true) : OD.Kids ? OD.Kids.cleanName(d.farmerName, C.farmerName) : d.farmerName.trim().slice(0, 16);
     s.look = OD.Look ? (d.look ? OD.Look.clean(d.look) : OD.Look.saved()) : null;     // v1.6: older farms get the default look
     s.grove = OD.Grove ? OD.Grove.read(d.grove) : null;      // v2.4
     s.coast = OD.Coast ? OD.Coast.read(d.coast) : null;      // v4.0

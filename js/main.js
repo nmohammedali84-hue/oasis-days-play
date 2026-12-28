@@ -6,7 +6,7 @@
   var canvas, ctx, stage, wrap;
   var isTouch = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
   var params = new URLSearchParams(location.search);
-  var selfTest = params.has('selftest') || params.has('self-test') || /self-?test/.test(location.hash);
+  var selfTest = !!OD.SelfTest && (params.has('selftest') || params.has('self-test') || /self-?test/.test(location.hash));   // v5.0.3: the public copy has no test
   if (params.has('touch')) isTouch = true;
   OD.isTouch = isTouch;
   OD.isSelfTest = selfTest;                      // v1.7.2: the self-test plays at the old camera distance
@@ -37,6 +37,10 @@
   }
 
   function boot() {
+    if (window.top !== window.self && !selfTest && !/\.itch\.zone$/.test(location.hostname)) {   // itch.io plays games in its own frame      // v5.0.3: inside another site's frame: offer the game's own page only
+      var a = document.createElement('a'); a.href = location.href; a.target = '_top'; a.textContent = 'Open Oasis Days'; a.className = 'btn primary';
+      a.style.cssText = 'position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:99'; document.body.innerHTML = ''; document.body.appendChild(a); return;
+    }
     canvas = document.getElementById('view');
     canvas.width = OD.VIEW_W * OD.RES; canvas.height = OD.VIEW_H * OD.RES;   // 2x pixels for fine detail
     ['stage', 'hud-top', 'world', 'view', 'bubbles'].forEach(function (id) { var e = document.getElementById(id); if (e) e.style.width = STAGE_W + 'px'; });   // v1.9.5

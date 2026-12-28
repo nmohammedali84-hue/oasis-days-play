@@ -137,6 +137,7 @@
   };
   /* tent decorations: woven Sadu pieces hanging by the door */
   Art.tentDecor = function (ctx, X, Y, n) {
+    n = Math.min(n, OD.WEAVE.maxDecor);                           // v5.0.3: never loop on a stored number
     for (var i = 0; i < n; i++) {
       var x = X + 2 + i * 4.5, y = Y + 13;
       f(ctx, x, y, 3, 5, '#b8322a'); f(ctx, x, y + 1, 3, 0.5, '#efe6d4'); f(ctx, x + 1, y + 2, 1, 1, '#1e1a18'); f(ctx, x, y + 3.5, 3, 0.5, '#d9a441');

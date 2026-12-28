@@ -361,8 +361,8 @@
   };
   UI.nameDone = function () {
     var s = OD.Game.state, inp = $('camel-name'), v = inp ? inp.value.trim().slice(0, 16) : '', fin = $('farmer-name');
-    if (fin) s.farmerName = OD.Kids.cleanName(fin.value, C.farmerName);          // v2.0: kind names only
-    s.camel.name = OD.Kids.cleanName(v, C.camelName);
+    if (fin) s.farmerName = fin.value.trim() ? OD.Kids.cleanName(fin.value, s.farmerName || C.farmerName) : C.farmerName;          // v2.0: kind names only; v5.0.3 review 3: a refused one keeps the old name
+    s.camel.name = v ? OD.Kids.cleanName(v, s.camel.name || C.camelName) : C.camelName;
     s.camelNamed = true;
     OD.Audio.play('camel');
     if (UI.nameFrom === 'rename') { UI.openCamel(); return; }
@@ -628,8 +628,8 @@
       '<p class="sub small">Turn it off to see more of the place at once.</p>' +
       // v1.5: rename the farmer and the camel
       (OD.Game.state && OD.Game.mode === 'play' ? '<h3 class="set-head">' + T('renameTitle') + '</h3><div class="row rename-row">' +
-        '<label class="name-row"><span>' + T('farmerNameQ') + '</span><input type="text" id="set-farmer" maxlength="16" value="' + OD.esc(OD.Game.state.farmerName || '') + '" autocomplete="off" spellcheck="false"></label>' +
-        '<label class="name-row"><span>' + T('camelNameQ') + '</span><input type="text" id="set-camel" maxlength="16" value="' + OD.esc(OD.Game.state.camel.name || '') + '" autocomplete="off" spellcheck="false"></label>' +
+        '<label class="name-row"><span>' + T('farmerNameQ') + '</span><input type="text" id="set-farmer" maxlength="16" value="' + OD.esc(OD.Game.state.farmerName || '') + '" placeholder="A to Z" autocomplete="off" spellcheck="false"></label>' +
+        '<label class="name-row"><span>' + T('camelNameQ') + '</span><input type="text" id="set-camel" maxlength="16" value="' + OD.esc(OD.Game.state.camel.name || '') + '" placeholder="A to Z" autocomplete="off" spellcheck="false"></label>' +
         btn('renames', '', 'primary', null, false, null, 'Save names') + '</div>' : '') +
       // v1.6: the farmer's look (skin, hair, shirt, hat)
       '<h3 class="set-head">' + T('lookTitle') + '</h3><div class="row">' + btn('look', 'lookChange') + '</div>' +
