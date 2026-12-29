@@ -1,5 +1,5 @@
 ==============================================================
-   OASIS DAYS  (version 5.2)  -  HOW TO PLAY
+   OASIS DAYS  (version 5.3)  -  HOW TO PLAY
 ==============================================================
 
 The falaj - the old water channel of the oasis - dried up years
@@ -39,6 +39,11 @@ and the wind carries sand over the dunes on dry days. Nothing to learn: just loo
 The grass has blades now. Animals and neighbours start and stop softly, and at night the herd
 lies down one after another. Every place has its own sound: waves at the coast,
 more birds in the palm grove in the morning, more wind on the dunes and terraces.
+
+New in 5.3: MY ACHIEVEMENTS. Open Menu > My achievements to see 31 things to do: farming,
+  the journey, your camel, pastimes, the village and your home. Each one you do gets a gold
+  star (and a little note the moment you do it); the others show how far you are.
+  Farms from before 5.3 get their stars for what they have already done.
 
 New in 5.2: FAMILY. On day 6 a letter comes from far away: Grandma Rose would love to live with you,
 with her grandchildren Sam and Lily.

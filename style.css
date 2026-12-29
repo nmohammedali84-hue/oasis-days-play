@@ -1079,3 +1079,24 @@ body.phone-land #fam-pic { float: left; width: 192px; height: 128px; margin: 4px
 body.phone-land .modal-famstory .fam-by { float: left; clear: left; width: 192px; margin: 0 14px 4px 0; }
 body.phone-land .modal-famstory p { text-align: left; margin: 4px 0; }
 body.phone-land .modal-famstory .fam-task, body.phone-land .modal-famstory .row { clear: both; }
+
+/* v5.3 "My Achievements": the page with a star for each one done */
+.modal-ach h3.ach-group { margin: 12px 0 4px; text-align: left; color: #7a4a1e; }
+.ach-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px; }
+.ach { display: flex; gap: 8px; align-items: flex-start; text-align: left; padding: 6px 10px; background: #f3e8cf; border: 2px solid #d8c09a; border-radius: 8px; color: #6a5a48; }
+.ach.done { background: #fff4cf; border-color: #e0a820; color: #3b2418; }
+.ach-star { font-size: 24px; line-height: 1; color: #b8a888; }
+.ach.done .ach-star { color: #e0a820; text-shadow: 0 1px 0 #8a5a10; }
+.ach-text { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.ach-bar { display: flex; gap: 6px; align-items: center; }
+.ach-bar .pbar { flex: 1; }
+.pbar.ach-total { margin: 4px auto 6px; max-width: 360px; }
+.ach-body { max-height: min(440px, 58vh); overflow-y: auto; padding-right: 4px; touch-action: pan-y; }
+body.phone-land.win-big .ach-body { max-height: none; overflow: visible; }
+.pbar.ach-total div, .ach .pbar div { background: linear-gradient(#ffe27a, #e0a820); }
+.ach-body { -webkit-mask-image: linear-gradient(#000 calc(100% - 22px), transparent); mask-image: linear-gradient(#000 calc(100% - 22px), transparent); padding-bottom: 18px; }
+body.phone-land.win-big .ach-body { -webkit-mask-image: none; mask-image: none; padding-bottom: 0; }
+body.phone-land .ach-list { grid-template-columns: 1fr; }
+body.phone-land .ach b { font-size: 22px; }
+body.phone-land .ach .small { font-size: 19px; }
+body.phone-land .ach-star { font-size: 32px; }
