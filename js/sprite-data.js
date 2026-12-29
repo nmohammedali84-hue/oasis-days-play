@@ -4612,6 +4612,381 @@ OD.SPRITE_DATA = {
    "kind": "villager",
    "d": 2
   },
+  "villager_rose": {
+   "file": "assets/sprites/villager_rose.png",
+   "fw": 32,
+   "fh": 32,
+   "w": 384,
+   "h": 1408,
+   "anims": {
+    "idle_down": {
+     "row": 0,
+     "frames": 4,
+     "fps": 5
+    },
+    "idle_up": {
+     "row": 1,
+     "frames": 4,
+     "fps": 5
+    },
+    "idle_right": {
+     "row": 2,
+     "frames": 4,
+     "fps": 5
+    },
+    "idle_left": {
+     "row": 3,
+     "frames": 4,
+     "fps": 5
+    },
+    "walk_down": {
+     "row": 4,
+     "frames": 6,
+     "fps": 12
+    },
+    "walk_up": {
+     "row": 5,
+     "frames": 6,
+     "fps": 12
+    },
+    "walk_right": {
+     "row": 6,
+     "frames": 6,
+     "fps": 12
+    },
+    "walk_left": {
+     "row": 7,
+     "frames": 6,
+     "fps": 12
+    },
+    "talk_down": {
+     "row": 8,
+     "frames": 4,
+     "fps": 6
+    },
+    "sit_down": {
+     "row": 9,
+     "frames": 2,
+     "fps": 1.5
+    },
+    "hoe_down": {
+     "row": 10,
+     "frames": 4,
+     "fps": 20
+    },
+    "hoe_up": {
+     "row": 11,
+     "frames": 4,
+     "fps": 20
+    },
+    "hoe_right": {
+     "row": 12,
+     "frames": 4,
+     "fps": 20
+    },
+    "hoe_left": {
+     "row": 13,
+     "frames": 4,
+     "fps": 20
+    },
+    "water_down": {
+     "row": 14,
+     "frames": 4,
+     "fps": 16
+    },
+    "water_up": {
+     "row": 15,
+     "frames": 4,
+     "fps": 16
+    },
+    "water_right": {
+     "row": 16,
+     "frames": 4,
+     "fps": 16
+    },
+    "water_left": {
+     "row": 17,
+     "frames": 4,
+     "fps": 16
+    },
+    "reach_down": {
+     "row": 18,
+     "frames": 4,
+     "fps": 6
+    },
+    "reach_up": {
+     "row": 19,
+     "frames": 4,
+     "fps": 6
+    },
+    "reach_right": {
+     "row": 20,
+     "frames": 4,
+     "fps": 6
+    },
+    "reach_left": {
+     "row": 21,
+     "frames": 4,
+     "fps": 6
+    }
+   },
+   "anchor": [
+    16,
+    30
+   ],
+   "kind": "villager",
+   "d": 2
+  },
+  "villager_sam": {
+   "file": "assets/sprites/villager_sam.png",
+   "fw": 32,
+   "fh": 32,
+   "w": 384,
+   "h": 1408,
+   "anims": {
+    "idle_down": {
+     "row": 0,
+     "frames": 4,
+     "fps": 5
+    },
+    "idle_up": {
+     "row": 1,
+     "frames": 4,
+     "fps": 5
+    },
+    "idle_right": {
+     "row": 2,
+     "frames": 4,
+     "fps": 5
+    },
+    "idle_left": {
+     "row": 3,
+     "frames": 4,
+     "fps": 5
+    },
+    "walk_down": {
+     "row": 4,
+     "frames": 6,
+     "fps": 12
+    },
+    "walk_up": {
+     "row": 5,
+     "frames": 6,
+     "fps": 12
+    },
+    "walk_right": {
+     "row": 6,
+     "frames": 6,
+     "fps": 12
+    },
+    "walk_left": {
+     "row": 7,
+     "frames": 6,
+     "fps": 12
+    },
+    "talk_down": {
+     "row": 8,
+     "frames": 4,
+     "fps": 6
+    },
+    "sit_down": {
+     "row": 9,
+     "frames": 2,
+     "fps": 1.5
+    },
+    "hoe_down": {
+     "row": 10,
+     "frames": 4,
+     "fps": 20
+    },
+    "hoe_up": {
+     "row": 11,
+     "frames": 4,
+     "fps": 20
+    },
+    "hoe_right": {
+     "row": 12,
+     "frames": 4,
+     "fps": 20
+    },
+    "hoe_left": {
+     "row": 13,
+     "frames": 4,
+     "fps": 20
+    },
+    "water_down": {
+     "row": 14,
+     "frames": 4,
+     "fps": 16
+    },
+    "water_up": {
+     "row": 15,
+     "frames": 4,
+     "fps": 16
+    },
+    "water_right": {
+     "row": 16,
+     "frames": 4,
+     "fps": 16
+    },
+    "water_left": {
+     "row": 17,
+     "frames": 4,
+     "fps": 16
+    },
+    "reach_down": {
+     "row": 18,
+     "frames": 4,
+     "fps": 6
+    },
+    "reach_up": {
+     "row": 19,
+     "frames": 4,
+     "fps": 6
+    },
+    "reach_right": {
+     "row": 20,
+     "frames": 4,
+     "fps": 6
+    },
+    "reach_left": {
+     "row": 21,
+     "frames": 4,
+     "fps": 6
+    }
+   },
+   "anchor": [
+    16,
+    30
+   ],
+   "kind": "villager",
+   "d": 2
+  },
+  "villager_lily": {
+   "file": "assets/sprites/villager_lily.png",
+   "fw": 32,
+   "fh": 32,
+   "w": 384,
+   "h": 1408,
+   "anims": {
+    "idle_down": {
+     "row": 0,
+     "frames": 4,
+     "fps": 5
+    },
+    "idle_up": {
+     "row": 1,
+     "frames": 4,
+     "fps": 5
+    },
+    "idle_right": {
+     "row": 2,
+     "frames": 4,
+     "fps": 5
+    },
+    "idle_left": {
+     "row": 3,
+     "frames": 4,
+     "fps": 5
+    },
+    "walk_down": {
+     "row": 4,
+     "frames": 6,
+     "fps": 12
+    },
+    "walk_up": {
+     "row": 5,
+     "frames": 6,
+     "fps": 12
+    },
+    "walk_right": {
+     "row": 6,
+     "frames": 6,
+     "fps": 12
+    },
+    "walk_left": {
+     "row": 7,
+     "frames": 6,
+     "fps": 12
+    },
+    "talk_down": {
+     "row": 8,
+     "frames": 4,
+     "fps": 6
+    },
+    "sit_down": {
+     "row": 9,
+     "frames": 2,
+     "fps": 1.5
+    },
+    "hoe_down": {
+     "row": 10,
+     "frames": 4,
+     "fps": 20
+    },
+    "hoe_up": {
+     "row": 11,
+     "frames": 4,
+     "fps": 20
+    },
+    "hoe_right": {
+     "row": 12,
+     "frames": 4,
+     "fps": 20
+    },
+    "hoe_left": {
+     "row": 13,
+     "frames": 4,
+     "fps": 20
+    },
+    "water_down": {
+     "row": 14,
+     "frames": 4,
+     "fps": 16
+    },
+    "water_up": {
+     "row": 15,
+     "frames": 4,
+     "fps": 16
+    },
+    "water_right": {
+     "row": 16,
+     "frames": 4,
+     "fps": 16
+    },
+    "water_left": {
+     "row": 17,
+     "frames": 4,
+     "fps": 16
+    },
+    "reach_down": {
+     "row": 18,
+     "frames": 4,
+     "fps": 6
+    },
+    "reach_up": {
+     "row": 19,
+     "frames": 4,
+     "fps": 6
+    },
+    "reach_right": {
+     "row": 20,
+     "frames": 4,
+     "fps": 6
+    },
+    "reach_left": {
+     "row": 21,
+     "frames": 4,
+     "fps": 6
+    }
+   },
+   "anchor": [
+    16,
+    30
+   ],
+   "kind": "villager",
+   "d": 2
+  },
   "camel": {
    "file": "assets/sprites/camel.png",
    "fw": 48,
@@ -5485,12 +5860,12 @@ OD.SPRITE_DATA = {
    "file": "assets/sprites/portraits.png",
    "fw": 64,
    "fh": 64,
-   "w": 1216,
+   "w": 1408,
    "h": 64,
    "anims": {
     "faces": {
      "row": 0,
-     "frames": 19,
+     "frames": 22,
      "fps": 8
     }
    },
@@ -5514,6 +5889,9 @@ OD.SPRITE_DATA = {
     "crewB",
     "kid1",
     "kid2",
+    "rose",
+    "sam",
+    "lily",
     "camel"
    ]
   },

@@ -333,6 +333,7 @@
     if (OD.Shade && !s.camel.riding) { var sh4 = OD.Shade.hint(tg, t); if (sh4) return sh4; }      // v4.4 the shade house
     if (OD.Stand && !s.camel.riding) { var st6 = OD.Stand.hint(tg, t); if (st6) return st6; }      // v4.6 the farm stand
     if (OD.Workshop && !s.camel.riding) { var wh7 = OD.Workshop.hint(tg, t); if (wh7) return wh7; }      // v4.7 the workshop
+    if (OD.Family && !s.camel.riding) { var fh2 = OD.Family.hint(tg, t); if (fh2) return fh2; }      // v5.2 the family house
     if (OD.Fair && !s.camel.riding) { var fh8 = OD.Fair.hint(tg); if (fh8) return fh8; }      // v4.8 the fair board
     if (OD.Grow && !s.camel.riding) { var gh9 = OD.Grow.hint(tg); if (gh9) return gh9; }      // v5.0 the village's building sites
     if (OD.Grove && !s.camel.riding) { var gh = OD.Grove.hint(tg, t, item); if (gh) return gh; }
@@ -403,6 +404,7 @@
     if (OD.Shade && !s.camel.riding) { var us4 = OD.Shade.use(tg, t); if (us4) return us4; }      // v4.4 the shade house
     if (OD.Stand && !s.camel.riding) { var us6 = OD.Stand.use(tg, t); if (us6) return us6; }      // v4.6 the farm stand
     if (OD.Workshop && !s.camel.riding) { var us7 = OD.Workshop.use(tg, t); if (us7) return us7; }      // v4.7 the workshop
+    if (OD.Family && !s.camel.riding) { var uf2 = OD.Family.use(tg, t); if (uf2) return uf2; }      // v5.2 the family house
     if (OD.Fair && !s.camel.riding) { var us8 = OD.Fair.use(tg); if (us8) return us8; }      // v4.8 the fair board
     if (OD.Grow && !s.camel.riding) { var us9 = OD.Grow.use(tg); if (us9) return us9; }      // v5.0 the village's building sites
     if (OD.Grove && !s.camel.riding) { var gr = OD.Grove.use(tg, t, item); if (gr) return gr; }

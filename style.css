@@ -1061,3 +1061,21 @@ body.phone-land.lesson-on #tracker { top: 262px; }      /* the Missions button s
 body.phone-land #lesson-card .lc-face { width: 60px; height: 60px; }
 body.phone-land #lesson-card .lc-btns .btn { font-size: 20px; padding: 6px 14px; }
 body.phone-land #lesson-card .lc-link { font-size: 19px; padding: 6px 2px; }
+
+/* v5.2 "Family": Grandma Rose's window, Sam and Lily's jobs, the story drawings */
+.fam-head { display: flex; gap: 12px; align-items: center; text-align: left; }
+.fam-head h2 { margin: 0 0 4px; }
+.fam-task { margin: 8px 0; padding: 6px 12px; background: #f7ecd2; border: 3px solid #c9a46a; border-radius: 8px; text-align: left; }
+.fam-task.done { border-color: #7aa84a; background: #eef6dc; }
+.fam-kid { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin: 6px 0; text-align: left; }
+.fam-kid .portrait { width: 40px; height: 40px; }
+.fam-kid .small { flex-basis: 100%; }
+.fam-jobs { display: flex; gap: 4px; flex-wrap: wrap; }
+.fam-heard { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+#fam-pic { display: block; width: 288px; height: 192px; margin: 6px auto 0; image-rendering: pixelated; border-radius: 6px; }
+.fam-by { margin: 2px 0 8px; color: #7a4a1e; }
+/* on a phone held sideways the drawing stands beside the story, so the whole page fits */
+body.phone-land #fam-pic { float: left; width: 192px; height: 128px; margin: 4px 14px 6px 0; }
+body.phone-land .modal-famstory .fam-by { float: left; clear: left; width: 192px; margin: 0 14px 4px 0; }
+body.phone-land .modal-famstory p { text-align: left; margin: 4px 0; }
+body.phone-land .modal-famstory .fam-task, body.phone-land .modal-famstory .row { clear: both; }

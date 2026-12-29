@@ -329,6 +329,7 @@
     if (OD.Shade) OD.Shade.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v4.4 the shade house
     if (OD.StandArt) OD.StandArt.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v4.6 the farm stand
     if (OD.WorkshopArt) OD.WorkshopArt.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v4.7 the workshop
+    if (OD.Family) OD.Family.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v5.2 the family house
     if (OD.FairArt) OD.FairArt.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v4.8 the fair board
     if (OD.GrowArt) OD.GrowArt.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v5.0 the village's building sites
     if (playing && OD.Critters) OD.Critters.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v2.7 hens, hives, gazelles

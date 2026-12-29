@@ -21,11 +21,11 @@
     //   Y fire pit   n animal fence   g gate   q animal feed trough   u animal water trough
     //   j produce basket (wool / milk). v1.9.6: the troughs and the basket sit ON the fence line, reachable from outside
     //   + the compost pit (2x1, v4.2)   A the barn (hadheera, 4x3; a building site until it is built)
-    //   m the shade house post (v4.4)   x the farm stand post (v4.6)   y the workshop post (v4.7)
+    //   m the shade house post (v4.4)   x the farm stand post (v4.6)   y the workshop post (v4.7)   b the family house post (v5.2)
     farm: [
       '################################',
       '#P.TT.D..""""HHCCC....""...P..P#',
-      '#..TT...."~~"HHCCC.....""......#',
+      '#..TT..b."~~"HHCCC.....""......#',
       '#Xo...Y.."~~".FW..++.P..UU...".#',
       '#P......."~~"..........""....P.#',
       '#___=__~~~~~~~~=___........y.x.#',
@@ -176,7 +176,7 @@
     BOARD: 23, TOOLBOX: 24, FEEDER: 25, CLIFF: 26, SHRUB: 27, WELL: 28, POTS: 29, FORGE: 30, KEEPER: 31, TURNS: 32, BROKEN: 33,
     PEN: 34, GATE: 35, AFEED: 36, AWATER: 37, BARN: 38, FIREPIT: 39, BASKET: 40, OLDPALM: 41, PRESS: 42, COOP: 43, HIVE: 44,
     SEA: 45, JETTY: 46, DHOW: 47, HUT: 48, PEARLS: 49, CAPTAIN: 50, PEARLMAN: 51, BOAT: 52, NETS: 53, COMPOST: 54,
-    RAINTANK: 55, SLUICE: 56, PIT: 57, STONEWALL: 58, STEPS: 59, WADI: 60, BOULDER: 61, LOGHIVE: 62, LOOKOUT: 63, STONEHOUSE: 64, SUHAIL: 65, JUNIPER: 66, SHADEPOST: 67, STANDPOST: 68, WORKPOST: 69 };     // v1.7: animals and the campfire; v1.9.6 the produce basket on the fence
+    RAINTANK: 55, SLUICE: 56, PIT: 57, STONEWALL: 58, STEPS: 59, WADI: 60, BOULDER: 61, LOGHIVE: 62, LOOKOUT: 63, STONEHOUSE: 64, SUHAIL: 65, JUNIPER: 66, SHADEPOST: 67, STANDPOST: 68, WORKPOST: 69, FAMILYPOST: 70 };     // v1.7: animals and the campfire; v1.9.6 the produce basket on the fence
   var CHAR = { '.': T.SAND, ',': T.FIELD, '"': T.GRASS, '#': T.FENCE, '~': T.WATER, '=': T.BRIDGE, 'r': T.ROCK, 'P': T.PALM,
     'T': T.TENT, 'S': T.STALL, '_': T.DRY, 'G': T.GHAF, 'H': T.STORE, 'C': T.SHELTER, 'W': T.TROUGH, 's': T.SIGN, 'E': T.EXIT,
     '^': T.DUNE, 'B': T.WALL, 'h': T.HOUSE, 'k': T.TEA, 'c': T.RUG, 'O': T.SPRING,
@@ -184,7 +184,7 @@
     'Q': T.KEEPER, 'J': T.TURNS, 'n': T.PEN, 'g': T.GATE, 'q': T.AFEED, 'u': T.AWATER, 'A': T.BARN, 'Y': T.FIREPIT, 'j': T.BASKET, 'L': T.OLDPALM, 'Z': T.PRESS, 'U': T.COOP, 'i': T.HIVE, '+': T.COMPOST };
   /* letters that mean something else in one map only */
   var AREA_CHAR = {
-    farm: { m: { t: T.SHADEPOST }, x: { t: T.STANDPOST }, y: { t: T.WORKPOST } },      // v4.4 the shade house post, v4.6 the farm stand post, v4.7 the workshop post
+    farm: { m: { t: T.SHADEPOST }, x: { t: T.STANDPOST }, y: { t: T.WORKPOST }, b: { t: T.FAMILYPOST } },      // v4.4 the shade house post, v4.6 the farm stand post, v4.7 the workshop post, v5.2 the family house post
     falaj: { a: { t: T.FIELD, plot: 'A' }, b: { t: T.FIELD, plot: 'B' }, c: { t: T.FIELD, plot: 'C' }, d: { t: T.FIELD, plot: 'D' },
       1: { t: T.BROKEN, section: 's1' }, 2: { t: T.BROKEN, section: 's2' }, 3: { t: T.BROKEN, section: 's3' }, 4: { t: T.BROKEN, section: 's4' } },
     coast: { z: { t: T.SEA }, d: { t: T.JETTY }, D: { t: T.DHOW }, h: { t: T.HUT }, m: { t: T.PEARLS }, c: { t: T.CAPTAIN }, M: { t: T.PEARLMAN }, b: { t: T.BOAT }, n: { t: T.NETS } },
@@ -197,7 +197,7 @@
     T.HOUSE, T.TEA, T.SPRING, T.BOARD, T.TOOLBOX, T.FEEDER, T.CLIFF, T.SHRUB, T.WELL, T.POTS, T.FORGE, T.KEEPER, T.TURNS, T.BROKEN,
     T.PEN, T.AFEED, T.AWATER, T.BARN, T.FIREPIT, T.BASKET, T.OLDPALM, T.PRESS, T.COOP, T.HIVE, T.COMPOST,
     T.SEA, T.DHOW, T.HUT, T.PEARLS, T.CAPTAIN, T.PEARLMAN, T.BOAT, T.NETS,
-    T.RAINTANK, T.SLUICE, T.PIT, T.STONEWALL, T.WADI, T.BOULDER, T.LOGHIVE, T.LOOKOUT, T.STONEHOUSE, T.SUHAIL, T.JUNIPER, T.SHADEPOST, T.STANDPOST, T.WORKPOST].forEach(function (t) { SOLID[t] = true; });
+    T.RAINTANK, T.SLUICE, T.PIT, T.STONEWALL, T.WADI, T.BOULDER, T.LOGHIVE, T.LOOKOUT, T.STONEHOUSE, T.SUHAIL, T.JUNIPER, T.SHADEPOST, T.STANDPOST, T.WORKPOST, T.FAMILYPOST].forEach(function (t) { SOLID[t] = true; });
   /* big things drawn as one picture: tile type -> size in tiles */
   var BIG = {};
   BIG[T.TENT] = [2, 2]; BIG[T.STALL] = [3, 2]; BIG[T.STORE] = [2, 2]; BIG[T.SHELTER] = [3, 2]; BIG[T.HOUSE] = [3, 2]; BIG[T.TEA] = [2, 1];

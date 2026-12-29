@@ -1,5 +1,5 @@
 ==============================================================
-   OASIS DAYS  (version 4.5)  -  HOW TO PLAY
+   OASIS DAYS  (version 5.2)  -  HOW TO PLAY
 ==============================================================
 
 The falaj - the old water channel of the oasis - dried up years
@@ -39,6 +39,29 @@ and the wind carries sand over the dunes on dry days. Nothing to learn: just loo
 The grass has blades now. Animals and neighbours start and stop softly, and at night the herd
 lies down one after another. Every place has its own sound: waves at the coast,
 more birds in the palm grove in the morning, more wind on the dunes and terraces.
+
+New in 5.2: FAMILY. On day 6 a letter comes from far away: Grandma Rose would love to live with you,
+with her grandchildren Sam and Lily.
+- Build the FAMILY HOUSE at the post with the pile of bricks, next to your tent (400 coins,
+  8 palm wood, 6 stones). Your tent becomes the house; you sleep there just as before.
+- GRANDMA ROSE sits in her rocking chair by the house. Stand next to it and press Use.
+  She tells stories from faraway lands: a lighthouse on a cold sea, a snowy bakery, a balloon over green hills and more.
+  Each story ends with a small task: plant seeds, harvest crops, sell crops, or bring her crops
+  in your bag (or on your camel). Tell her when it is done: you get seeds and a drawing by Sam or Lily.
+  A small speech bubble over her chair means she has something to tell you.
+  A new story comes two days after each task. You can read every story again in her window.
+- SAM AND LILY help on the farm every morning. In Grandma Rose's window pick a job for each:
+  Water crops (up to 6 dry crops), Pull weeds (up to 6), or Play.
+- Older farms keep everything; the letter comes on their next morning from day 6.
+
+New in 5.1: CAMEL LESSONS. Mezyona the camel teaches a new farmer 10 small goals, one at a time,
+on a card at the top: plant, water, feed her, sleep, harvest, sell, buy seeds, take an order, dig,
+and buy a better tool. The yellow arrow points the way; "Show me" plays it for you. Skip a lesson,
+or press "I know how to farm" to stop them. Menu > Settings > Play > "Camel lessons" turns them
+on or off. When the farmer walks under the card, it fades so you can see.
+
+New in 5.0.3: SAFER. Names may use English letters only, and unkind words are not allowed.
+Nothing leaves your device.
 
 New in 5.0.2: IN YOUR POCKET. Nicer hands on a phone.
 - The four ARROWS are bigger.

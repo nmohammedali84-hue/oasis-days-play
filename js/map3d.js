@@ -42,7 +42,7 @@
       case T.STORE: case T.BARN: case T.SHELTER: return [1.4, '#b07848', '#7a5230', 'roof'];
       case T.STALL: case T.TEA: case T.FORGE: return [1.0, '#c8463a', '#8a3028', 'roof'];
       case T.RUG: return [0.06, '#b8322a', '#7a2018'];
-      case T.WELL: case T.TROUGH: case T.FEEDER: case T.POTS: case T.PRESS: case T.COMPOST: case T.TURNS: case T.SHADEPOST: case T.STANDPOST: case T.WORKPOST: return [0.45, '#b8a888', '#887a60'];
+      case T.WELL: case T.TROUGH: case T.FEEDER: case T.POTS: case T.PRESS: case T.COMPOST: case T.TURNS: case T.SHADEPOST: case T.STANDPOST: case T.WORKPOST: case T.FAMILYPOST: return [0.45, '#b8a888', '#887a60'];
       case T.BROKEN: return [0.2, '#9a8a70', '#6a5e4a'];
       case T.SHRUB: return [0.35, '#5f8a3a', '#3f6028'];
       case T.EXIT: return [0.02, '#e9cf96', '#b89a68'];
