@@ -1,6 +1,6 @@
 /* Oasis Days — the home-screen copy (v5.0.2; v5.0.3: one kept copy per version, old ones removed, files fetched fresh). The newest files always come from the web first;
  * with no internet the copy kept on this device is used. Only this game's own files are kept. */
-var CACHE = 'oasis-days-5.0.3';
+var CACHE = 'oasis-days-5.1';
 function mine(url) { try { return new URL(url, location.href).origin === location.origin; } catch (e) { return false; } }
 self.addEventListener('install', function () { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {

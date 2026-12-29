@@ -1027,3 +1027,37 @@ body.phone-land.win-big #modal-box > .talk:first-of-type { padding-right: 54px; 
 #stick.held { background: rgba(42, 140, 138, .55); }
 body.stick .dpad .pad { display: none; }
 body.stick #stick { display: block; }
+
+/* ---------- v5.1 camel lessons: one goal card at the top (lessons.js) ---------- */
+#lesson-card {
+  position: absolute; left: 50%; top: 10px; transform: translateX(-50%); width: 640px;
+  display: none; align-items: flex-start; gap: 10px; padding: 6px 10px;
+  background: rgba(255, 246, 192, .96); border: 3px solid #2a8c8a; border-radius: 8px;
+  box-shadow: 0 3px 0 #3b2418; font-size: 16px; line-height: 1.25; color: #3b2418; z-index: 2;
+}
+#lesson-card.show { display: flex; animation: pop .25s ease-out; }
+#lesson-card .lc-face { flex: none; width: 48px; height: 48px; image-rendering: pixelated; border: 2px solid #3b2418; border-radius: 6px; }
+#lesson-card .lc-text { flex: 1; min-width: 0; }
+#lesson-card .lc-head b { color: #2a8c8a; }
+#lesson-card .lc-n { font-size: .8em; opacity: .75; }
+#lesson-card .lc-hello { font-size: .9em; }
+#lesson-card .lc-goal { font-weight: bold; }
+#lesson-card .lc-sub { font-size: .85em; opacity: .85; }
+#lesson-card .lc-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 5px; }
+#lesson-card .lc-btns .btn { min-width: 0; width: auto; flex: none; font-size: 14px; padding: 3px 12px; box-shadow: 0 2px 0 #3b2418; }
+#lesson-card .lc-link { background: none; border: 0; padding: 2px 0; font: inherit; font-size: .8em; color: #2a6e6c; text-decoration: underline; cursor: pointer; }
+#lesson-card { transition: opacity .25s; }
+#lesson-card.peek { opacity: .4; pointer-events: none; }      /* the farmer walks under the card: it fades */
+#lesson-card.cheer { border-color: #e8b84a; }
+#lesson-card.cheer .lc-face { animation: lc-hop .5s ease-out 2; }
+@keyframes lc-hop { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-6px); } }
+#toasts { z-index: 3; }
+body.bot-on .dpad, body.bot-on #stick { display: none; }      /* Watch & Learn plays by itself: its own buttons stay free to tap */
+body.lesson-on #tip { display: none !important; }
+body.kids #lesson-card { font-size: 19px; }
+body.kids #lesson-card .lc-btns .btn { font-size: 15px; padding: 5px 10px; }
+body.phone-land #lesson-card { top: 44px; width: 640px; font-size: 20px; }
+body.phone-land.lesson-on #tracker { top: 262px; }      /* the Missions button steps down under the card on small phones */
+body.phone-land #lesson-card .lc-face { width: 60px; height: 60px; }
+body.phone-land #lesson-card .lc-btns .btn { font-size: 20px; padding: 6px 14px; }
+body.phone-land #lesson-card .lc-link { font-size: 19px; padding: 6px 2px; }

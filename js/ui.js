@@ -622,7 +622,7 @@
       '<h3 class="set-head">Clock</h3><label class="check-row"><input type="checkbox" data-set="realTime"' + (s.realTime ? ' checked' : '') + '> ' + T('realTime') + '</label>' +
       '<p class="sub small">' + T('realTimeNote') + '</p>' +
       // v1.7.2: the closer camera
-      '<h3 class="set-head">Play</h3><label class="check-row"><input type="checkbox" data-set="easyHands"' + (!OD.Easy || OD.Easy.on() ? ' checked' : '') + '> Easy hands (SPACE picks the right tool by itself)</label>' + (OD.Touch ? OD.Touch.settingsHtml() : '') +
+      '<h3 class="set-head">Play</h3><label class="check-row"><input type="checkbox" data-set="easyHands"' + (!OD.Easy || OD.Easy.on() ? ' checked' : '') + '> Easy hands (SPACE picks the right tool by itself)</label>' + (OD.Lessons ? OD.Lessons.settingsHtml() : '') + (OD.Touch ? OD.Touch.settingsHtml() : '') +
       '<h3 class="set-head">Camera</h3><label class="check-row"><input type="checkbox" data-set="closeCam"' + (s.closeCam === true ? ' checked' : '') + '> Closer camera (x1.5: a bigger farmer, fewer tiles)</label>' +
       '<label class="check-row"><input type="checkbox" data-set="rich"' + (s.rich !== false ? ' checked' : '') + '> Rich light and shadows (turn off on a slow device)</label>' +
       '<p class="sub small">Turn it off to see more of the place at once.</p>' +
@@ -651,6 +651,7 @@
       if (e.target.checked) OD.Audio.set('little', true);
       else { e.target.checked = true; OD.Kids.gate('Turn Little Farmers mode off?', function () { OD.Audio.set('little', false); UI.openSound(); }); }
     }
+    else if (OD.Lessons && OD.Lessons.onSet(k, e.target)) { /* v5.1: camel lessons (lessons.js) */ }
     else if (OD.Touch && OD.Touch.onSet(k, e.target)) { /* v5.0.2: thumb stick, buzz, full screen (touch.js) */ }
     else if (k === 'easyHands') { if (OD.Easy) OD.Easy.set(e.target.checked); UI.refreshHotbar(); }
     else if (k === 'rich') { OD.Audio.set('rich', e.target.checked); if (OD.Depth) OD.Depth.slow = 0; }
