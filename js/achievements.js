@@ -26,6 +26,8 @@
   function villageBuilt(s) { return OD.Grow && OD.GROW ? Object.keys(OD.GROW.projects).filter(function (id) { return OD.Grow.built(s, id); }).length : 0; }
   function landsDone(s) { var d = s.journey && s.journey.done; return d ? Object.keys(d).filter(function (k) { return d[k]; }).length : 0; }
 
+  function size(s, k) { var d = s.trips && s.trips[k]; return d && typeof d === 'object' ? Object.keys(d).length : 0; }      // v5.4
+
   /* each: [id, group, name, how to get it, function (s) -> [have, need]] */
   var L = [
     ['harvest1', 'Farming', 'First harvest', 'Harvest your first crop.', function (s) { return [st(s, 'harvested'), 1]; }],
@@ -58,10 +60,17 @@
     ['stand', 'Home', 'Open for business', 'Build your farm stand.', function (s) { return [s.stand && s.stand.built ? 1 : 0, 1]; }],
     ['workshop', 'Home', 'Handy maker', 'Build the workshop.', function (s) { return [s.workshop && s.workshop.built ? 1 : 0, 1]; }],
     ['house', 'Home', 'Welcome home', 'Build the family house.', function (s) { return [s.family && s.family.lv ? 1 : 0, 1]; }],
-    ['stories', 'Home', 'Story time', 'Hear all 8 of Grandma Rose\'s stories.', function (s) { return [s.family && Array.isArray(s.family.heard) ? s.family.heard.length : 0, OD.FAMILY ? OD.FAMILY.stories.length : 8]; }]
+    ['stories', 'Home', 'Story time', 'Hear all 8 of Grandma Rose\'s stories.', function (s) { return [s.family && Array.isArray(s.family.heard) ? s.family.heard.length : 0, OD.FAMILY ? OD.FAMILY.stories.length : 8]; }],
+    ['decor', 'Home', 'Make it yours', 'Have 10 garden things on your farm.', function (s) { return [Object.keys((s.decor && s.decor.put) || {}).length, 10]; }],
+    ['photo', 'Home', 'Say cheese', 'Take a photo of your farm.', function (s) { return [st(s, 'farmPhotos'), 1]; }],
+    ['trip', 'Desert', 'Into the sand', 'Ride out on your first desert trip.', function (s) { return [st(s, 'desertTrips'), 1]; }],
+    ['wells', 'Desert', 'Water keeper', 'Dig out the 3 buried wells.', function (s) { return [size(s, 'wells'), 3]; }],
+    ['truffles', 'Desert', 'Truffle hunter', 'Dig up 20 desert truffles.', function (s) { return [st(s, 'truffles'), 20]; }],
+    ['desertfinds', 'Desert', 'Lost and found', 'Find all 12 old things in the desert.', function (s) { return [size(s, 'finds'), 12]; }],
+    ['stars', 'Desert', 'Star reader', 'Join all 6 star pictures at your camp.', function (s) { return [size(s, 'stars'), 6]; }]
   ];
   A.list = L.map(function (r) { return { id: r[0], group: r[1], name: r[2], how: r[3], get: r[4] }; });
-  A.GROUPS = ['Farming', 'Journey', 'Animals', 'Pastimes', 'Village', 'Home'];
+  A.GROUPS = ['Farming', 'Journey', 'Animals', 'Pastimes', 'Village', 'Home', 'Desert'];
 
   A.progress = function (a, s) {
     var r; try { r = a.get(s); } catch (e) { r = [0, 1]; }

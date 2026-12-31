@@ -61,13 +61,13 @@
 
   /* ---------- stories and their tasks ---------- */
   function stat(s, k) { return (s.stats && s.stats[k]) || 0; }
-  function counter(s, type) { return type === 'plant' ? stat(s, 'planted') : type === 'harvest' ? stat(s, 'harvested') : type === 'earn' ? stat(s, 'earned') : 0; }
+  function counter(s, type) { return type === 'plant' ? stat(s, 'planted') : type === 'harvest' || type === 'bring' ? stat(s, 'harvested') : type === 'earn' ? stat(s, 'earned') : 0; }
   function crops(s) { var n = 0; OD.CROP_ORDER.forEach(function (c) { n += OD.Inv.carried(s, c); }); return n; }      // the bag, and the saddlebags when the camel is here
   F.story = function (s) { var f = F.st(s); return f && f.story >= 0 ? cfg().stories[f.story] : null; };
   F.progress = function (s) {
     var st = F.story(s), f = F.st(s); if (!st) return 0;
     var t = st.task;
-    return Math.max(0, Math.min(t.n, t.type === 'bring' ? crops(s) : counter(s, t.type) - f.base.v));
+    return Math.max(0, Math.min(t.n, t.type === 'bring' ? crops(s) : t.n, counter(s, t.type) - f.base.v));      // v5.5: 'bring' = picked after she asked, and with you now
   };
   F.taskDone = function (s) { var st = F.story(s); return !!st && F.progress(s) >= st.task.n; };
   /* the next story she will tell (the first not heard yet; once all are heard, the one after the last told, round and round) */
@@ -250,6 +250,12 @@
     Object.keys(kids).forEach(function (id, i) {
       var k = kids[id];
       if (!k.x) { var a = spot(i * 5 + 1); k.x = k.tx = a.x; k.y = k.ty = a.y; }
+      var me = G().player;                                   // v5.5: a child steps aside for the farmer (they were drawn over each other)
+      if (me && Math.abs(me.x - k.x) < 13 && Math.abs(me.y - k.y) < 15) {
+        var P = cfg().play, L = P.x0 * TS + 8, E1 = P.x1 * TS + 8, dir = k.x < me.x ? -1 : 1;
+        if (me.x + dir * 13 < L || me.x + dir * 13 > E1) dir = -dir;
+        k.x = Math.max(L, Math.min(E1, k.x + dir * 45 * dt)); k.tx = k.x; k.ty = k.y; k.wait = 1; k.walking = true; k.f = dir > 0 ? 'right' : 'left'; return;
+      }
       var dx = k.tx - k.x, dy = k.ty - k.y, d = Math.sqrt(dx * dx + dy * dy);
       if (d < 0.6) { k.walking = false; k.wait -= dt; if (k.wait <= 0) { var b = spot(Math.floor(t * 7 + i * 13) & 63); k.tx = b.x; k.ty = b.y; k.wait = 2 + ((Math.floor(t * 3) + i) % 4); } return; }
       var v = Math.min(d, 18 * dt); k.x += dx / d * v; k.y += dy / d * v; k.walking = true;

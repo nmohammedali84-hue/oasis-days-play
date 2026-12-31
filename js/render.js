@@ -56,6 +56,7 @@
       });
     }
     if (area.id === 'terraces' && OD.ArtTerraces) OD.ArtTerraces.ground(ctx, area);      // v4.3 the wadi, steps and channels
+    if (area.desert) OD.ArtDesert.ground(ctx, area);      // v5.4
     if (OD.Depth) OD.Depth.ground(ctx, area);     // v3.5 soft relief, shade beside fences and walls
     OD.Map = keep;
     return c;
@@ -123,6 +124,7 @@
       OD.Depth.bake(g, things.filter(function (o) { return o.k === 'palm' || o.k === 'bush' || o.k === 'rock' || o.k === 'house'; }).map(function (o) { return { y: o.y * TS + 14, f: function (c) { thing(c, o); } }; }));     // v3.5
       things.forEach(function (o) { if (o.k !== 'dune') thing(g, o); });
     } finally { OD.Map = keep; }
+    if (area.desert) OD.ArtDesert.tint(g, area, -OUTX * TS, -OUTY * TS, W * TS, H * TS);      // v5.4
     return (outs[key] = c);
   };
 
@@ -170,6 +172,14 @@
     var tctx = tmp.getContext('2d'); tctx.scale(OD.RES, OD.RES);
     try { drawPlace(tctx, OD.Game, area, 0, false); } finally { OD.Map = keep; }
     ctx.drawImage(tmp, 0, 0, c.width, c.height);
+    return c;
+  };
+
+  /* v5.5: the whole place as one picture, with the farmer in it, at two pixels for each game pixel (no weather, no night) */
+  Render.photo = function (area) {
+    var keep = OD.Map, c = document.createElement('canvas'), g; c.width = area.w * TS * 2; c.height = area.h * TS * 2; g = c.getContext('2d'); g.scale(2, 2); g.imageSmoothingEnabled = false;
+    OD.Map = area;
+    Render.farmer = true; try { drawPlace(g, OD.Game, area, OD.Game.time, false); } finally { OD.Map = keep; Render.farmer = false; }
     return c;
   };
 
@@ -336,6 +346,8 @@
     if (playing && OD.Fest) OD.Fest.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v2.6 festival flags and lanterns
     if (OD.Coast) OD.Coast.sprites(sctx, area, t, function (y, fn, low) { sprites.push({ y: y, f: fn, low: low }); });     // v4.0 the dhow and the people of the coast
     if (OD.Terraces) OD.Terraces.sprites(sctx, area, t, function (y, fn, low) { sprites.push({ y: y, f: fn, low: low }); });     // v4.3
+    if (OD.Decor) OD.Decor.sprites(sctx, area, t, function (y, fn, low) { sprites.push({ y: y, f: fn, low: low }); }, live);     // v5.5 the garden things
+    if (OD.Desert) OD.Desert.sprites(sctx, area, t, function (y, fn, low) { sprites.push({ y: y, f: fn, low: low }); });     // v5.4
     if (OD.Grove) OD.Grove.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v2.4 the old palms and the press
     if (playing && OD.Ranch) OD.Ranch.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v1.7 animals, fences, barn, fire
     if (playing && s.world) OD.World.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });
@@ -346,7 +358,8 @@
       if (spot.hessa) sprites.push({ y: spot.hessa.y * TS + 13, f: function () { Art.hessa(ctx, spot.hessa.x * TS + 8, spot.hessa.y * TS + 13, t); } });
     }
     if (playing && !game.cutscene && live) game.entities.forEach(function (e) { sprites.push({ y: e.y, f: function () { e.draw(ctx, t, game); } }); });
-    else if (playing && s.camel.area === area.id && !s.camel.riding) sprites.push({ y: s.camel.y, f: function () { Art.camel(ctx, s.camel.x, s.camel.y, s.camel.facing, 0, { blanket: OD.Camel.blanket(s.camel) }); } });
+    else if (playing && Render.farmer && s.area === area.id && game.player) sprites.push({ y: game.player.y, f: function () { game.player.draw(ctx, t, game); } });      // v5.5 the farm photo
+    if (playing && (!live || game.cutscene) && s.camel.area === area.id && !s.camel.riding) sprites.push({ y: s.camel.y, f: function () { Art.camel(ctx, s.camel.x, s.camel.y, s.camel.facing, 0, { blanket: OD.Camel.blanket(s.camel) }); } });
 
     sprites.sort(function (a, b) { return a.y - b.y; });
     if (stand) OD.Depth.paint(ctx, stand, sprites, function (c) { ctx = c; }, area, game, t);

@@ -1,5 +1,5 @@
 ==============================================================
-   OASIS DAYS  (version 5.3)  -  HOW TO PLAY
+   OASIS DAYS  (version 5.5)  -  HOW TO PLAY
 ==============================================================
 
 The falaj - the old water channel of the oasis - dried up years
@@ -39,6 +39,25 @@ and the wind carries sand over the dunes on dry days. Nothing to learn: just loo
 The grass has blades now. Animals and neighbours start and stop softly, and at night the herd
 lies down one after another. Every place has its own sound: waves at the coast,
 more birds in the palm grove in the morning, more wind on the dunes and terraces.
+
+New in 5.5: MAKE IT YOURS. Open Menu > Decorate my farm.
+- GARDEN THINGS: choose one (fences, flowers, a lantern that glows at night, a bench, an arch and
+  more), walk to a free place on your farm and press Use. Each costs a few coins. Take back gives
+  ALL its coins back. A thing can never close your way; a garden gate and an arch let you through.
+- CLOTHES: new shirt colours for you and new blankets for your camel (only for their looks).
+- FARM PHOTO: a picture of your whole farm. Save picture keeps it on your device; nothing is sent.
+- Sam and Lily step aside when you walk by. When Grandma Rose asks you to bring crops, pick them
+  after she asks.
+
+New in 5.4: DESERT TRIPS. From day 7, ride your camel to the trail post on the Oasis Path (north,
+beside the road) and press Use. One trip a day; the ride takes an hour.
+- THREE PLACES: the Red Dunes first; dig out the lost well of one place to open the next.
+- Look for small marks in the sand and press Use: truffles (many on the days after rain), wood and
+  old things for your Desert journal. Sell the truffles at the trail post.
+- Stand still near a shy animal to see it well.
+- CAMP: after 18:00, with 1 firewood, make a fire at the ring of stones. Tap the stars in order to
+  find a star picture, then sleep under the stars: you wake up at home.
+- Walk out at the south edge to go home. Your camel always comes with you.
 
 New in 5.3: MY ACHIEVEMENTS. Open Menu > My achievements to see 31 things to do: farming,
   the journey, your camel, pastimes, the village and your home. Each one you do gets a gold

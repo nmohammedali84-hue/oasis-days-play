@@ -330,6 +330,7 @@
     if (t === T.RUG) return OD.Oasis.rashidHere(s) ? 'hintShop' : 'hintLook';
     if (OD.Coast) { var ch5 = OD.Coast.hint(tg, t); if (ch5) return ch5; }                  // v4.0 the Coast
     if (OD.Terraces) { var th4 = OD.Terraces.hint(tg, t); if (th4) return th4; }           // v4.3 the Mountain Terraces
+    if (OD.Desert) { var dh5 = OD.Desert.hint(tg, t); if (dh5) return dh5; }      // v5.4 the desert trips
     if (OD.Shade && !s.camel.riding) { var sh4 = OD.Shade.hint(tg, t); if (sh4) return sh4; }      // v4.4 the shade house
     if (OD.Stand && !s.camel.riding) { var st6 = OD.Stand.hint(tg, t); if (st6) return st6; }      // v4.6 the farm stand
     if (OD.Workshop && !s.camel.riding) { var wh7 = OD.Workshop.hint(tg, t); if (wh7) return wh7; }      // v4.7 the workshop
@@ -401,6 +402,7 @@
     if (t === T.EXIT && OD.Map.exitLocked(OD.Map.exitSide(tg.x, tg.y))) { OD.UI.toast(OD.Map.exits[OD.Map.exitSide(tg.x, tg.y)].lockText || 'rockfall', null, 'warn'); return 'locked'; }
     if (OD.Coast) { var co5 = OD.Coast.use(tg, t); if (co5) return co5; }                     // v4.0 the Coast
     if (OD.Terraces) { var te4 = OD.Terraces.use(tg, t); if (te4) return te4; }              // v4.3 the Mountain Terraces
+    if (OD.Desert) { var ud5 = OD.Desert.use(tg, t); if (ud5) return ud5; }      // v5.4 the desert trips
     if (OD.Shade && !s.camel.riding) { var us4 = OD.Shade.use(tg, t); if (us4) return us4; }      // v4.4 the shade house
     if (OD.Stand && !s.camel.riding) { var us6 = OD.Stand.use(tg, t); if (us6) return us6; }      // v4.6 the farm stand
     if (OD.Workshop && !s.camel.riding) { var us7 = OD.Workshop.use(tg, t); if (us7) return us7; }      // v4.7 the workshop

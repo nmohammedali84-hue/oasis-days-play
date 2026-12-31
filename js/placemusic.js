@@ -23,6 +23,9 @@
   T.terraces = { name: 'Echo of the Peaks', bpm: 66, root: 64, padRoot: 52, scale: [0, 2, 4, 7, 9, 11, 14],
     chords: [0, 3, 1, 4, 0, 4, 3, 0], drum: ['D', 0, 0, 0, 'T', 0, 0, 0], drumVol: 0.14, melVol: 0.28, padVol: 0.065,
     rhythms: [[1, 0, 0, 1, 0, 0, 0, 0], [0, 0, 1, 0, 1, 0, 0, 1], [1, 0, 1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 1, 0, 0, 0]] };
+  T.desert = { name: 'Caravan Road', bpm: 58, root: 57, padRoot: 45, scale: [0, 1, 4, 5, 7, 8, 10],
+    chords: [0, 0, 3, 1, 0, 3, 1, 0], drum: ['D', 0, 0, 'T', 0, 0, 'D', 0], drumVol: 0.18, melVol: 0.28, padVol: 0.065,
+    rhythms: [[1, 0, 0, 1, 0, 0, 1, 0], [1, 0, 0, 0, 0, 1, 0, 0], [0, 0, 1, 0, 1, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0]] };      // v5.4 the desert trips
   T.festival = { name: 'Festival Daf', bpm: 100, root: 62, padRoot: 50, scale: [0, 2, 4, 5, 7, 9, 10],
     chords: [0, 4, 3, 4, 0, 5, 4, 0], drum: ['D', 'T', 'T', 'D', 'T', 'T', 'D', 'T'], drumVol: 0.3, melVol: 0.34, padVol: 0.035,
     rhythms: [[1, 1, 0, 1, 1, 0, 1, 0], [1, 0, 1, 1, 0, 1, 1, 0], [1, 1, 1, 0, 1, 0, 1, 0]] };
@@ -37,6 +40,7 @@
     if (area === 'grove') return 'grove';
     if (area === 'coast') return 'coast';
     if (area === 'terraces') return 'terraces';
+    if (area === 'dunes' || area === 'plain' || area === 'ruins') return 'desert';
     if (area === 'falaj') return 'afternoon';
     return null;
   };

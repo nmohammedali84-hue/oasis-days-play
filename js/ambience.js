@@ -11,9 +11,9 @@
   var A = OD.Audio;
   OD.AMBIENCE = {
     fade: 1.1,                                   // seconds (time constant) of the fade between places
-    wind: { farm: 1, path: 1.5, village: 0.7, falaj: 0.8, grove: 0.6, coast: 1.2, terraces: 1.6 },
+    wind: { farm: 1, path: 1.5, village: 0.7, falaj: 0.8, grove: 0.6, coast: 1.2, terraces: 1.6, dunes: 1.7, plain: 1.4, ruins: 1.2 },
     waves: { coast: 1 },
-    birds: { farm: 0.8, path: 0.5, village: 0.5, falaj: 0.8, grove: 1, coast: 0.3, terraces: 0.6 },
+    birds: { farm: 0.8, path: 0.5, village: 0.5, falaj: 0.8, grove: 1, coast: 0.3, terraces: 0.6, dunes: 0.1, plain: 0.15, ruins: 0.3 },
     dawn: [5.5, 9], dayBirds: 0.25, dusk: 17.5,  // the chorus hours; how much is left through the day; the hour the birds go quiet
     vol: { waves: 0.16 },                        // layer loudness at level 1
     chirpEvery: [3, 12]                          // seconds between chirps at level 1 and near level 0

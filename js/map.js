@@ -171,12 +171,14 @@
     ]
   };
 
+  Object.keys(OD.DESERT.maps).forEach(function (id) { LAYOUTS[id] = OD.DESERT.maps[id]; });      // v5.4 the desert trips (data-desert.js)
+
   var T = { SAND: 0, FIELD: 1, GRASS: 2, FENCE: 3, WATER: 4, BRIDGE: 5, ROCK: 6, PALM: 7, TENT: 8, STALL: 9, DRY: 10,
     GHAF: 11, STORE: 12, SHELTER: 13, TROUGH: 14, SIGN: 15, EXIT: 16, DUNE: 17, WALL: 18, HOUSE: 19, TEA: 20, RUG: 21, SPRING: 22,
     BOARD: 23, TOOLBOX: 24, FEEDER: 25, CLIFF: 26, SHRUB: 27, WELL: 28, POTS: 29, FORGE: 30, KEEPER: 31, TURNS: 32, BROKEN: 33,
     PEN: 34, GATE: 35, AFEED: 36, AWATER: 37, BARN: 38, FIREPIT: 39, BASKET: 40, OLDPALM: 41, PRESS: 42, COOP: 43, HIVE: 44,
     SEA: 45, JETTY: 46, DHOW: 47, HUT: 48, PEARLS: 49, CAPTAIN: 50, PEARLMAN: 51, BOAT: 52, NETS: 53, COMPOST: 54,
-    RAINTANK: 55, SLUICE: 56, PIT: 57, STONEWALL: 58, STEPS: 59, WADI: 60, BOULDER: 61, LOGHIVE: 62, LOOKOUT: 63, STONEHOUSE: 64, SUHAIL: 65, JUNIPER: 66, SHADEPOST: 67, STANDPOST: 68, WORKPOST: 69, FAMILYPOST: 70 };     // v1.7: animals and the campfire; v1.9.6 the produce basket on the fence
+    RAINTANK: 55, SLUICE: 56, PIT: 57, STONEWALL: 58, STEPS: 59, WADI: 60, BOULDER: 61, LOGHIVE: 62, LOOKOUT: 63, STONEHOUSE: 64, SUHAIL: 65, JUNIPER: 66, SHADEPOST: 67, STANDPOST: 68, WORKPOST: 69, FAMILYPOST: 70, OLDWELL: 71, CAMP: 72, RUIN: 73 };     // v1.7: animals and the campfire; v1.9.6 the produce basket on the fence
   var CHAR = { '.': T.SAND, ',': T.FIELD, '"': T.GRASS, '#': T.FENCE, '~': T.WATER, '=': T.BRIDGE, 'r': T.ROCK, 'P': T.PALM,
     'T': T.TENT, 'S': T.STALL, '_': T.DRY, 'G': T.GHAF, 'H': T.STORE, 'C': T.SHELTER, 'W': T.TROUGH, 's': T.SIGN, 'E': T.EXIT,
     '^': T.DUNE, 'B': T.WALL, 'h': T.HOUSE, 'k': T.TEA, 'c': T.RUG, 'O': T.SPRING,
@@ -192,18 +194,20 @@
       1: { t: T.STONEWALL, section: 'w1' }, 2: { t: T.STONEWALL, section: 'w2' }, 3: { t: T.STONEWALL, section: 'w3' }, 4: { t: T.STONEWALL, section: 'w4' },
       b: { t: T.BOULDER, section: 'b1' }, c: { t: T.BOULDER, section: 'b2' }, d: { t: T.BOULDER, section: 'b3' } }
   };
+  OD.DESERT.order.forEach(function (id) { AREA_CHAR[id] = { W: { t: T.OLDWELL }, c: { t: T.CAMP }, b: { t: T.RUIN } }; });      // v5.4
   var SOLID = {};
   [T.FENCE, T.WATER, T.ROCK, T.PALM, T.TENT, T.STALL, T.DRY, T.GHAF, T.STORE, T.SHELTER, T.TROUGH, T.SIGN, T.DUNE, T.WALL,
     T.HOUSE, T.TEA, T.SPRING, T.BOARD, T.TOOLBOX, T.FEEDER, T.CLIFF, T.SHRUB, T.WELL, T.POTS, T.FORGE, T.KEEPER, T.TURNS, T.BROKEN,
     T.PEN, T.AFEED, T.AWATER, T.BARN, T.FIREPIT, T.BASKET, T.OLDPALM, T.PRESS, T.COOP, T.HIVE, T.COMPOST,
     T.SEA, T.DHOW, T.HUT, T.PEARLS, T.CAPTAIN, T.PEARLMAN, T.BOAT, T.NETS,
-    T.RAINTANK, T.SLUICE, T.PIT, T.STONEWALL, T.WADI, T.BOULDER, T.LOGHIVE, T.LOOKOUT, T.STONEHOUSE, T.SUHAIL, T.JUNIPER, T.SHADEPOST, T.STANDPOST, T.WORKPOST, T.FAMILYPOST].forEach(function (t) { SOLID[t] = true; });
+    T.RAINTANK, T.SLUICE, T.PIT, T.STONEWALL, T.WADI, T.BOULDER, T.LOGHIVE, T.LOOKOUT, T.STONEHOUSE, T.SUHAIL, T.JUNIPER, T.SHADEPOST, T.STANDPOST, T.WORKPOST, T.FAMILYPOST, T.OLDWELL, T.CAMP, T.RUIN].forEach(function (t) { SOLID[t] = true; });
   /* big things drawn as one picture: tile type -> size in tiles */
   var BIG = {};
   BIG[T.TENT] = [2, 2]; BIG[T.STALL] = [3, 2]; BIG[T.STORE] = [2, 2]; BIG[T.SHELTER] = [3, 2]; BIG[T.HOUSE] = [3, 2]; BIG[T.TEA] = [2, 1];
   BIG[T.FORGE] = [2, 1]; BIG[T.KEEPER] = [3, 2]; BIG[T.BARN] = [4, 3];
   BIG[T.DHOW] = [9, 2]; BIG[T.HUT] = [3, 2]; BIG[T.PEARLS] = [3, 2]; BIG[T.BOAT] = [3, 1]; BIG[T.NETS] = [2, 1];      // drawn by coast.js
   BIG[T.RAINTANK] = [4, 2]; BIG[T.STONEHOUSE] = [3, 2];      // drawn by terraces.js
+  BIG[T.OLDWELL] = [2, 2];      // drawn by desert.js
   var SMALL = {};    // one-tile decorations drawn as sprites
   [T.SHRUB, T.WELL, T.POTS, T.TURNS].forEach(function (t) { SMALL[t] = true; });
 
@@ -358,6 +362,7 @@
   Areas.path.exits.south.lockText = 'coastRoad';
   Areas.coast.exits.north.to = 'path';
   Areas.coast.seaRow = 10;
+  OD.DESERT.order.forEach(function (id) { Areas[id].exits.south.to = 'path'; Areas[id].mood = 'farm'; Areas[id].desert = true; });      // v5.4: the way home (you ride out from the trail post)
   Areas.farm.spawn = { x: Areas.farm.tent.x + 1, y: Areas.farm.tent.y + 2 };      // wake up below the tent door
   Areas.farm.camelHome = { x: Areas.farm.shelter.x + 1, y: Areas.farm.shelter.y + 2 };  // in front of her shelter
   Areas.farm.manureSpot = { x: Areas.farm.shelter.x + 2, y: Areas.farm.shelter.y + 2 };

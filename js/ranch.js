@@ -86,7 +86,7 @@
       var p = palms.splice(Math.floor(Math.random() * palms.length), 1)[0];
       var spots = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, 1]].map(function (d) { return { x: p.x + d[0], y: p.y + d[1] }; })
         .filter(function (q) { var t = fa.get(q.x, q.y); return (t === OD.MapT.SAND || t === OD.MapT.GRASS) && !s.pickups.some(function (k) { return k.area === 'farm' && k.x === q.x && k.y === q.y; }); });
-      if (spots.length) { var q = spots[Math.floor(Math.random() * spots.length)]; s.pickups.push({ area: 'farm', x: q.x, y: q.y, kind: 'frond' }); }
+      if (spots.length) { var q = spots[Math.floor(Math.random() * spots.length)]; if (!(s.decor && s.decor.put[q.x + ',' + q.y])) s.pickups.push({ area: 'farm', x: q.x, y: q.y, kind: 'frond' }); }
     }
   };
 

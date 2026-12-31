@@ -26,7 +26,7 @@
         return '<button type="button" class="tab' + (v.hairStyle === o.id ? ' on' : '') + '" data-ui="look" data-arg="hairStyle:' + o.id + '">' + OD.esc(o.name) + '</button>';
       }).join('') + '</div></div>' +
       swatches('Hair', L.hair.options, v.hair, function (o) { return hex(o.ramp[1]); }) +
-      swatches('Shirt', L.shirt.options, v.shirt, function (o) { return hex(o.ramp[2]); }) +
+      swatches('Shirt', L.shirt.options.filter(function (o) { return !OD.Decor || OD.Decor.shirtOpen(o.id) || o.id === v.shirt; }), v.shirt, function (o) { return hex(o.ramp[2]); }) +
       '<div class="look-row"><span class="lbl">' + T('lookHat') + '</span><div class="swatches">' +
         '<button type="button" class="tab' + (v.hat ? ' on' : '') + '" data-ui="look" data-arg="hat:1">' + T('lookHatOn') + '</button>' +
         '<button type="button" class="tab' + (!v.hat ? ' on' : '') + '" data-ui="look" data-arg="hat:0">' + T('lookHatOff') + '</button></div></div>';
