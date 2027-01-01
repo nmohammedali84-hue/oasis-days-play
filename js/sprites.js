@@ -33,7 +33,7 @@
   function usePack(cb) {
     function go() { Sprites.img = {}; loadFrom(function (f) { return OD.SPRITE_PACK[f]; }, function (bad) { Sprites.source = 'pack'; finish(bad, cb); }); }
     if (OD.SPRITE_PACK) return go();
-    var s = document.createElement('script'); s.src = 'js/sprite-pack.js';
+    var s = document.createElement('script'); s.src = 'js/sprite-pack.js?v=a8765f8d2e';
     s.onload = go; s.onerror = function () { Sprites.failed = true; if (cb) cb(false); };
     document.head.appendChild(s);
   }
@@ -44,7 +44,7 @@
   }
   Sprites.load = function (cb) {
     if (location.protocol === 'file:') return usePack(cb);
-    loadFrom(function (f) { return f; }, function (bad) {
+    loadFrom(function (f) { return f + '?v=a8765f8d2e'; }, function (bad) {
       if (bad || !readable()) return usePack(cb);
       Sprites.source = 'png'; finish(0, cb);
     });

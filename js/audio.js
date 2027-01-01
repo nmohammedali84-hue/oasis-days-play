@@ -389,7 +389,8 @@
       if (d && !(this.section.sparse && d === 'T')) daf(ac, this.out, t, d, th.drumVol * (0.8 + R() * 0.3), false);
       this.next += sd;
       this.step++;
-      if (this.step >= bars.length * 8) { // section over: maybe change track, compose the next one
+      var eve = this.want && /Eve$/.test(this.want) !== /Eve$/.test(this.track);      // v5.6: the evening is only a minute long: into it and out of it at the next chord (two bars)
+      if (this.step >= bars.length * 8 || eve && this.step % 16 === 0) { // section over: maybe change track, compose the next one
         this.step = 0; this.sectionN++;
         this.track = this.want;
         this.section = makeSection(TRACKS[this.track], this.sectionN);

@@ -295,6 +295,13 @@
   /* ---------- the shy animal ---------- */
   var beast = null;
   M.beast = function () { return beast; };
+  /* away from the farmer; with a rock or a wall behind it, to the side (v5.6: it stood still there) */
+  function away(land, b, dx, dy) {
+    var a = Math.atan2(-dy, -dx), turn = [0, 0.5, -0.5, 1, -1, 1.5, -1.5, 2, -2], i;
+    function open(q, r) { return !solidIn(land, Math.floor((b.x + Math.cos(q) * r) / TS), Math.floor((b.y - 2 + Math.sin(q) * r) / TS)); }
+    for (i = 0; i < turn.length; i++) if (open(a + turn[i], 5) && open(a + turn[i], 10)) { a += turn[i]; break; }
+    return { x: b.x + Math.cos(a) * 30, y: b.y + Math.sin(a) * 30 };
+  }
   M.tick = function (dt) {
     var s = S(), g = G(); if (!s || g.mode !== 'play') return;
     if (!M.isDesert(s.area)) { beast = null; return; }
@@ -307,7 +314,7 @@
     dt = Math.min(dt, 0.1);
     var b = beast, dx = P.x - b.x, dy = P.y - b.y, d = Math.sqrt(dx * dx + dy * dy), sp = 12;
     b.ball = false; b.go = false;
-    if (d < W.shy) { b.look = 0; if (id === 'hedgehog') { b.ball = true; return; } b.tx = b.x - dx * 3; b.ty = b.y - dy * 3; b.wait = 0; b.run = 1.2; }
+    if (d < W.shy) { b.look = 0; if (id === 'hedgehog') { b.ball = true; return; } var to = away(land, b, dx, dy); b.tx = to.x; b.ty = to.y; b.wait = 0; b.run = 1.2; }
     else if (d < W.near) {
       b.run = 0; b.d = dx >= 0 ? 1 : -1; b.wait = 1.5;
       if (!P.moving) { b.look += dt; if (b.look >= W.secs && !M.get(s).seen[id]) { M.get(s).seen[id] = s.day; OD.Level.add(s, 10); OD.Audio.play('chime'); say(D.animals[id].name + '! ' + D.animals[id].text, 'good'); save(); } } else b.look = 0;

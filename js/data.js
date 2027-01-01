@@ -6,7 +6,7 @@ window.OD = window.OD || {};
 (function (OD) {
   'use strict';
 
-  OD.VERSION = '5.5 "Make It Yours"';
+  OD.VERSION = '5.6 "Golden Light"';
   OD.SAVE_VERSION = 7;     // v1.7: the ranch (animals, barn, campfire) and the bigger farm     // saves from 1.0 (v1) up to 1.4 (v5) are backed up and upgraded when loaded
                            // v6 adds the season calendar (older saves start on Winter, day 1) and the single seed slot
                            // v5 keeps the clock time, the place and where you and the camel stand

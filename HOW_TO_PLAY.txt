@@ -1,5 +1,5 @@
 ==============================================================
-   OASIS DAYS  (version 5.5)  -  HOW TO PLAY
+   OASIS DAYS  (version 5.6)  -  HOW TO PLAY
 ==============================================================
 
 The falaj - the old water channel of the oasis - dried up years
@@ -39,6 +39,10 @@ and the wind carries sand over the dunes on dry days. Nothing to learn: just loo
 The grass has blades now. Animals and neighbours start and stop softly, and at night the herd
 lies down one after another. Every place has its own sound: waves at the coast,
 more birds in the palm grove in the morning, more wind on the dunes and terraces.
+
+New in 5.6: GOLDEN LIGHT. The village, the grove, the coast and the terraces have their own
+light by day. In the Palm Grove the shade of the leaves moves slowly. In the evening, from
+about 17:00 to 19:00, each place plays its tune softly.
 
 New in 5.5: MAKE IT YOURS. Open Menu > Decorate my farm.
 - GARDEN THINGS: choose one (fences, flowers, a lantern that glows at night, a bench, an arch and
