@@ -25,8 +25,8 @@
   SFX.seaBubble = function (ac, o, t) { for (var i = 0; i < 4; i++) note(ac, o, t + i * 0.07, 300 + i * 90, 700 + i * 160, 0.09, 0.07); };
   SFX.seaSplash = function (ac, o, t) { SFX.water(ac, o, t); for (var i = 0; i < 6; i++) note(ac, o, t + 0.1 + i * 0.06, 260 + (i % 3) * 120, 620, 0.1, 0.06); };
   SFX.oysterPry = function (ac, o, t) { note(ac, o, t, 420, 180, 0.07, 0.16, 'triangle'); note(ac, o, t + 0.07, 760, 520, 0.09, 0.12, 'triangle'); };
-  SFX.seaHeart = function (ac, o, t) { note(ac, o, t, 72, 46, 0.16, 0.4); note(ac, o, t + 0.2, 62, 40, 0.18, 0.28); };
-  SFX.ropeTug = function (ac, o, t) { for (var i = 0; i < 3; i++) note(ac, o, t + i * 0.09, 190 - i * 20, 120, 0.08, 0.14, 'triangle'); };
+  SFX.seaHeart = function (ac, o, t) { note(ac, o, t, 72, 46, 0.16, 0.4); note(ac, o, t + 0.2, 62, 40, 0.18, 0.28); note(ac, o, t, 420, 300, 0.12, 0.1); note(ac, o, t + 0.2, 380, 280, 0.13, 0.07); };      // v5.7: the second part is for phone speakers
+  SFX.ropeTug = function (ac, o, t) { for (var i = 0; i < 3; i++) note(ac, o, t + i * 0.09, 190 - i * 20, 120, 0.08, 0.14, 'triangle'), note(ac, o, t + i * 0.09, 520 - i * 40, 400, 0.06, 0.07); };
   SFX.jellySting = function (ac, o, t) { note(ac, o, t, 900, 240, 0.22, 0.12, 'sawtooth'); };
   SFX.pearlSmall = bells([1047, 1319], 0.08, 0.1); SFX.pearlFine = bells([784, 988, 1319, 1568], 0.09, 0.11); SFX.pearlDana = bells([523, 659, 784, 1047, 1319, 1568, 2093], 0.11, 0.12);
 

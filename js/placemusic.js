@@ -20,7 +20,7 @@
   T.coast = { name: 'Song of the Dhow', bpm: 76, root: 60, padRoot: 48, scale: [0, 2, 4, 5, 7, 9, 10],
     chords: [0, 0, 3, 0, 4, 3, 0, 0], drum: ['D', 0, 0, 'T', 'D', 0, 'T', 'T'], drumVol: 0.24, melVol: 0.32, padVol: 0.055,
     rhythms: [[1, 0, 0, 1, 1, 0, 0, 0], [1, 0, 1, 0, 1, 0, 0, 0], [0, 0, 1, 1, 0, 0, 1, 0], [1, 0, 0, 0, 1, 1, 0, 0]] };
-  T.terraces = { name: 'Echo of the Peaks', bpm: 66, root: 64, padRoot: 52, scale: [0, 2, 4, 7, 9, 11, 14],
+  T.terraces = { name: 'Echo of the Peaks', gain: 0.78, bpm: 66, root: 64, padRoot: 52, scale: [0, 2, 4, 7, 9, 11, 14],
     chords: [0, 3, 1, 4, 0, 4, 3, 0], drum: ['D', 0, 0, 0, 'T', 0, 0, 0], drumVol: 0.14, melVol: 0.28, padVol: 0.065,
     rhythms: [[1, 0, 0, 1, 0, 0, 0, 0], [0, 0, 1, 0, 1, 0, 0, 1], [1, 0, 1, 0, 0, 0, 0, 0], [0, 1, 0, 0, 1, 0, 0, 0]] };
   T.desert = { name: 'Caravan Road', bpm: 58, root: 57, padRoot: 45, scale: [0, 1, 4, 5, 7, 8, 10],

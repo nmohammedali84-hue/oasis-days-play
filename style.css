@@ -1136,6 +1136,8 @@ body.phone-land .modal-stars .sky { width: min(100%, 330px); }
 .decor-item span { color: #7a4a1e; }
 .modal-decor h3 { margin: 10px 0 4px; text-align: left; color: #7a4a1e; }
 .decor-swatch { width: 34px; height: 34px; flex: none; border: 3px solid #3b2418; border-radius: 8px; }
+.modal-photo .row { flex-wrap: nowrap; }
+.modal-photo .row .btn { min-width: 0; }
 .decor-pic canvas { display: block; width: auto; max-width: 100%; max-height: 56vh; margin: 6px auto; border: 2px solid #c9a46a; }
 #decor-bar { display: none; position: absolute; left: 50%; top: 84px; transform: translateX(-50%); z-index: 6; align-items: center; gap: 10px; padding: 6px 12px; background: #fff4dc; border: 3px solid #3b2418; border-radius: 10px; color: #3b2418; white-space: nowrap; pointer-events: auto; }
 #decor-bar.show { display: flex; }
@@ -1148,3 +1150,22 @@ body.touch #decor-bar canvas { width: 52px; height: 65px; }
 body.touch #decor-bar .btn { display: inline-flex; align-items: center; min-width: 0; min-height: 80px; padding: 0 20px; font-size: 26px; }
 body.touch.decorating #toasts { top: 125px; }
 #decor-bar canvas { width: 32px; height: 40px; image-rendering: pixelated; }
+
+/* v5.7 the map maker */
+.map-side { display: flex; gap: 16px; align-items: center; text-align: left; margin: 8px 0; }
+.map-side canvas { width: 330px; max-width: 52%; height: auto; flex: none; }
+.map-side p { margin: 0 0 8px; }
+.wren-map { display: block; width: 100%; max-width: 640px; height: auto; margin: 6px auto; }
+body.phone-land .map-side canvas { width: 230px; }
+.modal-mapper .fam-head { padding-right: 56px; }
+.wren-show { text-align: center; }
+body.phone-land .wren-show { display: flex; gap: 16px; align-items: center; }
+body.phone-land .wren-show > div { flex: 1 1 0; min-width: 0; }
+body.phone-land .wren-show .wren-map { width: 62%; flex: none; margin: 0; }
+body.phone-land .wren-show.big .wren-map { width: 76%; }
+body.phone-land .wren-show.big .btn { min-width: 0; padding-left: 14px; padding-right: 14px; }
+body:not(.phone-land) .wren-show { padding-top: 26px; }
+body.phone-land .wren-show .fam-head { display: block; text-align: center; padding: 0; }
+body.phone-land .wren-show .fam-head .sub { font-size: 15px; }
+body.phone-land .modal-wrenmap .wren-show h2 { padding: 0 34px; }
+.modal-photo .row { margin-bottom: 8px; }

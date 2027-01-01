@@ -1,5 +1,5 @@
 ==============================================================
-   OASIS DAYS  (version 5.6)  -  HOW TO PLAY
+   OASIS DAYS  (version 5.7)  -  HOW TO PLAY
 ==============================================================
 
 The falaj - the old water channel of the oasis - dried up years
@@ -40,6 +40,15 @@ The grass has blades now. Animals and neighbours start and stop softly, and at n
 lies down one after another. Every place has its own sound: waves at the coast,
 more birds in the palm grove in the morning, more wind on the dunes and terraces.
 
+New in 5.7: THE MAP MAKER. From day 8 a traveller rests on the Oasis Path, in the west: Wren draws
+maps, and the wind took four pages of her map.
+- Talk to her: she shows a drawing with a red cross. Walk there, face the page and press Use.
+- On the back of each page is a small job. Do it, then bring the page to Wren. One page a day.
+- When all four are back, visit her after 18:00. You get a map stand for your farm
+  (Menu > Decorate my farm); press Use in front of it to look at the map.
+- At night the moon lies on the water, and lamps glow on the coast, the terraces and in the grove.
+- Every sound was checked again: music in tune, digging and doors easier to hear on a phone.
+
 New in 5.6: GOLDEN LIGHT. The village, the grove, the coast and the terraces have their own
 light by day. In the Palm Grove the shade of the leaves moves slowly. In the evening, from
 about 17:00 to 19:00, each place plays its tune softly.
@@ -49,7 +58,9 @@ New in 5.5: MAKE IT YOURS. Open Menu > Decorate my farm.
   more), walk to a free place on your farm and press Use. Each costs a few coins. Take back gives
   ALL its coins back. A thing can never close your way; a garden gate and an arch let you through.
 - CLOTHES: new shirt colours for you and new blankets for your camel (only for their looks).
-- FARM PHOTO: a picture of your whole farm. Save picture keeps it on your device; nothing is sent.
+- FARM PHOTO (also in the Menu): a picture of your whole farm.
+  Save picture keeps it on your device. On most phones Share opens
+  the phone's own share window: you choose who gets it.
 - Sam and Lily step aside when you walk by. When Grandma Rose asks you to bring crops, pick them
   after she asks.
 
@@ -63,7 +74,7 @@ beside the road) and press Use. One trip a day; the ride takes an hour.
   find a star picture, then sleep under the stars: you wake up at home.
 - Walk out at the south edge to go home. Your camel always comes with you.
 
-New in 5.3: MY ACHIEVEMENTS. Open Menu > My achievements to see 31 things to do: farming,
+New in 5.3: MY ACHIEVEMENTS. Open Menu > My achievements to see 39 things to do: farming,
   the journey, your camel, pastimes, the village and your home. Each one you do gets a gold
   star (and a little note the moment you do it); the others show how far you are.
   Farms from before 5.3 get their stars for what they have already done.

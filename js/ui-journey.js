@@ -27,6 +27,7 @@
       });
       if (OD.Fest && OD.Fest.trackerRow) html += OD.Fest.trackerRow(s);      // v2.6.1 the coming festival and its basket
       if (OD.Fair && OD.Fair.trackerRow) html += OD.Fair.trackerRow(s);      // v4.8 the season fair and your best show crop
+      if (OD.Mapper) html += OD.Mapper.trackerRow(s);      // v5.7 the map maker
     }
     // v1.9.8: see-through when the farmer is behind it (v2.2: only the farmer)
     if (open && !hide) el.classList.toggle('peek', trackerCovers(game, el));

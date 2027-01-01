@@ -3,7 +3,8 @@
  *             price), Take back gives the whole price back. A thing never closes a way: every tile you could reach stays
  *             reachable, and doors, posts, troughs and gates keep a free tile around them.
  *   CLOTHES   new shirt colours for the farmer (then in the look window) and blankets for the camel (only looks).
- *   PHOTO     a picture of the whole farm in a frame; Save picture puts it on this device (nothing is sent anywhere).
+ *   PHOTO     a picture of the whole farm in a frame (menu > Farm photo); Save picture puts it on this device. Share opens the
+ *             device's own share window where it has one, behind the grown-ups check; the game itself sends nothing.
  *   SAVE      s.decor = { put: { "x,y": id }, shirts: {}, blankets: {}, blanket: '' }; older farms start empty (SAVE_VERSION stays 7). */
 (function (OD) {
   'use strict';
@@ -68,6 +69,8 @@
     var s = S(), k = ver + '|' + s.day + '|' + JSON.stringify(OD.Fauna.scarecrows(s)), i = y * farm.w + x; if (kept1.k !== k) kept1 = { k: k, all: C.reach(), t: {} };
     if (kept1.t[i] === undefined) kept1.t[i] = C.reach(i) < kept1.all - 1; return kept1.t[i];
   };
+  /* v5.7: a gift is yours once: there is one, and only after Wren gave it */
+  C.gift = function (s, id) { var p = C.get(s).put; return !!(OD.Mapper && OD.Mapper.get(s).done) && !Object.keys(p).some(function (k) { return p[k] === id; }); };
   /* why it cannot stand here ('' = it can) */
   C.why = function (id, x, y) {
     var s = S(), k = x + ',' + y, P = G().player, c = s.camel;
@@ -75,6 +78,7 @@
     if (Object.keys(C.get(s).put).length >= D.max) return 'Your farm is full of lovely things already. Take one back first.';
     if (s.coins < D.items[id].price) return 'You need ' + D.items[id].price + ' coins for this.';
     if (C.at(x, y)) return 'Something stands here already.';
+    if (D.items[id].gift && !C.gift(s, id)) return 'You have put it down already.';
     if (!open(x, y) || farm.solid(x, y) || s.ditches[k] || s.debris[k]) return 'Put it on free sand or grass, not on the field.';
     if (G().pickupAt(x, y) || OD.World.goatAt(s, 'farm', x, y)) return 'Something lies here. Pick it up first.';
     if (kept(x, y, id)) return 'This place must stay free.';
@@ -94,7 +98,7 @@
   };
   C.take = function (x, y) {
     var s = S(), id = C.at(x, y); if (!id) { say('Nothing to take back here.'); return false; }
-    delete C.get(s).put[x + ',' + y]; ver++; s.coins += D.items[id].price; G().player.actT = 1; OD.Audio.play('pickup'); say(D.items[id].name + ' taken back: +' + D.items[id].price + ' coins.', 'good'); save(); return true;
+    delete C.get(s).put[x + ',' + y]; ver++; s.coins += D.items[id].price; G().player.actT = 1; OD.Audio.play('pickup'); say(D.items[id].name + ' taken back' + (D.items[id].gift ? '.' : ': +' + D.items[id].price + ' coins.'), 'good'); save(); return true;
   };
 
   /* ---------- decorating: Use puts or takes ---------- */
@@ -114,7 +118,7 @@
     }
     var it = D.items[C.mode], g = bar.querySelector('canvas').getContext('2d'); icon(g, C.mode, 64, 80);
     bar.querySelector('canvas').style.display = it ? '' : 'none';
-    bar.querySelector('span').innerHTML = it ? '<b>' + it.name + '</b><br>' + it.price + ' of your ' + S().coins + (S().coins === 1 ? ' coin' : ' coins') : '<b>Take back</b><br>Face a thing';
+    bar.querySelector('span').innerHTML = it ? '<b>' + it.name + '</b><br>' + (it.gift ? 'A gift' : it.price + ' of your ' + S().coins + (S().coins === 1 ? ' coin' : ' coins')) : '<b>Take back</b><br>Face a thing';
     bar.classList.add('show'); document.body.classList.add('decorating');
   }
   var ctx0 = G().contextAction, use0 = G().useAction, last = { k: '', r: false };
@@ -138,8 +142,8 @@
     function t(id, name) { return '<button type="button" class="tab' + (tab === id ? ' on' : '') + '" data-ui="decor" data-arg="tab:' + id + '">' + name + '</button>'; }
     html = '<div class="shop-head"><h2>Make it yours</h2><div class="purse">' + UI.icon('coin') + '<b>' + s.coins + '</b></div></div><div class="tabs">' + t('things', 'Garden things') + t('clothes', 'Clothes') + '</div>';
     if (tab === 'things') {
-      html += '<p class="sub small">' + E(away ? 'Go to your farm to decorate it.' : 'Choose a thing and put it where you like. Taking it back gives all your coins back.') + '</p><div class="ach-body"><div class="decor-list">' + D.order.map(function (id) {
-        var it = D.items[id]; return '<button type="button" class="decor-item" data-ui="decor" data-arg="put:' + id + '"' + (away || s.coins < it.price ? ' disabled' : '') + '><canvas width="64" height="80" data-decor="' + id + '"></canvas><b>' + E(it.name) + '</b><span>' + it.price + ' coins</span></button>';
+      html += '<p class="sub small">' + E(away ? 'Go to your farm to decorate it.' : 'Choose a thing and put it where you like. Taking it back gives all your coins back.') + '</p><div class="ach-body"><div class="decor-list">' + D.order.filter(function (id) { return !D.items[id].gift || C.gift(s, id); }).map(function (id) {
+        var it = D.items[id]; return '<button type="button" class="decor-item" data-ui="decor" data-arg="put:' + id + '"' + (away || s.coins < it.price ? ' disabled' : '') + '><canvas width="64" height="80" data-decor="' + id + '"></canvas><b>' + E(it.name) + '</b><span>' + (it.gift ? 'A gift' : it.price + ' coins') + '</span></button>';
       }).join('') + '</div></div>';
     } else {
       html += '<div class="ach-body"><h3>Shirts</h3>' + D.shirts.map(function (q) { var own = c.shirts[q.id], wear = OD.Look.current().shirt === q.id; return row(q.ramp[2], q, own, wear, 'shirt'); }).join('') +
@@ -169,20 +173,34 @@
   C.photo = function () {
     var s = S(), pic = OD.Render.photo(farm), B = 28, F = 84, c = document.createElement('canvas'), g; c.width = pic.width + B * 2; c.height = pic.height + B + F; g = c.getContext('2d');
     g.fillStyle = '#fff8e8'; g.fillRect(0, 0, c.width, c.height); g.fillStyle = '#e0a820'; g.fillRect(B - 6, B - 6, pic.width + 12, pic.height + 12); g.drawImage(pic, B, B);
-    g.fillStyle = '#3b2418'; g.textBaseline = 'middle'; g.font = 'bold 34px "Trebuchet MS", Verdana, sans-serif'; g.fillText(!s.farmerName || s.farmerName === 'Farmer' ? 'My oasis farm' : 'The farm of ' + s.farmerName, B, c.height - F / 2);
+    g.fillStyle = '#3b2418'; g.textBaseline = 'middle'; g.font = 'bold 34px "Trebuchet MS", Verdana, sans-serif'; g.fillText('My oasis farm', B, c.height - F / 2);
     g.textAlign = 'right'; g.font = '24px "Trebuchet MS", Verdana, sans-serif'; g.fillText('Day ' + s.day + ' · Oasis Days', c.width - B, c.height - F / 2);
     return c;
   };
-  C.openPhoto = function () {
-    var c = C.photo(); G().stat('farmPhotos'); OD.Audio.play('click'); C.last = c; c.id = 'decor-photo'; c.setAttribute('role', 'img'); c.setAttribute('aria-label', 'A picture of your farm');
-    UI.open('photo', '<h2>Your farm photo</h2><div class="decor-pic"></div><p class="sub small">Save picture keeps it on this device. Then you can show it to your friends.</p><div class="row">' + UI.btn('decor', '', 'primary', 'savephoto', false, null, 'Save picture') + UI.btn('decor', '', '', 'back', false, null, 'Back') + '</div>');
+  /* can this device hand a picture to another app? (most phones can) */
+  C.canShare = function () { try { return !!(navigator.share && navigator.canShare && navigator.canShare({ files: [new File(['x'], 'x.png', { type: 'image/png' })] })); } catch (e) { return false; } };
+  C.openPhoto = function (fromMenu) { C.sharing = false;
+    C.photoBack = fromMenu ? 'menu' : 'back';
+    var c = C.photo(); C.file = null;
+    if (c.toBlob && C.canShare()) c.toBlob(function (b) { if (b && C.last === c) C.file = new File([b], C.photoName(), { type: 'image/png' }); }, 'image/png');      // made now: a share must start inside the tap
+    G().stat('farmPhotos'); OD.Audio.play('click'); C.last = c; c.id = 'decor-photo'; c.setAttribute('role', 'img'); c.setAttribute('aria-label', 'A picture of your farm');
+    UI.open('photo', '<h2>Your farm photo</h2><div class="decor-pic"></div><p class="sub small">' + (C.canShare() ? 'Share it with your friends, or keep it on this device.' : 'Save picture keeps it on this device. Then you can show it to your friends.') + '</p><div class="row">' + (C.canShare() ? UI.btn('decor', '', 'primary', 'sharephoto', false, null, 'Share') : '') + UI.btn('decor', '', C.canShare() ? '' : 'primary', 'savephoto', false, null, 'Save picture') + UI.btn('decor', '', '', C.photoBack, false, null, 'Back') + '</div>');
     document.querySelector('#modal-box .decor-pic').appendChild(c);
+  };
+  C.photoName = function () { return 'my-oasis-farm-day-' + S().day + '.png'; };
+  /* the device's own window asks who gets it; the game never knows */
+  C.sharePhoto = function () {
+    if (!C.file) { say('The picture is not ready yet. Try again.', 'warn'); return false; }
+    var d = { files: [C.file], title: 'My oasis farm', text: 'My farm in Oasis Days' + (location.protocol === 'https:' ? ': ' + location.origin + location.pathname : '') };
+    if (C.sharing) return false;      // the share window is open already
+    C.sharing = true; navigator.share(d).then(function () { C.sharing = false; }, function (e) { C.sharing = false; if (!e || e.name !== 'AbortError') say('Sharing did not work. Use Save picture.', 'warn'); });
+    return true;
   };
   C.savePhoto = function () {
     if (!C.last || !C.last.toBlob) return false;
     C.last.toBlob(function (blob) {
       if (!blob) { say('The picture could not be saved.', 'warn'); return; }
-      var url = URL.createObjectURL(blob), a = document.createElement('a'); a.href = url; a.download = 'my-oasis-farm-day-' + S().day + '.png'; a.style.display = 'none'; document.body.appendChild(a); a.click();
+      var url = URL.createObjectURL(blob), a = document.createElement('a'); a.href = url; a.download = C.photoName(); a.style.display = 'none'; document.body.appendChild(a); a.click();
       setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 1500);
     }, 'image/png');
     return true;
@@ -197,7 +215,8 @@
     else if (p[0] === 'tab') { OD.Audio.play('click'); C.open(p[1] === 'clothes' ? 'clothes' : 'things'); }
     else if (p[0] === 'shirt') { C.buyShirt(p[1]); C.open(); }
     else if (p[0] === 'blanket') { C.buyBlanket(p[1]); C.open(); }
-    else if (p[0] === 'photo') C.openPhoto();
+    else if (p[0] === 'photo' || p[0] === 'photomenu') C.openPhoto(p[0] === 'photomenu');
+    else if (p[0] === 'sharephoto') OD.Kids.gate('Share a picture of the farm?', C.sharePhoto);
     else if (p[0] === 'savephoto') OD.Kids.gate('Save a picture of the farm?', C.savePhoto);
     else if (p[0] === 'menu') UI.openPause();
     else if (p[0] === 'open' || p[0] === 'back') { OD.Audio.play('click'); C.open(); }
@@ -208,7 +227,7 @@
   UI.openPause = function () {
     pause0.apply(this, arguments);
     var col = document.querySelector('#modal-box .col'), ref = col && col.querySelector('[data-ui="journey"]');
-    if (col) { var w = document.createElement('div'); w.innerHTML = UI.btn('decor', '', '', 'open', false, null, 'Decorate my farm'); col.insertBefore(w.firstChild, ref || null); }
+    if (col) { var w = document.createElement('div'); w.innerHTML = UI.btn('decor', '', '', 'open', false, null, 'Decorate my farm'); col.insertBefore(w.firstChild, ref || null); w.innerHTML = UI.btn('decor', '', '', 'photomenu', false, null, 'Farm photo'); col.insertBefore(w.firstChild, ref || null); }
   };
 
   /* ---------- drawing ---------- */

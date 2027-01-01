@@ -56,6 +56,7 @@
     ['fair', 'Village', 'Blue-ribbon farmer', 'Win a gold ribbon at the Season Fair.', function (s) { return [gold(s), 1]; }],
     ['festival', 'Village', 'Festival star', 'Bring Hessa\'s basket to a festival.', function (s) { var d = s.fest && s.fest.done; return [d ? Object.keys(d).filter(function (k) { return d[k]; }).length : 0, 1]; }],
     ['village', 'Village', 'Good neighbour', 'Help build something for the village.', function (s) { return [villageBuilt(s), 1]; }],
+    ['mapper', 'Village', 'On the map', 'Help Wren find the 4 pages of her map.', function (s) { return [s.mapper ? s.mapper.n : 0, 4]; }],      // v5.7
     ['shade', 'Home', 'Cool summer', 'Build every step of the shade house.', function (s) { return [OD.Shade ? OD.Shade.lv(s) : 0, OD.SHADE ? OD.SHADE.steps.length : 3]; }],
     ['stand', 'Home', 'Open for business', 'Build your farm stand.', function (s) { return [s.stand && s.stand.built ? 1 : 0, 1]; }],
     ['workshop', 'Home', 'Handy maker', 'Build the workshop.', function (s) { return [s.workshop && s.workshop.built ? 1 : 0, 1]; }],

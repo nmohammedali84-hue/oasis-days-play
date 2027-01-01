@@ -345,9 +345,11 @@
     if (playing && OD.Critters) OD.Critters.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v2.7 hens, hives, gazelles
     if (playing && OD.Fest) OD.Fest.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v2.6 festival flags and lanterns
     if (OD.Coast) OD.Coast.sprites(sctx, area, t, function (y, fn, low) { sprites.push({ y: y, f: fn, low: low }); });     // v4.0 the dhow and the people of the coast
+    if (OD.NightLight) OD.NightLight.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v5.7 lamps
     if (OD.Terraces) OD.Terraces.sprites(sctx, area, t, function (y, fn, low) { sprites.push({ y: y, f: fn, low: low }); });     // v4.3
     if (OD.Decor) OD.Decor.sprites(sctx, area, t, function (y, fn, low) { sprites.push({ y: y, f: fn, low: low }); }, live);     // v5.5 the garden things
     if (OD.Desert) OD.Desert.sprites(sctx, area, t, function (y, fn, low) { sprites.push({ y: y, f: fn, low: low }); });     // v5.4
+    if (OD.Mapper) OD.Mapper.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v5.7 the map maker
     if (OD.Grove) OD.Grove.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v2.4 the old palms and the press
     if (playing && OD.Ranch) OD.Ranch.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });     // v1.7 animals, fences, barn, fire
     if (playing && s.world) OD.World.sprites(sctx, area, t, function (y, fn) { sprites.push({ y: y, f: fn }); });

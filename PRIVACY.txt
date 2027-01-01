@@ -3,7 +3,7 @@ OASIS DAYS — PRIVACY AND SAFETY (v2.0 "Kids Safe")
 Oasis Days collects NOTHING.
 
 - No account and no sign-in.
-- No names, e-mails, photos, location or device data are collected or sent anywhere.
+- The game collects and sends no names, e-mails, photos, location or device data.
 - No ads, no in-game purchases, no chat with other players, no tracking, no analytics.
 - No links that open other websites from inside the game.
 - The game is one page that only loads its own files (a Content-Security-Policy in
@@ -11,10 +11,13 @@ Oasis Days collects NOTHING.
 - Your farm, your settings and the names you type are saved only in this browser
   on this device (local storage). "Export save" makes a file only when a grown-up
   chooses to, and it stays on your device.
+- "Farm photo" makes a picture of your farm. It leaves the device only if you press Share
+  and choose someone in your phone's own share window (Little Farmers mode asks a grown-up first).
+  The picture shows the farm and the day, and no name. The game's web address goes with it.
 - Names are checked: no rude words, phone numbers, e-mails or web addresses.
 
 Little Farmers mode (Settings): crops never wilt, half the tiredness, no passing out,
 the guide arrow every day, bigger buttons and a break reminder every 40 minutes.
-Turning it off, exporting, importing and deleting farms ask a grown-up a small sum first.
+Turning it off, sharing or saving a picture, exporting, importing and deleting farms ask a grown-up a small sum first.
 
 Questions: ask the people who gave you the game.

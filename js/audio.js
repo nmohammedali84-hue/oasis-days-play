@@ -41,6 +41,7 @@
     return ac.__odNoise;
   }
   function env(g, t, a, peak, dur) {
+    g.gain.value = 0;      // v5.7: silent until its time: the first grain of a noise could slip out at full strength, a hard click
     g.gain.setValueAtTime(0.0001, t);
     g.gain.exponentialRampToValueAtTime(Math.max(0.0002, peak), t + a);
     g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
@@ -75,22 +76,28 @@
   function pluckBuf(ac, midi) {
     var cache = ac.__odPluck || (ac.__odPluck = {});
     if (cache[midi]) return cache[midi];
-    var sr = ac.sampleRate, f = mtof(midi), N = Math.max(2, Math.round(sr / f)), len = Math.floor(sr * 1.8);
-    var b = ac.createBuffer(1, len, sr), d = b.getChannelData(0), i;
-    var last = 0;
-    for (i = 0; i < N; i++) { var r = Math.random() * 2 - 1; last = last * 0.55 + r * 0.45; d[i] = last; } // soft pick
-    var loss = 0.4995 + 0.0004 * Math.min(1, 220 / f);
-    for (i = N; i < len; i++) d[i] = loss * (d[i - N] + d[i - N - 1 < 0 ? 0 : i - N - 1]);
+    /* v5.7: the string rings for `ring` seconds (deep ones longer) and has died away when its recording ends (the deep ones were cut off after 1.8 s, the high ones were gone at once);
+     * every pick is equally strong; the small error of a whole number of samples is put right by the playing speed (high notes were up to a third of a half tone too low) */
+    var sr = ac.sampleRate, f = mtof(midi), w = 2 * Math.PI * f / sr, ring = A.ringTime(f), rho = Math.pow(10, -3 / (f * ring)), S = 0.5, loss = rho / Math.cos(w / 2);
+    if (loss > 0.9999) { loss = 0.9999; var q = (1 - Math.pow(rho / loss, 2)) / (2 * (1 - Math.cos(w))); S = (1 - Math.sqrt(Math.max(0, 1 - 4 * q))) / 2; }
+    var N = Math.max(2, Math.round(sr / f - S)), len = Math.floor(sr * ring), b = ac.createBuffer(1, len, sr), d = b.getChannelData(0), i, last = 0, mean = 0, pow = 0;
+    for (i = 0; i < N; i++) { var r = Math.random() * 2 - 1; last = last * 0.55 + r * 0.45; d[i] = last; mean += last / N; } // soft pick
+    for (i = 0; i < N; i++) { d[i] -= mean; pow += d[i] * d[i] / N; }
+    for (i = 0; i < N; i++) d[i] *= 0.31 / Math.sqrt(pow || 1);
+    for (i = N; i < len; i++) d[i] = loss * ((1 - S) * d[i - N] + S * (i > N ? d[i - N - 1] : 0));
+    for (i = 0; i < 400 && i < len; i++) d[len - 1 - i] *= i / 400;      // the very end: silence, never a click
+    b.__speed = f * (N + S) / sr;
     cache[midi] = b;
     return b;
   }
+  A.ringTime = function (f) { return Math.max(1.2, Math.min(3.6, 3.6 * Math.sqrt(220 / f))); };
   function pluck(ac, out, t, midi, vol, dur) {
     t = Math.max(0, t);
     var src = ac.createBufferSource(), g = ac.createGain(), lp = ac.createBiquadFilter();
-    src.buffer = pluckBuf(ac, midi);
+    src.buffer = pluckBuf(ac, midi); src.playbackRate.value = src.buffer.__speed;
     lp.type = 'lowpass'; lp.frequency.value = 2600; lp.Q.value = 0.5;
     dur = dur || 1.4;
-    g.gain.setValueAtTime(vol, t);
+    g.gain.value = 0; g.gain.setValueAtTime(vol, t);
     g.gain.setTargetAtTime(0.0001, t + dur * 0.6, dur * 0.25);
     src.connect(lp); lp.connect(g); g.connect(out);
     src.start(t); src.stop(t + dur + 0.6);
@@ -109,11 +116,14 @@
 
   /* ---------------- sound effects ---------------- */
   var R = Math.random;
+  /* v5.7: the part of a dull thud that a phone speaker can play (it has nothing below about 350 Hz) */
+  function body(ac, o, t, f, dur, peak) { noise(ac, o, t, { type: 'bandpass', f: f, q: 1.1, dur: dur, peak: peak * 1.8, a: 0.002 }); }
   var SFX = {
     dig: function (ac, o, t) {
-      tone(ac, o, t, { f: 120, f2: 45, dur: 0.18, peak: 0.5 });
-      noise(ac, o, t, { f: 600, f2: 150, dur: 0.16, peak: 0.35 });
-      noise(ac, o, t + 0.03, { type: 'bandpass', f: 2600, q: 1, dur: 0.06, peak: 0.07 });
+      tone(ac, o, t, { f: 120, f2: 45, dur: 0.18, peak: 0.36 });
+      noise(ac, o, t, { f: 900, f2: 220, dur: 0.16, peak: 0.4 });
+      body(ac, o, t, 620, 0.1, 0.3);
+      noise(ac, o, t + 0.03, { type: 'bandpass', f: 2600, q: 1, dur: 0.07, peak: 0.14 });
     },
     water: function (ac, o, t) {
       noise(ac, o, t, { type: 'bandpass', f: 1900, f2: 800, q: 0.8, dur: 0.42, peak: 0.22, a: 0.03 });
@@ -179,7 +189,7 @@
     rock: function (ac, o, t) {
       noise(ac, o, t, { type: 'bandpass', f: 1800, q: 2, dur: 0.06, peak: 0.3 });
       noise(ac, o, t + 0.09, { type: 'bandpass', f: 1300, q: 2, dur: 0.07, peak: 0.25 });
-      tone(ac, o, t, { f: 140, f2: 70, dur: 0.15, peak: 0.3 });
+      tone(ac, o, t, { f: 140, f2: 70, dur: 0.15, peak: 0.3 }); body(ac, o, t, 700, 0.09, 0.28);
     },
     clear: function (ac, o, t) {
       noise(ac, o, t, { type: 'highpass', f: 2200, dur: 0.18, peak: 0.12, a: 0.02 });
@@ -187,7 +197,7 @@
     },
     manure: function (ac, o, t) {
       noise(ac, o, t, { f: 400, f2: 120, dur: 0.22, peak: 0.25 });
-      tone(ac, o, t, { f: 210, f2: 80, dur: 0.18, peak: 0.15 });
+      tone(ac, o, t, { f: 210, f2: 80, dur: 0.18, peak: 0.15 }); body(ac, o, t, 520, 0.16, 0.28);
     },
     weed: function (ac, o, t) {
       noise(ac, o, t, { type: 'highpass', f: 2600, dur: 0.12, peak: 0.14 });
@@ -195,7 +205,7 @@
     },
     store: function (ac, o, t) {
       tone(ac, o, t, { type: 'triangle', f: 170, f2: 120, dur: 0.14, peak: 0.25 });
-      noise(ac, o, t, { f: 700, dur: 0.08, peak: 0.1 });
+      noise(ac, o, t, { f: 700, dur: 0.08, peak: 0.1 }); body(ac, o, t, 560, 0.12, 0.32);
     },
     load: function (ac, o, t) {
       daf(ac, o, t, 'D', 0.5, false);
@@ -206,8 +216,8 @@
       var osc = ac.createOscillator(), lfo = ac.createOscillator(), lg = ac.createGain(), g = ac.createGain(), f = ac.createBiquadFilter();
       osc.type = 'sawtooth'; osc.frequency.setValueAtTime(105, t); osc.frequency.linearRampToValueAtTime(80, t + 0.5);
       lfo.frequency.value = 9; lg.gain.value = 8; lfo.connect(lg); lg.connect(osc.frequency);
-      f.type = 'lowpass'; f.frequency.value = 520;
-      env(g, t, 0.06, 0.12, 0.55);
+      f.type = 'lowpass'; f.frequency.value = 900;
+      env(g, t, 0.06, 0.14, 0.55);
       osc.connect(f); f.connect(g); g.connect(o);
       osc.start(t); lfo.start(t); osc.stop(t + 0.6); lfo.stop(t + 0.6);
     },
@@ -218,21 +228,21 @@
     },
     pickup: function (ac, o, t) { pluck(ac, o, t, 74, 0.3, 0.5); pluck(ac, o, t + 0.08, 81, 0.3, 0.6); },
     map: function (ac, o, t) { for (var i = 0; i < 3; i++) noise(ac, o, t + i * 0.07, { type: 'bandpass', f: 3200, q: 1, dur: 0.06, peak: 0.07 }); },
-    hoof: function (ac, o, t) { noise(ac, o, t, { f: 260 + R() * 120, dur: 0.07, peak: 0.07 }); },
+    hoof: function (ac, o, t) { noise(ac, o, t, { f: 300 + R() * 120, dur: 0.07, peak: 0.09 }); body(ac, o, t, 480 + R() * 120, 0.05, 0.1); },
     /* ---- v1.7 "Fire, Flock & Sound": every action has its own sound ---- */
     levelup: function (ac, o, t) { [60, 64, 67, 72, 76].forEach(function (m, i) { pluck(ac, o, t + i * 0.09, m + 12, 0.32, 1.1); }); tone(ac, o, t + 0.45, { f: mtof(84), dur: 0.7, peak: 0.08 }); },
     mission: function (ac, o, t) { [67, 71, 74, 79].forEach(function (m, i) { pluck(ac, o, t + i * 0.11, m, 0.34, 1.2); }); daf(ac, o, t + 0.44, 'D', 0.6, true); },
     pour: function (ac, o, t) { for (var i = 0; i < 6; i++) noise(ac, o, t + i * 0.07, { type: 'bandpass', f: 900 + R() * 600, q: 1.4, dur: 0.12, peak: 0.12 }); noise(ac, o, t + 0.45, { f: 500, dur: 0.18, peak: 0.12 }); },
     grow: function (ac, o, t) { [79, 83, 86, 91].forEach(function (m, i) { tone(ac, o, t + i * 0.08, { f: mtof(m), dur: 0.6, peak: 0.05, a: 0.01 }); }); },
-    bag: function (ac, o, t) { noise(ac, o, t, { f: 700, f2: 300, dur: 0.12, peak: 0.22 }); tone(ac, o, t + 0.02, { f: 260, f2: 170, dur: 0.1, peak: 0.12 }); },
+    bag: function (ac, o, t) { noise(ac, o, t, { f: 700, f2: 300, dur: 0.12, peak: 0.22 }); tone(ac, o, t + 0.02, { f: 260, f2: 170, dur: 0.1, peak: 0.12 }); body(ac, o, t, 800, 0.1, 0.2); },
     stepSand: function (ac, o, t) { noise(ac, o, t, { type: 'bandpass', f: 1300 + R() * 500, q: 0.6, dur: 0.07, peak: 0.06 }); },
     stepWood: function (ac, o, t) { tone(ac, o, t, { f: 230 + R() * 40, f2: 160, dur: 0.07, peak: 0.12 }); noise(ac, o, t, { type: 'bandpass', f: 1100, q: 2, dur: 0.04, peak: 0.06 }); },
     stepStone: function (ac, o, t) { noise(ac, o, t, { type: 'highpass', f: 2600, dur: 0.035, peak: 0.07 }); tone(ac, o, t, { f: 520 + R() * 80, dur: 0.03, peak: 0.04 }); },
-    door: function (ac, o, t) { tone(ac, o, t, { type: 'sawtooth', f: 210, f2: 150, dur: 0.35, peak: 0.05, lp: 900 }); tone(ac, o, t + 0.33, { f: 95, f2: 60, dur: 0.16, peak: 0.35 }); },
+    door: function (ac, o, t) { tone(ac, o, t, { type: 'sawtooth', f: 210, f2: 150, dur: 0.35, peak: 0.05, lp: 900 }); tone(ac, o, t + 0.33, { f: 95, f2: 60, dur: 0.16, peak: 0.26 }); body(ac, o, t + 0.33, 480, 0.13, 0.34); },
     chew: function (ac, o, t) { for (var i = 0; i < 4; i++) noise(ac, o, t + i * 0.16, { type: 'bandpass', f: 650 + R() * 200, q: 1.2, dur: 0.07, peak: 0.12 }); },
     bleat: function (ac, o, t) { voice(ac, o, t, { f: 430, f2: 400, dur: 0.6, vib: 18, rate: 22, formant: 1100, peak: 0.16 }); },
     moo: function (ac, o, t) { voice(ac, o, t, { f: 150, f2: 112, dur: 1.0, vib: 3, rate: 5, formant: 520, peak: 0.24 }); },
-    snort: function (ac, o, t) { noise(ac, o, t, { type: 'bandpass', f: 480, q: 0.9, dur: 0.28, peak: 0.3, a: 0.02 }); tone(ac, o, t, { f: 85, f2: 60, dur: 0.25, peak: 0.25 }); noise(ac, o, t + 0.3, { type: 'bandpass', f: 380, dur: 0.18, peak: 0.16 }); },
+    snort: function (ac, o, t) { noise(ac, o, t, { type: 'bandpass', f: 480, q: 0.9, dur: 0.28, peak: 0.3, a: 0.02 }); tone(ac, o, t, { f: 85, f2: 60, dur: 0.25, peak: 0.18 }); body(ac, o, t, 760, 0.24, 0.2); noise(ac, o, t + 0.3, { type: 'bandpass', f: 520, dur: 0.18, peak: 0.16 }); },
     crackle: function (ac, o, t) { for (var i = 0; i < 5; i++) noise(ac, o, t + R() * 0.4, { type: 'highpass', f: 2200 + R() * 2000, dur: 0.012 + R() * 0.02, peak: 0.08 + R() * 0.1, a: 0.001 }); noise(ac, o, t, { f: 300, dur: 0.4, peak: 0.03, a: 0.1 }); },
     fire: function (ac, o, t) { noise(ac, o, t, { f: 250, f2: 2400, dur: 0.6, peak: 0.26, a: 0.12 }); SFX.crackle(ac, o, t + 0.3); },
     /* ---- v1.8.1 "Life Around the Farm": birds, crows, an owl at night, a lamb ---- */
@@ -280,6 +290,8 @@
     lure: function (ac, o, t) { noise(ac, o, t, { type: 'bandpass', f: 600, f2: 1400, q: 1.2, dur: 0.3, peak: 0.08, a: 0.1 }); }     // the lure whooshing round
   };
   SFX.step = SFX.stepSand;
+  /* v5.7: how loud each sound plays (measured, as a phone speaker gives it): what you do is clear, big moments do not jump out, small talk can be heard */
+  A.LEVEL = { celebrate: 0.7, mission: 0.85, hoof: 2.2, stepWood: 1.8, talk: 1.9, click: 1.6, step: 1.6, stepSand: 1.6, stepStone: 1.2, chew: 2.2, flap: 2.2, lure: 2.2, map: 1.6, pour: 1.9, gahwa: 1.8, travel: 1.9, caw: 1.5, eat: 1.5 };
   /* an animal voice: a buzzy tone with vibrato through a mouth-like filter */
   function voice(ac, out, t, o) {
     t = Math.max(0, t);
@@ -291,7 +303,7 @@
     osc.connect(f); f.connect(g); g.connect(out);
     osc.start(t); lfo.start(t); osc.stop(t + o.dur + 0.05); lfo.stop(t + o.dur + 0.05);
   }
-  A.SFX = SFX;
+  A.SFX = SFX; A.pluck = pluck; A.pluckBuf = pluckBuf;
 
   /* ---------------- music: three calm original tracks ----------------
    * Each track: a slow oud-like plucked melody (Karplus-Strong string), a light hand drum,
@@ -370,23 +382,23 @@
     var ac = this.ac;
     if (this.next < ac.currentTime - 0.2) this.next = ac.currentTime + 0.05; // after a pause
     while (this.next < until) {
-      var th = TRACKS[this.track], sd = 60 / th.bpm / 2, t = this.next;
+      var th = TRACKS[this.track], sd = 60 / th.bpm / 2, t = this.next, K = th.gain || 1;
       var barI = Math.floor(this.step / 8), s = this.step % 8, bars = this.section.bars;
       var note = bars[barI][s];
       if (note) {
         var len = 1; while (s + len < 8 && !bars[barI][s + len]) len++;
-        if (note.orn) pluck(ac, this.out, t - 0.06, degMidi(th.root, th.scale, note.deg + 1), th.melVol * 0.4, 0.3);
-        pluck(ac, this.out, t + (R() - 0.5) * 0.02, degMidi(th.root, th.scale, note.deg), th.melVol * (0.8 + R() * 0.3) * (this.section.sparse ? 0.7 : 1), len * sd + 0.9);
+        if (note.orn) pluck(ac, this.out, t - 0.06, degMidi(th.root, th.scale, note.deg + 1), th.melVol * 0.4 * K, 0.3);
+        pluck(ac, this.out, t + (R() - 0.5) * 0.02, degMidi(th.root, th.scale, note.deg), K * th.melVol * (0.8 + R() * 0.3) * (this.section.sparse ? 0.7 : 1), len * sd + 0.9);
         this.notes++;
       }
       if (s === 0 && barI % 2 === 0) {
         var ch = th.chords[(barI / 2) % th.chords.length];
-        pad(ac, this.out, t, [degMidi(th.padRoot, th.scale, ch), degMidi(th.padRoot, th.scale, ch + 2), degMidi(th.padRoot, th.scale, ch + 4)], sd * 16, th.padVol);
-        pluck(ac, this.out, t, degMidi(th.padRoot, th.scale, ch), th.melVol * 0.4, 2.6);   // soft bass note
+        pad(ac, this.out, t, [degMidi(th.padRoot, th.scale, ch), degMidi(th.padRoot, th.scale, ch + 2), degMidi(th.padRoot, th.scale, ch + 4)], sd * 16, th.padVol * K);
+        pluck(ac, this.out, t, degMidi(th.padRoot, th.scale, ch), th.melVol * 0.4 * K, 2.6);   // soft bass note
         this.notes++;
       }
       var d = th.drum[s];
-      if (d && !(this.section.sparse && d === 'T')) daf(ac, this.out, t, d, th.drumVol * (0.8 + R() * 0.3), false);
+      if (d && !(this.section.sparse && d === 'T')) daf(ac, this.out, t, d, th.drumVol * K * (0.8 + R() * 0.3), false);
       this.next += sd;
       this.step++;
       var eve = this.want && /Eve$/.test(this.want) !== /Eve$/.test(this.track);      // v5.6: the evening is only a minute long: into it and out of it at the next chord (two bars)
@@ -415,6 +427,15 @@
     return 'night';
   };
 
+  /* v5.7: the music plays in a small room: a soft echo of 0.9 s, a little different left and right */
+  A.ROOM = { secs: 0.9, wet: 0.5 };
+  A.musicBus = function (ac, out) {
+    var g = ac.createGain(), cv = ac.createConvolver(), lp = ac.createBiquadFilter(), wet = ac.createGain(), len = Math.floor(ac.sampleRate * A.ROOM.secs), b = ac.createBuffer(2, len, ac.sampleRate);
+    for (var c = 0; c < 2; c++) for (var d = b.getChannelData(c), i = Math.floor(ac.sampleRate * 0.012); i < len; i++) d[i] = (R() * 2 - 1) * Math.pow(10, -3 * i / len);
+    cv.buffer = b; lp.type = 'lowpass'; lp.frequency.value = 2400; wet.gain.value = A.ROOM.wet;
+    g.connect(out); g.connect(lp); lp.connect(cv); cv.connect(wet); wet.connect(out); return g;
+  };
+
   /* ---------------- live audio graph ---------------- */
   function build() {
     var Ctx = window.AudioContext || window.webkitAudioContext;
@@ -422,7 +443,7 @@
     var ac = A.ac = new Ctx();
     var master = ac.createGain(), music = ac.createGain(), sfx = ac.createGain(), amb = ac.createGain();
     var comp = ac.createDynamicsCompressor();
-    music.connect(master); sfx.connect(master); amb.connect(master); master.connect(comp); comp.connect(ac.destination);
+    var room = A.musicBus(ac, master); music.connect(room); sfx.connect(master); amb.connect(master); master.connect(comp); comp.connect(ac.destination);
     A.bus = { master: master, music: music, sfx: sfx, amb: amb };
     // wind: looping noise through a slowly wandering band-pass filter
     var src = ac.createBufferSource(); src.buffer = noiseBuf(ac); src.loop = true;
@@ -448,7 +469,7 @@
     if (!A.bus) return;
     var t = A.ac.currentTime, k = now ? 0.001 : 0.05, s = A.settings;
     A.bus.master.gain.setTargetAtTime(s.muted ? 0 : 1, t, k);
-    A.bus.music.gain.setTargetAtTime(s.music * 0.45, t, k);
+    A.bus.music.gain.setTargetAtTime(s.music * 0.52, t, k);
     A.bus.sfx.gain.setTargetAtTime(s.sfx, t, k);
     A.bus.amb.gain.setTargetAtTime(s.sfx * 0.8, t, k);
   }
@@ -468,6 +489,7 @@
   }, 500);
   document.addEventListener('click', function (e) { if (e.target && e.target.id === 'sound-hint') { A.unlock(); if (A.ac && A.ac.resume) A.ac.resume(); } });
 
+  A.levelled = function (ac, out, name) { var k = A.LEVEL[name], g; if (!k) return out; g = ac.createGain(); g.gain.value = k; g.connect(out); return g; };
   A.log = []; A.unknown = []; A.heard = {};
   A.play = function (name, opt) {
     // v1.7 sound audit: every name must be a real sound; the self-test reads these lists
@@ -475,7 +497,7 @@
     A.log.push(name); if (A.log.length > 80) A.log.shift();
     A.heard[name] = (A.heard[name] || 0) + 1;
     if (!A.started || !A.ac || A.settings.muted || A.settings.sfx <= 0) return;
-    try { SFX[name](A.ac, A.bus.sfx, A.ac.currentTime + 0.01, opt); } catch (e) { /* never let sound break the game */ }
+    try { SFX[name](A.ac, A.levelled(A.ac, A.bus.sfx, name), A.ac.currentTime + 0.01, opt); } catch (e) { /* never let sound break the game */ }
   };
   var TRACK_CHOICES = { auto: 1, morning: 1, afternoon: 1, night: 1, souq: 1, grove: 1, terraces: 1, coast: 1, festival: 1, off: 1 };   // v2.9.1 the place tunes too
   A.set = function (key, value) {
@@ -532,7 +554,7 @@
     var osc = ac.createOscillator(), g = ac.createGain();
     osc.frequency.value = 4100 + R() * 500;
     g.gain.setValueAtTime(0, t);
-    for (var i = 0; i < 3; i++) { g.gain.setValueAtTime(vol, t + i * 0.045); g.gain.setValueAtTime(0, t + i * 0.045 + 0.025); }
+    for (var i = 0; i < 3; i++) { var q = t + i * 0.045; g.gain.setValueAtTime(0, q); g.gain.linearRampToValueAtTime(vol, q + 0.005); g.gain.setValueAtTime(vol, q + 0.018); g.gain.linearRampToValueAtTime(0, q + 0.027); }
     osc.connect(g); g.connect(out); osc.start(t); osc.stop(t + 0.2);
   }
 

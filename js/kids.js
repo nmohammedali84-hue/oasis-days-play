@@ -1,7 +1,7 @@
 /* Oasis Days — v2.0 "Kids Safe": safe and simple for children.
  *
  * SAFETY (always on)
- *   - nothing leaves the device: no account, no ads, no chat, no tracking, no links out of the game
+ *   - nothing leaves the device by itself (a farm photo only through the device's own Share window): no account, no ads, no chat, no tracking, no links out of the game
  *     (index.html also has a Content-Security-Policy so the page can load nothing from other sites)
  *   - names (farmer, camel) are cleaned: no rude words, no phone numbers, e-mails or web addresses
  *
@@ -11,7 +11,7 @@
  *   - the yellow guide arrow and the tips stay on every day (water, harvest, the camel, bedtime)
  *   - bigger buttons and text
  *   - a friendly break reminder every 40 minutes of play (rest your eyes, stretch, drink water)
- *   - a grown-ups check (a small sum) before Export / Import / deleting a farm / turning the mode off
+ *   - a grown-ups check (a small sum) before sharing or saving a picture / Export / Import / deleting a farm / turning the mode off
  * Only one rule for grown-ups: the sum is easy for a parent and hard for a 4-year-old to guess. */
 (function (OD) {
   'use strict';

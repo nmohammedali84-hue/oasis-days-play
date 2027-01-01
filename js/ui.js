@@ -635,8 +635,8 @@
       '<h3 class="set-head">' + T('lookTitle') + '</h3><div class="row">' + btn('look', 'lookChange') + '</div>' +
       // v2.0 "Kids Safe": Little Farmers mode + what the game does (and never does) with data
       '<h3 class="set-head">Little Farmers (for children)</h3><label class="check-row"><input type="checkbox" data-set="little"' + (s.little ? ' checked' : '') + '> Little Farmers mode: easy and gentle</label>' +
-      '<p class="sub small">Crops never wilt, half the tiredness, no passing out, the yellow arrow every day, bigger buttons and a break reminder every 40 minutes. Turning it off, exporting, importing and deleting farms need a grown-up.</p>' +
-      '<h3 class="set-head">Privacy &amp; safety</h3><p class="sub small privacy-note">Oasis Days collects nothing. No account, no ads, no chat, no tracking and no links out of the game. Your farm and your names are saved only on this device and never sent anywhere.</p>' +
+      '<p class="sub small">Crops never wilt, half the tiredness, no passing out, the yellow arrow every day, bigger buttons and a break reminder every 40 minutes. Turning it off, sharing or saving a picture, exporting, importing and deleting farms need a grown-up.</p>' +
+      '<h3 class="set-head">Privacy &amp; safety</h3><p class="sub small privacy-note">Oasis Days collects nothing. No account, no ads, no chat, no tracking and no links out of the game. Your farm and your names are saved only on this device. A farm photo goes to somebody only when you press Share and choose who; there is no name on it.</p>' +
       // save backup: move the game to another computer (save.js / ui-save.js)
       '<h3 class="set-head">' + T('backupTitle') + '</h3><div class="row backup-row">' + btn('export', 'exportSave', 'primary') + btn('import', 'importSave') + '</div>' +
       '<p class="sub small">' + T('backupNote') + '</p><div class="row">' + btn('back', 'back') + '</div>');
